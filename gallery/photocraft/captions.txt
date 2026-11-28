@@ -1,0 +1,1 @@
+PhotoCraft 0.23.1 on AROS One 1.3: a layered PSD document with its layers and properties
