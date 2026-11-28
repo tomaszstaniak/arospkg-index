@@ -155,3 +155,14 @@ machine = "QEMU (TCG)"
 result = "passed"
 checked = ["run"]
 note = "0.8.4: from RAM: updated the public catalogue, installed, verified and listed zunecalc; PkgManager not started"
+
+[[test]]
+sha256 = "ddf391be5296f7ada5c2fc8f71bf027b94080036a039e63cc5988d1fb263965e"
+date = "2026-11-28"
+system = "AROS One 1.3"
+arch = "x86_64"
+abi = "v11"
+machine = "QEMU (TCG)"
+result = "passed"
+checked = ["run", "verify"]
+note = "0.8.6: update, install, verify and remove of eza; PkgManager installed and removed fastfetch through its ARexx port"
