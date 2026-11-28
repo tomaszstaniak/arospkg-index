@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "https://archives.arosworld.org/share/FULLINDEX.readme",
   "media_bundle": {
-    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-b819197d.zip",
-    "sha256": "b819197d32bf81810bee90bb071fdb9fd1f29f36e6db568f5afb5af261fdd2aa",
-    "size": 617180
+    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-5c30cb8d.zip",
+    "sha256": "5c30cb8d792f9b77b4e11c548e9e05d876c71bf973bb69039bf3e6644b7f7a87",
+    "size": 616703
   },
   "packages": [
     {
@@ -15143,17 +15143,314 @@
     },
     {
       "id": "photocraft",
-      "version": "0.7.0-preview5",
-      "summary": "Image editor with layers, masks, painting and PSD/PNG files (experimental, not optimised)",
-      "arch": "x86_64",
-      "abi": "v11",
+      "version": "0.23.1",
+      "summary": "Image editor: layers, masks, painting, adjustments, PSD and other image files",
+      "arch": "aarch64",
+      "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.7.0-preview5/PhotoCraft-0.7.0-preview5.x86_64-aros-v11.zip",
-      "size": 45313924,
-      "sha256": "e9d82ee260cad0dfb22aee547fbb0f4b8d25479487f16c8173c39874921962e9",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 68567414,
+      "sha256": "556984abc5c4a89b7d14600316911561ac7e5bf83d60fefbc821ed1f8cf291c8",
+      "depends": [],
+      "client_features": [
+        "large-members",
+        "large-archives"
+      ],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "iffparse.library"
+        },
+        {
+          "type": "library",
+          "id": "asl.library"
+        },
+        {
+          "type": "library",
+          "id": "datatypes.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "PhotoCraft",
+      "icon": "PhotoCraft.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-photocraft",
+      "license": "MIT OR Apache-2.0",
+      "post_install_notes": [
+        "Raspberry Pi build; needs a nightly of 2026-11-24 or later. Tested in an emulator only.",
+        "The CPU draws the interface and redraws only the parts of the window that changed; large documents and whole-window changes are slower on slow machines.",
+        "GUI_RENDERER ToolType: AUTO (default), CPU or GPU. AUTO uses OpenGL only when it is not Mesa software OpenGL.",
+        "Settings, presets, PhotoCraft.log and crash recovery are kept in PhotoCraftData in the program drawer; keep it when upgrading.",
+        "No printing. Updates come through the AROS package manager."
+      ],
+      "launch": {
+        "executable": "PhotoCraft",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-11-28",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi nightly 20261124",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b (TCG)",
+          "date": "2026-11-28",
+          "result": "passed",
+          "checked": [
+            "install",
+            "start",
+            "run",
+            "verify",
+            "remove"
+          ],
+          "note": "apkg 0.8.4, local index: install, verify; invert, Save As, undo, redo, Save, read back by the CLI; second start; removed"
+        }
+      ],
+      "first_added": "2026-11-28",
+      "app_first_added": "2026-10-20",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
+          "sha256": "f9710c07933543b2440cb8f9932ef550393266368426085f5efe15fb9b08d974",
+          "size": 6769,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/b4c5675a-icon-small.png",
+          "sha256": "b4c5675aea03da5eb660ef046cfaf21787854f2b078c5af50fc93725212a3948",
+          "size": 1930,
+          "width": 24,
+          "height": 24
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "PhotoCraft 0.23.1 on AROS One 1.3: a layered PSD document with its layers and properties",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/204eb33b-1-full.png",
+              "sha256": "204eb33b3853e6ad2551fbec4d919577ba021e3b38ac92076fab6d21cf5b02cd",
+              "size": 59136,
+              "width": 900,
+              "height": 600
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/927e5dd4-1-view.png",
+              "sha256": "927e5dd420729a4629e396383bca2de49a131d77a7a739f52ed6cc776a6c57f4",
+              "size": 78516,
+              "width": 600,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/60995eb6-1-thumb.png",
+              "sha256": "60995eb6430c951f215d778d166cf6189982e046ad96f36ac44b1390adbeea53",
+              "size": 10556,
+              "width": 150,
+              "height": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "photocraft",
+      "version": "0.23.1",
+      "summary": "Image editor: layers, masks, painting, adjustments, PSD and other image files",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "graphics/edit",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 65054596,
+      "sha256": "929c95aac65b2f151aaca31547b7d93d454a769387cb47b70216933daf119f17",
       "depends": [],
       "client_features": [
         "large-members"
+      ],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "iffparse.library"
+        },
+        {
+          "type": "library",
+          "id": "asl.library"
+        },
+        {
+          "type": "library",
+          "id": "datatypes.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "PhotoCraft",
+      "icon": "PhotoCraft.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-photocraft",
+      "license": "MIT OR Apache-2.0",
+      "post_install_notes": [
+        "Needs an AROS nightly of 2026-11-24 or later (built against it).",
+        "On mainline x86_64 AUTO uses CPU: a program that opened OpenGL leaves its log file in use after it ends. GPU turns OpenGL on.",
+        "The CPU draws the interface and redraws only the parts of the window that changed; large documents and whole-window changes are slower on slow machines.",
+        "GUI_RENDERER ToolType: AUTO (default), CPU or GPU. AUTO uses OpenGL only when it is not Mesa software OpenGL.",
+        "Settings, presets, PhotoCraft.log and crash recovery are kept in PhotoCraftData in the program drawer; keep it when upgrading.",
+        "No printing. Updates come through the AROS package manager."
+      ],
+      "launch": {
+        "executable": "PhotoCraft",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-11-28",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "mainline AROS x86_64 nightly 20261124",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG)",
+          "date": "2026-11-28",
+          "result": "passed",
+          "checked": [
+            "install",
+            "start",
+            "run",
+            "verify",
+            "remove"
+          ],
+          "note": "apkg 0.8.4, local index: invert, Save As, undo, redo, Save, read back by the CLI; second start; removed, data kept; GPU mode on VirGL also run"
+        }
+      ],
+      "first_added": "2026-11-28",
+      "app_first_added": "2026-10-20",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
+          "sha256": "f9710c07933543b2440cb8f9932ef550393266368426085f5efe15fb9b08d974",
+          "size": 6769,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/b4c5675a-icon-small.png",
+          "sha256": "b4c5675aea03da5eb660ef046cfaf21787854f2b078c5af50fc93725212a3948",
+          "size": 1930,
+          "width": 24,
+          "height": 24
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "PhotoCraft 0.23.1 on AROS One 1.3: a layered PSD document with its layers and properties",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/204eb33b-1-full.png",
+              "sha256": "204eb33b3853e6ad2551fbec4d919577ba021e3b38ac92076fab6d21cf5b02cd",
+              "size": 59136,
+              "width": 900,
+              "height": 600
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/927e5dd4-1-view.png",
+              "sha256": "927e5dd420729a4629e396383bca2de49a131d77a7a739f52ed6cc776a6c57f4",
+              "size": 78516,
+              "width": 600,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/60995eb6-1-thumb.png",
+              "sha256": "60995eb6430c951f215d778d166cf6189982e046ad96f36ac44b1390adbeea53",
+              "size": 10556,
+              "width": 150,
+              "height": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "photocraft",
+      "version": "0.23.1",
+      "summary": "Image editor: layers, masks, painting, adjustments, PSD and other image files",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "graphics/edit",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv11-pc.zip",
+      "size": 73165302,
+      "sha256": "b6e13b7944aff120bcba3212069e0c2449eef1e049d92f3a6dc6d62adc15ee83",
+      "depends": [],
+      "client_features": [
+        "large-members",
+        "large-archives"
       ],
       "requires_system": [
         {
@@ -15175,15 +15472,19 @@
         {
           "type": "library",
           "id": "iffparse.library"
+        },
+        {
+          "type": "library",
+          "id": "asl.library"
+        },
+        {
+          "type": "library",
+          "id": "datatypes.library"
         }
       ],
-      "installs_on": [
-        "aros-one"
-      ],
+      "installs_on": [],
       "runs_on": [],
-      "does_not_run_on": [
-        "mainline-x86_64"
-      ],
+      "does_not_run_on": [],
       "kind": "app",
       "subdir": "PhotoCraft",
       "icon": "PhotoCraft.info",
@@ -15192,10 +15493,11 @@
       "source": "https://github.com/tomaszstaniak/aros-photocraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
-        "Experimental and not optimised: the interface is drawn by the CPU and reacts slowly. Use a test installation.",
-        "Use file names without accented letters. Large documents can be slow.",
-        "Needs apkg 0.6.0 or later.",
-        "x86_64 ABIv11 only; letters typed with a non-Latin-1 keymap come out wrong."
+        "x86_64 ABIv11 distributions; tested on AROS One 1.3.",
+        "The CPU draws the interface and redraws only the parts of the window that changed; large documents and whole-window changes are slower on slow machines.",
+        "GUI_RENDERER ToolType: AUTO (default), CPU or GPU. AUTO uses OpenGL only when it is not Mesa software OpenGL.",
+        "Settings, presets, PhotoCraft.log and crash recovery are kept in PhotoCraftData in the program drawer; keep it when upgrading.",
+        "No printing. Updates come through the AROS package manager."
       ],
       "launch": {
         "executable": "PhotoCraft",
@@ -15205,7 +15507,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-11-28",
         "checked": [
           "metadata",
           "download",
@@ -15225,34 +15527,62 @@
           "arch": "x86_64",
           "abi": "v11",
           "machine": "QEMU (TCG)",
-          "date": "2026-10-23",
+          "date": "2026-11-28",
           "result": "passed",
           "checked": [
             "upgrade",
-            "verify",
+            "start",
             "run",
+            "verify",
             "remove"
           ],
-          "note": "0.7.0-preview5: 0.6.0 upgrade from preview4; verify ok; run; removed; Shell and Workbench start, volume-root name, Save As"
+          "note": "apkg 0.8.4, local index: upgrade from 0.7.0-preview5 kept PhotoCraftData; invert, Save As, undo, redo, Save, read back by the CLI; removed"
         }
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/51a73672-icon.png",
-          "sha256": "51a73672d95bda06e07d8215424322153a41738f4b7ea7c2b38de45689ad5489",
-          "size": 7234,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
+          "sha256": "f9710c07933543b2440cb8f9932ef550393266368426085f5efe15fb9b08d974",
+          "size": 6769,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/4f0f18c9-icon-small.png",
-          "sha256": "4f0f18c98ffa275c1616cc851baee963758b367f5bb76e150cc6227e3a7b77b2",
-          "size": 1942,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/b4c5675a-icon-small.png",
+          "sha256": "b4c5675aea03da5eb660ef046cfaf21787854f2b078c5af50fc93725212a3948",
+          "size": 1930,
           "width": 24,
           "height": 24
-        }
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "PhotoCraft 0.23.1 on AROS One 1.3: a layered PSD document with its layers and properties",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/204eb33b-1-full.png",
+              "sha256": "204eb33b3853e6ad2551fbec4d919577ba021e3b38ac92076fab6d21cf5b02cd",
+              "size": 59136,
+              "width": 900,
+              "height": 600
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/927e5dd4-1-view.png",
+              "sha256": "927e5dd420729a4629e396383bca2de49a131d77a7a739f52ed6cc776a6c57f4",
+              "size": 78516,
+              "width": 600,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/60995eb6-1-thumb.png",
+              "sha256": "60995eb6430c951f215d778d166cf6189982e046ad96f36ac44b1390adbeea53",
+              "size": 10556,
+              "width": 150,
+              "height": 100
+            }
+          }
+        ]
       }
     },
     {
