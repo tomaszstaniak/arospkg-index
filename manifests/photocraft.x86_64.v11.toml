@@ -1,63 +1,66 @@
-# PhotoCraft for AROS 0.7.0-preview5. Our own port of storytold/photocraft, published by its author as a
-# GitHub release asset (prerelease, tag v0.7.0-preview5). Experimental and not optimised.
-# Preview 5: a picture named relatively on the command line at a volume's root opens (was turned into a name that does not exist); the startup-directory check stops the program if the drawer cannot be locked.
-# Archive layout (checked 2026-10-23): PhotoCraft/ with PhotoCraft, its icon, the CLI, README, SOURCE.txt and Licenses/, plus PhotoCraft.info beside it.
-# The program is over 64 MiB unpacked, so this entry is for apkg 0.6.0 and later only (large-members). Previous entry: 0.7.0-preview4 (2026-10-23).
+# Written by apkg-pack submit from the archive's .arospkg/manifest.toml.
+# Do not edit: a maintainer's change goes in overrides/photocraft.x86_64.v11.toml, which
+# every later submission applies again.
 
-status          = "approved"
 id              = "photocraft"
-version         = "0.7.0-preview5"
+version         = "0.23.1"
 revision        = 1
-summary         = "Image editor with layers, masks, painting and PSD/PNG files (experimental, not optimised)"
+summary         = "Image editor: layers, masks, painting, adjustments, PSD and other image files"
 category        = "graphics/edit"
 license         = "MIT OR Apache-2.0"
-url             = "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.7.0-preview5/PhotoCraft-0.7.0-preview5.x86_64-aros-v11.zip"
-size            = 45313924
-sha256          = "e9d82ee260cad0dfb22aee547fbb0f4b8d25479487f16c8173c39874921962e9"
 kind            = "app"
 arch            = "x86_64"
 abi             = "v11"
-
+subdir          = "PhotoCraft"
+icon            = "PhotoCraft.info"
 depends         = []
 depends_checked = true
-subdir          = "PhotoCraft"
-icon            = "PhotoCraft.info"   # the drawer icon, beside PhotoCraft/ at the archive root
-installs_on     = ["aros-one"]
-does_not_run_on = ["mainline-x86_64"] # ABIv11 binary; mainline is ABIv1
-
 post_install_notes = [
-  "Experimental and not optimised: the interface is drawn by the CPU and reacts slowly. Use a test installation.",
-  "Use file names without accented letters. Large documents can be slow.",
-  "Needs apkg 0.6.0 or later.",
-  "x86_64 ABIv11 only; letters typed with a non-Latin-1 keymap come out wrong.",
+  "x86_64 ABIv11 distributions; tested on AROS One 1.3.",
+  "The CPU draws the interface and redraws only the parts of the window that changed; large documents and whole-window changes are slower on slow machines.",
+  "GUI_RENDERER ToolType: AUTO (default), CPU or GPU. AUTO uses OpenGL only when it is not Mesa software OpenGL.",
+  "Settings, presets, PhotoCraft.log and crash recovery are kept in PhotoCraftData in the program drawer; keep it when upgrading.",
+  "No printing. Updates come through the AROS package manager.",
 ]
-
-# System libraries the programs open; AROS One supplies them. bsdsocket.library is optional.
-[[requires_system]]
-type = "library"
-id   = "crt.library"
-
-[[requires_system]]
-type = "library"
-id   = "stdlib.library"
+sha256          = "b6e13b7944aff120bcba3212069e0c2449eef1e049d92f3a6dc6d62adc15ee83"
+size            = 73165302
+status          = "approved"
+url             = "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
-id   = "m.library"
+id = "crt.library"
 
 [[requires_system]]
 type = "library"
-id   = "cybergraphics.library"
+id = "stdlib.library"
 
 [[requires_system]]
 type = "library"
-id   = "iffparse.library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-photocraft"
-revision   = "v0.7.0-preview5"
-built_with = "abiv11-x86_64, GCC 10.5.0, Rust nightly 1.100 (rust-aros)"
+revision = "v0.23.1-r1"
+archive = "PhotoCraft-0.23.1-r1-source.zip"
+built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]
 executable = "PhotoCraft"
-mode       = "workbench"
+mode = "workbench"
