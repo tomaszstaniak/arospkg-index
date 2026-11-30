@@ -12600,6 +12600,23 @@
             "run"
           ],
           "note": "0.16.1: unpacked, not through apkg; in the TAB list: arrow keys, Page Down, Enter, Esc, mouse wheel and a click on a row"
+        },
+        {
+          "system": "mainline AROS x86_64 nightly 2026-11-24",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG)",
+          "date": "2026-11-30",
+          "result": "passed",
+          "checked": [
+            "install",
+            "upgrade",
+            "verify",
+            "start",
+            "run",
+            "remove"
+          ],
+          "note": "0.16.1: apkg 0.8.6 upgraded 0.16.0 in a RAM root from the public catalogue; verify ok; settings kept; arrow keys in the TAB list; removed"
         }
       ],
       "first_added": "2026-10-24",
