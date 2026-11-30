@@ -4,7 +4,7 @@
 
 id              = "fastfetch"
 version         = "2.70.0"
-revision        = 6
+revision        = 7
 summary         = "System information in the Shell, with the AROS logo"
 category        = "utility/misc"
 license         = "MIT"
@@ -17,10 +17,10 @@ depends_checked = true
 post_install_notes = [
   "Needs an AROS nightly of 2026-11-24 or later; for earlier nightlies use revision 4 from the project page.",
 ]
-sha256          = "b1447c807138756ef6b37aaf00feb9e8c1d511158c38379a671d3ca63e1e4781"
-size            = 950321
+sha256          = "79ba1fed9e266d7ba8836109f22235ace920c63860f49f25d2d68f0995a073ca"
+size            = 951635
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-fastfetch/releases/download/v2.70.0-r6/Fastfetch-2.70.0-r6-aros-x86_64-abiv1-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-fastfetch/releases/download/v2.70.0-r7/Fastfetch-2.70.0-r7-aros-x86_64-abiv1-pc.zip"
 
 [[requires_system]]
 type = "library"

@@ -4,7 +4,7 @@
 
 id              = "eza"
 version         = "0.23.5"
-revision        = 3
+revision        = 4
 summary         = "A modern replacement for List and Dir: colours, icons, tree view, Git status"
 category        = "utility/shell"
 license         = "EUPL-1.2"
@@ -17,10 +17,10 @@ depends_checked = true
 post_install_notes = [
   "eza lists files in Limpet 0.7.0 or later (apkg install limpet); the standard Shell window gets help and --version only.",
 ]
-sha256          = "803f7dd7602937e22726062e88f09fe42e944cbb90ea3a6c624e9fa339e24f58"
-size            = 8366139
+sha256          = "f2bdaed3cfbdf0b8625836f8660fbee65b2c24884445b8f74a7d0185daae26da"
+size            = 8367137
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-eza/releases/download/v0.23.5-r3/Eza-0.23.5-r3-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-eza/releases/download/v0.23.5-r4/Eza-0.23.5-r4-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
