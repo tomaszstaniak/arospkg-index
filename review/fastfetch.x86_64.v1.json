@@ -4,14 +4,15 @@
  "id": "fastfetch",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-11-27",
- "sha256": "b1447c807138756ef6b37aaf00feb9e8c1d511158c38379a671d3ca63e1e4781",
- "size": 950321,
- "manifest_digest": "db021fe54d5c71dcae708e26bc0f5b4f9a5aee0b669c77c6d53c99cd88c6e304",
+ "date": "2026-11-30",
+ "sha256": "79ba1fed9e266d7ba8836109f22235ace920c63860f49f25d2d68f0995a073ca",
+ "size": 951635,
+ "manifest_digest": "467e9851d729ff66710880ccc59e7c723e43d4b83ef77f4d8f637c57388c78c9",
  "result": "passed",
  "sizes": {
   "largest_member": 2715960,
-  "unpacked": 3227322
+  "unpacked": 3233031,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 2715960 bytes (Fastfetch/fastfetch), 3227322 bytes unpacked"
+   "detail": "largest member 2715960 bytes (Fastfetch/fastfetch), 3233031 bytes unpacked"
   },
   {
    "name": "paths",

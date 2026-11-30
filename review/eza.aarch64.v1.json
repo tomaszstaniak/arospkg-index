@@ -4,14 +4,15 @@
  "id": "eza",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-27",
- "sha256": "aea5da394739c562c3a24aef71d3afcbfc60046b00e858b600a5b088c68bf1fb",
- "size": 8148577,
- "manifest_digest": "6fa4cdba3f5fb559b65a3c99987158bb71c126254c910e194c1aa9ecb9a70d49",
+ "date": "2026-11-30",
+ "sha256": "f6df24036e3cb5a80bc30f1064a263f37d2ef93c0d88e3f3bd6f64ef33a44179",
+ "size": 8149574,
+ "manifest_digest": "9d3a6c74d5b2de353f47ac90db01360cb0973d8ddab9cacb33e7694a61095689",
  "result": "passed",
  "sizes": {
   "largest_member": 5965752,
-  "unpacked": 21027086
+  "unpacked": 21029797,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 5965752 bytes (Eza/eza), 21027086 bytes unpacked"
+   "detail": "largest member 5965752 bytes (Eza/eza), 21029797 bytes unpacked"
   },
   {
    "name": "paths",

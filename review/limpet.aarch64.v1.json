@@ -4,14 +4,15 @@
  "id": "limpet",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-28",
- "sha256": "92fc25a5025813e5c26c58a8eff688f111300239ebb134dc7c45a853e6ab1fe5",
- "size": 7508924,
- "manifest_digest": "d30117b500cfe9235278591a663d20dd38ab0bf56b828fc5ce1ab4e3a3489431",
+ "date": "2026-11-30",
+ "sha256": "0eaeda32ac5d71c72b28808f40b37bef82d627b9bc875c63f47f066f77119b5c",
+ "size": 7520046,
+ "manifest_digest": "45b634c1d21a88a9173d54dafe8082260ef071c4db69b970637f552e16d3ea3c",
  "result": "passed",
  "sizes": {
   "largest_member": 5321400,
-  "unpacked": 20721307
+  "unpacked": 20748177,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 5321400 bytes (Limpet/Fonts/Unifont.otf), 20721307 bytes unpacked"
+   "detail": "largest member 5321400 bytes (Limpet/Fonts/Unifont.otf), 20748177 bytes unpacked"
   },
   {
    "name": "paths",
