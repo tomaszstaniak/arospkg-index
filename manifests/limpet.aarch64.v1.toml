@@ -1,17 +1,17 @@
-# Limpet 0.15.0: LimpetLearn writes a TAB completion definition from a program's --help or an AmigaDOS
-# command's template; definitions can hold the options of single subcommands.
-# Release assets downloaded and SHA-256 checked. Runtime scope: limpet/doc/verification-0.15.0.md.
+# Limpet 0.16.0: TAB opens a list of the matches with a description of each option and subcommand;
+# definitions can describe options and hold subcommands of subcommands; LimpetLearn learns both.
+# Release assets downloaded and SHA-256 checked. Runtime scope: limpet/doc/verification-0.16.0.md.
 status          = "approved"
 id              = "limpet"
-version         = "0.15.0"
+version         = "0.16.0"
 revision        = 1
 summary         = "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow"
 arch            = "aarch64"
 abi             = "v1"
 category        = "utility/shell"
-url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.15.0/Limpet-0.15.0-aros-aarch64-abiv1-raspi.zip"
-size            = 7508924
-sha256          = "92fc25a5025813e5c26c58a8eff688f111300239ebb134dc7c45a853e6ab1fe5"
+url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.0/Limpet-0.16.0-aros-aarch64-abiv1-raspi.zip"
+size            = 7520046
+sha256          = "0eaeda32ac5d71c72b28808f40b37bef82d627b9bc875c63f47f066f77119b5c"
 kind            = "app"
 license         = "MIT"
 
@@ -20,7 +20,7 @@ depends_checked = true
 subdir          = "Limpet"
 icon            = "Limpet.info"   # the drawer icon, beside Limpet/ at the archive root
 installs_on     = ["mainline-aarch64"]   # apkg install and verify of 0.13.1 on nightly 2026-11-24, 2026-11-25 (runtime-tests/)
-runs_on         = ["mainline-aarch64"]   # 0.15.0 run on nightly 2026-11-24, 2026-11-28 (runtime-tests/)
+runs_on         = ["mainline-aarch64"]   # 0.16.0 run from the unpacked archive on nightly 2026-11-24, 2026-11-30 (runtime-tests/)
 does_not_run_on = []
 
 post_install_notes = [
@@ -54,5 +54,5 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/limpet"
-revision   = "v0.15.0"
+revision   = "v0.16.0"
 built_with = "AROS raspi-aarch64 SDK of 2026-08-22 (mainline ABIv1), Clang 20.1"

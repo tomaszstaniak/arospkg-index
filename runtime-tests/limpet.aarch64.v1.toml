@@ -66,3 +66,14 @@ machine = "QEMU raspi3b"
 result = "passed"
 checked = ["start", "run"]
 note = "0.15.0: archive files copied, not through apkg; LimpetLearn learned eza, Fastfetch and Copy; TAB completed from a learned definition"
+
+[[test]]
+sha256 = "0eaeda32ac5d71c72b28808f40b37bef82d627b9bc875c63f47f066f77119b5c"
+date = "2026-11-30"
+system = "AROS Raspberry Pi nightly 2026-11-24"
+arch = "aarch64"
+abi = "v1"
+machine = "QEMU raspi3b"
+result = "passed"
+checked = ["start", "run"]
+note = "0.16.0: archive files copied, not through apkg; TAB list with descriptions for eza, Fastfetch and apkg; LimpetLearn learned both"
