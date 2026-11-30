@@ -45,3 +45,14 @@ machine = "QEMU raspi3b"
 result = "passed"
 checked = ["start", "run"]
 note = "0.23.5-r4: archive files copied, not through apkg; Limpet 0.16.0 listed the options with descriptions; eza --help ran"
+
+[[test]]
+sha256 = "f6df24036e3cb5a80bc30f1064a263f37d2ef93c0d88e3f3bd6f64ef33a44179"
+date = "2026-11-30"
+system = "AROS Raspberry Pi nightly 2026-11-24"
+arch = "aarch64"
+abi = "v1"
+machine = "QEMU raspi3b"
+result = "passed"
+checked = ["install"]
+note = "0.23.5-r4: apkg 0.8.6 installed from the public catalogue into a RAM root; Limpet 0.16.0 listed its options after apkg run"
