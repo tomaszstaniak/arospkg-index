@@ -99,3 +99,14 @@ machine = "QEMU (TCG), VirGL"
 result = "passed"
 checked = ["start", "run"]
 note = "3.14.0-r10: unpacked with UnZip, no apkg install; Shell start, window drawn, edit, save, native Quit"
+
+[[test]]
+sha256 = "094e447dd21dd8be5769dda110a091ee514755d8dbe35710a557f689412b5f72"
+date = "2026-12-01"
+system = "mainline AROS x86_64 nightly 2026-11-24 (live CD)"
+arch = "x86_64"
+abi = "v1"
+machine = "QEMU (TCG), VGA"
+result = "passed"
+checked = ["start", "run"]
+note = "3.14.0-r11: unpacked with UnZip, no apkg install; Shell start, window drawn, edit, save, close gadget; a forced 0 Hz screen rate no longer stops the window (both fixes checked separately)"
