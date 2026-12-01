@@ -109,4 +109,4 @@ abi = "v1"
 machine = "QEMU (TCG), VGA"
 result = "passed"
 checked = ["start", "run"]
-note = "3.14.0-r11: unpacked with UnZip, no apkg install; Shell start, window drawn, edit, save, close gadget; a forced 0 Hz screen rate no longer stops the window (both fixes checked separately)"
+note = "3.14.0-r11: UnZip, no apkg install; Shell start, window drawn, edit, save, close gadget; window also opens with a forced 0 Hz screen rate"
