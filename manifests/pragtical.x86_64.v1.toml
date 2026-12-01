@@ -4,7 +4,7 @@
 
 id              = "pragtical"
 version         = "3.14.0"
-revision        = 9
+revision        = 10
 summary         = "Lightweight code editor: syntax highlighting, project tree, find in files"
 category        = "development/edit"
 license         = "MIT"
@@ -21,10 +21,10 @@ post_install_notes = [
   "From a Shell: Execute run-pragtical, or Stack 8000000 and then pragtical <file or drawer>.",
   "Settings and added plugins are kept in the user drawer of the package.",
 ]
-sha256          = "a5e8284e8baea55b96be1df52cf1dc14ff2673545e816b6269a5212676ae2807"
-size            = 3851525
+sha256          = "b6bbdc29c4610f34e4210121bcdc7d0f9b21b65611b7954434d41206861a930a"
+size            = 3851475
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.14.0-r9/Pragtical-3.14.0-r9-aros-x86_64-abiv1-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.14.0-r10/Pragtical-3.14.0-r10-aros-x86_64-abiv1-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -84,7 +84,7 @@ id = "z1.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-pragtical"
-revision = "v3.14.0-r9"
+revision = "v3.14.0-r10"
 
 [launch]
 executable = "pragtical"
