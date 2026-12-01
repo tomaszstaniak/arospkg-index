@@ -16379,14 +16379,14 @@
     },
     {
       "id": "pragtical",
-      "version": "3.14.0",
+      "version": "3.16.0",
       "summary": "Lightweight code editor: syntax highlighting, project tree, find in files",
       "arch": "aarch64",
       "abi": "v1",
       "category": "development/edit",
-      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.14.0-r11/Pragtical-3.14.0-r11-aros-aarch64-abiv1-raspi.zip",
-      "size": 4146571,
-      "sha256": "ca7a8afd0be0a2a4592b64fd80680e832106fe8bb724bf4458db523eac4bb2e4",
+      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.16.0-r1/Pragtical-3.16.0-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 4208494,
+      "sha256": "8a1e80cfd38b01266bbf648cdc89d4d7aec5df4b87b108c6006c068f8845db99",
       "depends": [],
       "requires_system": [
         {
@@ -16453,161 +16453,7 @@
       "subdir": "Pragtical",
       "icon": "Pragtical.info",
       "install": {},
-      "revision": 11,
-      "source": "https://github.com/tomaszstaniak/aros-pragtical",
-      "license": "MIT",
-      "post_install_notes": [
-        "Needs an AROS nightly of 2026-11-24 or later; for earlier nightlies use 3.14.0 (aros7) from the project page.",
-        "Start it from the pragtical icon, which sets the stack the editor needs.",
-        "From a Shell: Execute run-pragtical, or Stack 8000000 and then pragtical <file or drawer>.",
-        "Settings and added plugins are kept in the user drawer of the package."
-      ],
-      "launch": {
-        "executable": "pragtical",
-        "mode": "workbench",
-        "working_directory": "."
-      },
-      "review": {
-        "status": "reviewed",
-        "suite": 3,
-        "date": "2026-12-01",
-        "checked": [
-          "metadata",
-          "download",
-          "archive",
-          "sizes",
-          "paths",
-          "layout",
-          "cpu"
-        ],
-        "unchecked": [
-          "abi"
-        ]
-      },
-      "runtime_tests": [],
-      "first_added": "2026-11-15",
-      "app_first_added": "2026-11-15",
-      "media": {
-        "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/855c9b8e-icon.png",
-          "sha256": "855c9b8e63d695f9a4925a39bea1fb4b87b22ca5cf8d171749b6358247be4860",
-          "size": 3930,
-          "width": 64,
-          "height": 64
-        },
-        "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/2b25cd00-icon-small.png",
-          "sha256": "2b25cd00552219effc83dd9a4165055a1d5b4346730d8c8a1d4ccc0b34b9483c",
-          "size": 1426,
-          "width": 24,
-          "height": 24
-        },
-        "gallery": [
-          {
-            "type": "screenshot",
-            "caption": "The welcome screen with the project tree",
-            "full": {
-              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/c3d2d260-1-full.png",
-              "sha256": "c3d2d260195777d4c333bfeb9f2497297f3efea7b05f7626416eb31bcb1afe60",
-              "size": 48170,
-              "width": 660,
-              "height": 526
-            },
-            "view": {
-              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/e08ea78c-1-view.png",
-              "sha256": "e08ea78c1be838871ac0a7c1f304d9aef55a5fe77caf9b0bcca2a15c33dd0e3f",
-              "size": 66088,
-              "width": 502,
-              "height": 400
-            },
-            "thumb": {
-              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/82e864d4-1-thumb.png",
-              "sha256": "82e864d4e09dad00385b608c26c30e728ae9ade2484e874377d23b78f9860d57",
-              "size": 9494,
-              "width": 125,
-              "height": 100
-            }
-          }
-        ]
-      }
-    },
-    {
-      "id": "pragtical",
-      "version": "3.14.0",
-      "summary": "Lightweight code editor: syntax highlighting, project tree, find in files",
-      "arch": "x86_64",
-      "abi": "v1",
-      "category": "development/edit",
-      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.14.0-r11/Pragtical-3.14.0-r11-aros-x86_64-abiv1-pc.zip",
-      "size": 3851608,
-      "sha256": "094e447dd21dd8be5769dda110a091ee514755d8dbe35710a557f689412b5f72",
-      "depends": [],
-      "requires_system": [
-        {
-          "type": "library",
-          "id": "posixc.library"
-        },
-        {
-          "type": "library",
-          "id": "stdc.library"
-        },
-        {
-          "type": "library",
-          "id": "stdcio.library"
-        },
-        {
-          "type": "library",
-          "id": "cybergraphics.library"
-        },
-        {
-          "type": "library",
-          "id": "gadtools.library"
-        },
-        {
-          "type": "library",
-          "id": "gl.library"
-        },
-        {
-          "type": "library",
-          "id": "icon.library"
-        },
-        {
-          "type": "library",
-          "id": "iffparse.library"
-        },
-        {
-          "type": "library",
-          "id": "keymap.library"
-        },
-        {
-          "type": "library",
-          "id": "lowlevel.library"
-        },
-        {
-          "type": "library",
-          "id": "muimaster.library"
-        },
-        {
-          "type": "library",
-          "id": "commodities.library"
-        },
-        {
-          "type": "library",
-          "id": "workbench.library"
-        },
-        {
-          "type": "library",
-          "id": "z1.library"
-        }
-      ],
-      "installs_on": [],
-      "runs_on": [],
-      "does_not_run_on": [],
-      "kind": "app",
-      "subdir": "Pragtical",
-      "icon": "Pragtical.info",
-      "install": {},
-      "revision": 11,
+      "revision": 1,
       "source": "https://github.com/tomaszstaniak/aros-pragtical",
       "license": "MIT",
       "post_install_notes": [
@@ -16640,17 +16486,17 @@
       },
       "runtime_tests": [
         {
-          "system": "mainline AROS x86_64 nightly 2026-11-24 (live CD)",
-          "arch": "x86_64",
+          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
+          "arch": "aarch64",
           "abi": "v1",
-          "machine": "QEMU (TCG), VGA",
+          "machine": "QEMU raspi3b",
           "date": "2026-12-01",
           "result": "passed",
           "checked": [
             "start",
             "run"
           ],
-          "note": "3.14.0-r11: UnZip, no apkg install; Shell start, window drawn, edit, save, close gadget; window also opens with a forced 0 Hz screen rate"
+          "note": "3.16.0-r1: copied from the host, no apkg install; Shell start, edit, save, close gadget; real Pi untested"
         }
       ],
       "first_added": "2026-11-15",
@@ -16701,14 +16547,182 @@
     },
     {
       "id": "pragtical",
-      "version": "3.14.0",
+      "version": "3.16.0",
+      "summary": "Lightweight code editor: syntax highlighting, project tree, find in files",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "development/edit",
+      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.16.0-r1/Pragtical-3.16.0-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 3906609,
+      "sha256": "b6d07d23be046ecbef7fb9654bf14fd69ac853c1435530c61a121ccf120b6a8f",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "gadtools.library"
+        },
+        {
+          "type": "library",
+          "id": "gl.library"
+        },
+        {
+          "type": "library",
+          "id": "icon.library"
+        },
+        {
+          "type": "library",
+          "id": "iffparse.library"
+        },
+        {
+          "type": "library",
+          "id": "keymap.library"
+        },
+        {
+          "type": "library",
+          "id": "lowlevel.library"
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "commodities.library"
+        },
+        {
+          "type": "library",
+          "id": "workbench.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Pragtical",
+      "icon": "Pragtical.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-pragtical",
+      "license": "MIT",
+      "post_install_notes": [
+        "Needs an AROS nightly of 2026-11-24 or later; for earlier nightlies use 3.14.0 (aros7) from the project page.",
+        "Start it from the pragtical icon, which sets the stack the editor needs.",
+        "From a Shell: Execute run-pragtical, or Stack 8000000 and then pragtical <file or drawer>.",
+        "Settings and added plugins are kept in the user drawer of the package."
+      ],
+      "launch": {
+        "executable": "pragtical",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-01",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "mainline AROS x86_64 nightly 2026-11-24",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG), VirGL",
+          "date": "2026-12-01",
+          "result": "passed",
+          "checked": [
+            "start",
+            "run"
+          ],
+          "note": "3.16.0-r1: UnZip, no apkg install; Shell start, edit, save, Quit, reopen from the command line"
+        }
+      ],
+      "first_added": "2026-11-15",
+      "app_first_added": "2026-11-15",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/855c9b8e-icon.png",
+          "sha256": "855c9b8e63d695f9a4925a39bea1fb4b87b22ca5cf8d171749b6358247be4860",
+          "size": 3930,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/2b25cd00-icon-small.png",
+          "sha256": "2b25cd00552219effc83dd9a4165055a1d5b4346730d8c8a1d4ccc0b34b9483c",
+          "size": 1426,
+          "width": 24,
+          "height": 24
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "The welcome screen with the project tree",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/c3d2d260-1-full.png",
+              "sha256": "c3d2d260195777d4c333bfeb9f2497297f3efea7b05f7626416eb31bcb1afe60",
+              "size": 48170,
+              "width": 660,
+              "height": 526
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/e08ea78c-1-view.png",
+              "sha256": "e08ea78c1be838871ac0a7c1f304d9aef55a5fe77caf9b0bcca2a15c33dd0e3f",
+              "size": 66088,
+              "width": 502,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/82e864d4-1-thumb.png",
+              "sha256": "82e864d4e09dad00385b608c26c30e728ae9ade2484e874377d23b78f9860d57",
+              "size": 9494,
+              "width": 125,
+              "height": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "pragtical",
+      "version": "3.16.0",
       "summary": "Lightweight code editor: syntax highlighting, project tree, find in files",
       "arch": "x86_64",
       "abi": "v11",
       "category": "development/edit",
-      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.14.0-aros7/pragtical-3.14.0-aros7-aros-x86_64-abiv11-pc.zip",
-      "size": 4516455,
-      "sha256": "874698c02b59c97d0801a088de292da0e9754b0a4000190030d4481c89ef0c1a",
+      "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.16.0-r1/Pragtical-3.16.0-r1-aros-x86_64-abiv11-pc.zip",
+      "size": 4567555,
+      "sha256": "e03d56ea8a1db1b5a6a9ecd8faf200ac3988859642cdc0adb2ceef842d272833",
       "depends": [],
       "requires_system": [
         {
@@ -16775,7 +16789,7 @@
       "subdir": "Pragtical",
       "icon": "Pragtical.info",
       "install": {},
-      "revision": 7,
+      "revision": 1,
       "source": "https://github.com/tomaszstaniak/aros-pragtical",
       "license": "MIT",
       "post_install_notes": [
@@ -16791,7 +16805,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-01",
         "checked": [
           "metadata",
           "download",
@@ -16811,13 +16825,13 @@
           "arch": "x86_64",
           "abi": "v11",
           "machine": "QEMU (TCG)",
-          "date": "2026-11-18",
+          "date": "2026-12-01",
           "result": "passed",
           "checked": [
             "start",
             "run"
           ],
-          "note": "3.14.0 r7: unpacked with UnZip, no apkg install; vmsvga 1920x1080, Opaque; forced exit closes cleanly, 1500 fast resizes, edit, save"
+          "note": "3.16.0-r1: UnZip, no apkg install; Shell start, edit, save, system menu, close gadget"
         }
       ],
       "first_added": "2026-11-15",

@@ -4,14 +4,15 @@
  "id": "pragtical",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
- "sha256": "874698c02b59c97d0801a088de292da0e9754b0a4000190030d4481c89ef0c1a",
- "size": 4516455,
- "manifest_digest": "12dd46834ef5048a665a155af8d49483362c333ee4529cabfe2b3a4d21cbee8e",
+ "date": "2026-12-01",
+ "sha256": "e03d56ea8a1db1b5a6a9ecd8faf200ac3988859642cdc0adb2ceef842d272833",
+ "size": 4567555,
+ "manifest_digest": "00ee5462b6e311ca37dfaa4fd2b35f16257a47e9ad054dd1b8dda2bec6d12ad2",
  "result": "passed",
  "sizes": {
-  "largest_member": 10539920,
-  "unpacked": 13929494
+  "largest_member": 10600232,
+  "unpacked": 14126089,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -27,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "368 members"
+   "detail": "370 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 10539920 bytes (Pragtical/pragtical), 13929494 bytes unpacked"
+   "detail": "largest member 10600232 bytes (Pragtical/pragtical), 14126089 bytes unpacked"
   },
   {
    "name": "paths",
