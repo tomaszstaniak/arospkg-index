@@ -5,13 +5,13 @@
  "arch": "aarch64",
  "abi": "v1",
  "date": "2026-12-01",
- "sha256": "cb7092af6faacb94112470b5f14adc7fb9359d79dc6229ef3fa87a9b3448367a",
- "size": 4146496,
- "manifest_digest": "6ff94a7721cb541fbed402098a438cb09650d72cf86bc417084627c155b80e94",
+ "sha256": "ca7a8afd0be0a2a4592b64fd80680e832106fe8bb724bf4458db523eac4bb2e4",
+ "size": 4146571,
+ "manifest_digest": "2c2a86bbfe1bc69cddc05c1a0d3ec2cdb9be1ad1f2a53db2646f7d0b9902783a",
  "result": "passed",
  "sizes": {
-  "largest_member": 11161208,
-  "unpacked": 14550906,
+  "largest_member": 11161272,
+  "unpacked": 14551189,
   "kind": "zip"
  },
  "checks": [
@@ -33,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 11161208 bytes (Pragtical/pragtical), 14550906 bytes unpacked"
+   "detail": "largest member 11161272 bytes (Pragtical/pragtical), 14551189 bytes unpacked"
   },
   {
    "name": "paths",
