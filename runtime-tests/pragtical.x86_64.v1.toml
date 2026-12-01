@@ -110,3 +110,14 @@ machine = "QEMU (TCG), VGA"
 result = "passed"
 checked = ["start", "run"]
 note = "3.14.0-r11: UnZip, no apkg install; Shell start, window drawn, edit, save, close gadget; window also opens with a forced 0 Hz screen rate"
+
+[[test]]
+sha256 = "b6d07d23be046ecbef7fb9654bf14fd69ac853c1435530c61a121ccf120b6a8f"
+date = "2026-12-01"
+system = "mainline AROS x86_64 nightly 2026-11-24"
+arch = "x86_64"
+abi = "v1"
+machine = "QEMU (TCG), VirGL"
+result = "passed"
+checked = ["start", "run"]
+note = "3.16.0-r1: UnZip, no apkg install; Shell start, edit, save, Quit, reopen from the command line"
