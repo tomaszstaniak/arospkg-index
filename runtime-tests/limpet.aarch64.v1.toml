@@ -99,3 +99,14 @@ machine = "QEMU raspi3b"
 result = "passed"
 checked = ["start", "run"]
 note = "0.16.1: unpacked, not through apkg; in the TAB list: arrow keys, Page Down, Enter, Esc, mouse wheel and a click on a row"
+
+[[test]]
+sha256 = "c18a7d7d640360c3cf2c0f44b45ab590b7698c70b2d1dd91cd7c5b52213158e2"
+date = "2026-12-02"
+system = "AROS Raspberry Pi nightly 2026-11-24"
+arch = "aarch64"
+abi = "v1"
+machine = "QEMU raspi3b"
+result = "passed"
+checked = ["start", "run"]
+note = "0.16.2: unpacked, not through apkg; 8-bit Latin-1 and ISO-8859-2 text with CHARSET shown right, UTF-8 unchanged, LANG=C.UTF-8 in the session"
