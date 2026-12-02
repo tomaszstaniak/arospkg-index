@@ -9015,14 +9015,14 @@
     },
     {
       "id": "limpet",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "summary": "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow",
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/shell",
-      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.1/Limpet-0.16.1-aros-aarch64-abiv1-raspi.zip",
-      "size": 7523084,
-      "sha256": "e6c67db07287145dedcb399752f7a10d72dc725e1b1da9599a286461a54e97d4",
+      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-aarch64-abiv1-raspi.zip",
+      "size": 7524998,
+      "sha256": "c18a7d7d640360c3cf2c0f44b45ab590b7698c70b2d1dd91cd7c5b52213158e2",
       "depends": [],
       "requires_system": [
         {
@@ -9068,7 +9068,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "checked": [
           "metadata",
           "download",
@@ -9088,13 +9088,13 @@
           "arch": "aarch64",
           "abi": "v1",
           "machine": "QEMU raspi3b",
-          "date": "2026-11-30",
+          "date": "2026-12-02",
           "result": "passed",
           "checked": [
             "start",
             "run"
           ],
-          "note": "0.16.1: unpacked, not through apkg; in the TAB list: arrow keys, Page Down, Enter, Esc, mouse wheel and a click on a row"
+          "note": "0.16.2: unpacked, not through apkg; 8-bit Latin-1 and ISO-8859-2 text with CHARSET shown right, UTF-8 unchanged, LANG=C.UTF-8 in the session"
         }
       ],
       "first_added": "2026-11-13",
@@ -9102,14 +9102,14 @@
     },
     {
       "id": "limpet",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "summary": "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow",
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/shell",
-      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.1/Limpet-0.16.1-aros-x86_64-abiv11-pc.zip",
-      "size": 7581596,
-      "sha256": "6e9086bb1f592c3c3d9b7419456ba2068b878728981760c83203529c685b0abd",
+      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-x86_64-abiv11-pc.zip",
+      "size": 7582125,
+      "sha256": "55adb7c21c312aff83384e559f97118822aa9852a3f21b0ec4e3aeee79c50622",
       "depends": [],
       "requires_system": [
         {
@@ -9152,7 +9152,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "checked": [
           "metadata",
           "download",
@@ -9172,13 +9172,13 @@
           "arch": "x86_64",
           "abi": "v11",
           "machine": "QEMU (TCG)",
-          "date": "2026-11-30",
+          "date": "2026-12-02",
           "result": "passed",
           "checked": [
             "start",
             "run"
           ],
-          "note": "0.16.1: unpacked, not through apkg; in the TAB list: arrow keys, Page Down, Enter, Esc, mouse wheel and a click on a row"
+          "note": "0.16.2: unpacked, not through apkg; 8-bit Latin-1 and ISO-8859-2 text with CHARSET shown right, UTF-8 unchanged, LANG=C.UTF-8 in the session"
         }
       ],
       "first_added": "2026-10-03",
@@ -9186,14 +9186,14 @@
     },
     {
       "id": "limpet",
-      "version": "0.16.1",
+      "version": "0.16.2",
       "summary": "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow",
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/shell",
-      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.1/Limpet-0.16.1-aros-x86_64-abiv1-pc.zip",
-      "size": 7457704,
-      "sha256": "92a604c455c886b146657ed3f2e753cd8501430e759d5cb3d87ed79b255c2c7c",
+      "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-x86_64-abiv1-pc.zip",
+      "size": 7458453,
+      "sha256": "5a4933897ce2014f80ea52c3268852e8192e1ba4d4006d0afa61d646ca4a9b03",
       "depends": [],
       "requires_system": [
         {
@@ -9240,7 +9240,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-30",
+        "date": "2026-12-02",
         "checked": [
           "metadata",
           "download",
@@ -9256,34 +9256,17 @@
       },
       "runtime_tests": [
         {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
+          "system": "mainline AROS x86_64 nightly 2026-12-02 (live CD)",
           "arch": "x86_64",
           "abi": "v1",
           "machine": "QEMU (TCG)",
-          "date": "2026-11-30",
+          "date": "2026-12-02",
           "result": "passed",
           "checked": [
             "start",
             "run"
           ],
-          "note": "0.16.1: unpacked, not through apkg; in the TAB list: arrow keys, Page Down, Enter, Esc, mouse wheel and a click on a row"
-        },
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-30",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "0.16.1: apkg 0.8.6 upgraded 0.16.0 in a RAM root from the public catalogue; verify ok; settings kept; arrow keys in the TAB list; removed"
+          "note": "0.16.2: unpacked, not through apkg; 8-bit Latin-1 and ISO-8859-2 text with CHARSET shown right, UTF-8 unchanged, LANG=C.UTF-8 in the session"
         }
       ],
       "first_added": "2026-10-24",
