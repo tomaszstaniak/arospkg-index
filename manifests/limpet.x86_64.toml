@@ -1,17 +1,17 @@
-# Limpet 0.16.1: the list of TAB matches takes the arrow keys, Page Up/Down, Enter, Esc, the mouse wheel
-# and clicks. 0.16.0 brought the list, descriptions of options and subcommands of subcommands.
-# Release assets downloaded and SHA-256 checked. Runtime scope: limpet/doc/verification-0.16.1.md.
+# Limpet 0.16.2: letters from programs that write the system's 8-bit character set (List, Echo, C programs)
+# are read through ENV:CHARSET or Latin-1; a Shell in Limpet gets LANG=C.UTF-8.
+# Release assets downloaded and SHA-256 checked. Runtime scope: limpet/doc/verification-0.16.2.md.
 status          = "approved"
 id              = "limpet"
-version         = "0.16.1"
+version         = "0.16.2"
 revision        = 1
 summary         = "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow"
 arch            = "x86_64"
 abi             = "v11"
 category        = "utility/shell"
-url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.1/Limpet-0.16.1-aros-x86_64-abiv11-pc.zip"
-size            = 7581596
-sha256          = "6e9086bb1f592c3c3d9b7419456ba2068b878728981760c83203529c685b0abd"
+url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-x86_64-abiv11-pc.zip"
+size            = 7582125
+sha256          = "55adb7c21c312aff83384e559f97118822aa9852a3f21b0ec4e3aeee79c50622"
 kind            = "app"
 
 depends         = []
@@ -19,7 +19,7 @@ depends_checked = true
 subdir          = "Limpet"
 icon            = "Limpet.info"   # the drawer icon, beside Limpet/ at the archive root
 installs_on     = ["aros-one"]
-runs_on         = ["aros-one"]   # 0.16.1 run from the unpacked archive on AROS One 1.3, 2026-11-30 (runtime-tests/)
+runs_on         = ["aros-one"]   # 0.16.2 run from the unpacked archive on AROS One 1.3, 2026-12-02 (runtime-tests/)
 does_not_run_on = ["mainline-x86_64"] # ABIv11 binary; mainline is ABIv1
 
 # Libraries the binary opens that AROS One supplies. The system font
@@ -49,5 +49,5 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/limpet"
-revision   = "v0.16.1"
+revision   = "v0.16.2"
 built_with = "abiv11-x86_64, GCC 10.5.0"
