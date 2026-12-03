@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "arospkg",
+ "arch": "x86_64",
+ "abi": "v1",
+ "date": "2026-12-03",
+ "sha256": "e1dc42b164b0661edcc1b73991a9599c84ff7a14cd4e3ecad20e2dd553c697cc",
+ "size": 925959,
+ "manifest_digest": "eb97e5cdd7a9f0bc83d9acc0e25318118c829469a96ccfe28c7d4f0bc4e27fbb",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 1378536,
+  "unpacked": 2680792,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "13 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 1378536 bytes (arospkg-0.8.6.x86_64-aros-v1/PkgManager), 2680792 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "2 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
