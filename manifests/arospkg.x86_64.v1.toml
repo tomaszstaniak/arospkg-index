@@ -1,0 +1,62 @@
+# arospkg 0.8.6 for mainline AROS x86_64 (ABIv1), built with the SDK of the
+# nightly 2026-11-24: needs a nightly of 2026-11-24 or later.
+# installs_on stays empty: these bytes ran on mainline x86_64 nightly
+# 2026-11-24 (QEMU, 2026-11-28) from a drawer (apkg updated the catalogue,
+# installed, verified and removed eza; PkgManager showed its list with icons
+# and installed fastfetch from a row), but apkg did not install itself there.
+
+status          = "approved"
+id              = "arospkg"
+version         = "0.8.6"
+summary         = "Package manager for AROS: find, install, start, update and remove programs"
+arch            = "x86_64"
+abi             = "v1"
+category        = "utility/system"
+url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.x86_64-aros-v1.zip"
+size            = 925959
+sha256          = "e1dc42b164b0661edcc1b73991a9599c84ff7a14cd4e3ecad20e2dd553c697cc"
+kind            = "app"
+license         = "MIT"
+
+depends         = []
+depends_checked = true
+subdir          = "arospkg-0.8.6.x86_64-aros-v1"
+installs_on     = []
+does_not_run_on = []
+post_install_notes = [
+  "Needs an AROS nightly of 2026-11-24 or later.",
+]
+
+[[requires_system]]
+type = "library"
+id   = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id   = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id   = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id   = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id   = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id   = "diskfont.library"
+
+# PkgManager starts from its icon; the archive carries the same table as
+# application.json.
+[launch]
+executable = "PkgManager"
+mode       = "workbench"
+
+[source]
+repository = "https://github.com/tomaszstaniak/arospkg"
+revision   = "v0.8.6"
