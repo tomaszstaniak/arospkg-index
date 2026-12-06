@@ -11,3 +11,14 @@ machine = "QEMU raspi3b"
 result  = "passed"
 checked = ["start", "run"]
 note    = "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
+
+[[test]]
+sha256  = "5432f0171d312b5b15e6fe17a25cd744952a6f82f4e4676af0c25fca68805a3e"
+date    = "2026-12-06"
+system  = "AROS Raspberry Pi nightly 2026-11-24"
+arch    = "aarch64"
+abi     = "v1"
+machine = "QEMU raspi3b"
+result  = "passed"
+checked = ["install", "verify", "run", "remove"]
+note    = "1.9.3-r2: apkg 0.8.6 from the public catalogue; verify ok; all compressors from a Shell; apkg run and ARexx QUIT"
