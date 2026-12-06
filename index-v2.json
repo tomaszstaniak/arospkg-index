@@ -7647,6 +7647,172 @@
       "app_first_added": "2026-09-19"
     },
     {
+      "id": "imageoptim",
+      "version": "1.9.3",
+      "summary": "Makes PNG, JPEG, GIF and SVG files smaller",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "graphics/convert",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 6117923,
+      "sha256": "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "freetype2.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "ImageOptim",
+      "icon": "ImageOptim.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-imageoptim",
+      "license": "GPL-2.0-or-later; compressors: own licences",
+      "launch": {
+        "executable": "ImageOptim",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-06",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi nightly 2026-11-24",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b",
+          "date": "2026-12-06",
+          "result": "passed",
+          "checked": [
+            "start",
+            "run"
+          ],
+          "note": "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
+        }
+      ],
+      "first_added": "2026-12-06",
+      "app_first_added": "2026-12-06"
+    },
+    {
+      "id": "imageoptim",
+      "version": "1.9.3",
+      "summary": "Makes PNG, JPEG, GIF and SVG files smaller",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "graphics/convert",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 6747522,
+      "sha256": "1bdf3a0a7a4f153794eac59c579455d73690b398206be39858ce3b598a6ba8fa",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "freetype2.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "ImageOptim",
+      "icon": "ImageOptim.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-imageoptim",
+      "license": "GPL-2.0-or-later; compressors: own licences",
+      "launch": {
+        "executable": "ImageOptim",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-06",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "AROS x86_64 ABIv1 nightly 2026-12-01",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU pc",
+          "date": "2026-12-06",
+          "result": "passed",
+          "checked": [
+            "start",
+            "run"
+          ],
+          "note": "1.9.3-r1: unpacked with UnZip, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
+        }
+      ],
+      "first_added": "2026-12-06",
+      "app_first_added": "2026-12-06"
+    },
+    {
       "id": "isomaker",
       "version": "1.0",
       "summary": "Create an ISO CD from DOS",

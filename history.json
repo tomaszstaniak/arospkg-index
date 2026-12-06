@@ -417,6 +417,14 @@
    "first_added": "2026-09-19",
    "commit": "206e013c694d"
   },
+  "imageoptim/aarch64/v1": {
+   "first_added": "2026-12-06",
+   "commit": "408b83ebf334"
+  },
+  "imageoptim/x86_64/v1": {
+   "first_added": "2026-12-06",
+   "commit": "408b83ebf334"
+  },
   "isomaker-gui/x86_64/v11": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774"
@@ -1118,6 +1126,10 @@
   "iconmake": {
    "first_added": "2026-09-19",
    "commit": "206e013c694d"
+  },
+  "imageoptim": {
+   "first_added": "2026-12-06",
+   "commit": "408b83ebf334"
   },
   "isomaker": {
    "first_added": "2026-09-19",

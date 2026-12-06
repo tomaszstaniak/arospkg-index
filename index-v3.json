@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "https://archives.arosworld.org/share/FULLINDEX.readme",
   "media_bundle": {
-    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-5c30cb8d.zip",
-    "sha256": "5c30cb8d792f9b77b4e11c548e9e05d876c71bf973bb69039bf3e6644b7f7a87",
-    "size": 616703
+    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-0c15a132.zip",
+    "sha256": "0c15a132eaf6c6f69b3681834366e86d5ef80f4ebb177b28f7d60f51e5652667",
+    "size": 622036
   },
   "packages": [
     {
@@ -10423,6 +10423,308 @@
           "width": 24,
           "height": 24
         }
+      }
+    },
+    {
+      "id": "imageoptim",
+      "version": "1.9.3",
+      "summary": "Makes PNG, JPEG, GIF and SVG files smaller",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "graphics/convert",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 6117923,
+      "sha256": "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "freetype2.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "ImageOptim",
+      "icon": "ImageOptim.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-imageoptim",
+      "license": "GPL-2.0-or-later; compressors: own licences",
+      "launch": {
+        "executable": "ImageOptim",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-06",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi nightly 2026-11-24",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b",
+          "date": "2026-12-06",
+          "result": "passed",
+          "checked": [
+            "start",
+            "run"
+          ],
+          "note": "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
+        }
+      ],
+      "first_added": "2026-12-06",
+      "app_first_added": "2026-12-06",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/2e71fb0b-icon.png",
+          "sha256": "2e71fb0b5751ad4f2a71f41330c8b089d04466c8a4121c4940e5c9d69792ef46",
+          "size": 3785,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/a4024a96-icon-small.png",
+          "sha256": "a4024a9657ca60c59ac76fde9101a80926dc3901c9141d7d8aa7022e0d37c0c1",
+          "size": 1308,
+          "width": 24,
+          "height": 24
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "The window after optimizing two files",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/4ba511df-1-full.png",
+              "sha256": "4ba511df9ced9602167960aadaa9f46ea51a5396b67d2c6453917bdad4ba8f81",
+              "size": 12373,
+              "width": 630,
+              "height": 302
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/260576d8-1-view.png",
+              "sha256": "260576d837f40a3000ab4101abbe5e4cb76e92cf370bb1b68f5976a7761ab2ba",
+              "size": 12440,
+              "width": 630,
+              "height": 302
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/249a50ce-1-thumb.png",
+              "sha256": "249a50cea475c4b5b1c74096c5de1eecddc91d35cefee1c8b934ca8605d8ed6d",
+              "size": 5974,
+              "width": 160,
+              "height": 77
+            }
+          },
+          {
+            "type": "screenshot",
+            "caption": "Settings: the JPEG page",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/efe7d202-2-full.png",
+              "sha256": "efe7d202f13a667e2664d59bea472e31c01fdb9d8205695c806bc6f54fbe13bf",
+              "size": 5487,
+              "width": 402,
+              "height": 238
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/f9222e77-2-view.png",
+              "sha256": "f9222e77f6ec041840425cb2f692c5f9776708a54b7bcd9684d704922db585cd",
+              "size": 5650,
+              "width": 402,
+              "height": 238
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/0ba9331d-2-thumb.png",
+              "sha256": "0ba9331d1b4a066fca57609522c9a2cb3ccb7c5200baaccd317c1f9beede5622",
+              "size": 12766,
+              "width": 160,
+              "height": 95
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "imageoptim",
+      "version": "1.9.3",
+      "summary": "Makes PNG, JPEG, GIF and SVG files smaller",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "graphics/convert",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 6747522,
+      "sha256": "1bdf3a0a7a4f153794eac59c579455d73690b398206be39858ce3b598a6ba8fa",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "freetype2.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "ImageOptim",
+      "icon": "ImageOptim.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/tomaszstaniak/aros-imageoptim",
+      "license": "GPL-2.0-or-later; compressors: own licences",
+      "launch": {
+        "executable": "ImageOptim",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-06",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [
+        {
+          "system": "AROS x86_64 ABIv1 nightly 2026-12-01",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU pc",
+          "date": "2026-12-06",
+          "result": "passed",
+          "checked": [
+            "start",
+            "run"
+          ],
+          "note": "1.9.3-r1: unpacked with UnZip, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
+        }
+      ],
+      "first_added": "2026-12-06",
+      "app_first_added": "2026-12-06",
+      "media": {
+        "icon": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/2e71fb0b-icon.png",
+          "sha256": "2e71fb0b5751ad4f2a71f41330c8b089d04466c8a4121c4940e5c9d69792ef46",
+          "size": 3785,
+          "width": 64,
+          "height": 64
+        },
+        "icon_small": {
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/a4024a96-icon-small.png",
+          "sha256": "a4024a9657ca60c59ac76fde9101a80926dc3901c9141d7d8aa7022e0d37c0c1",
+          "size": 1308,
+          "width": 24,
+          "height": 24
+        },
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "The window after optimizing two files",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/4ba511df-1-full.png",
+              "sha256": "4ba511df9ced9602167960aadaa9f46ea51a5396b67d2c6453917bdad4ba8f81",
+              "size": 12373,
+              "width": 630,
+              "height": 302
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/260576d8-1-view.png",
+              "sha256": "260576d837f40a3000ab4101abbe5e4cb76e92cf370bb1b68f5976a7761ab2ba",
+              "size": 12440,
+              "width": 630,
+              "height": 302
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/249a50ce-1-thumb.png",
+              "sha256": "249a50cea475c4b5b1c74096c5de1eecddc91d35cefee1c8b934ca8605d8ed6d",
+              "size": 5974,
+              "width": 160,
+              "height": 77
+            }
+          },
+          {
+            "type": "screenshot",
+            "caption": "Settings: the JPEG page",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/efe7d202-2-full.png",
+              "sha256": "efe7d202f13a667e2664d59bea472e31c01fdb9d8205695c806bc6f54fbe13bf",
+              "size": 5487,
+              "width": 402,
+              "height": 238
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/f9222e77-2-view.png",
+              "sha256": "f9222e77f6ec041840425cb2f692c5f9776708a54b7bcd9684d704922db585cd",
+              "size": 5650,
+              "width": 402,
+              "height": 238
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/0ba9331d-2-thumb.png",
+              "sha256": "0ba9331d1b4a066fca57609522c9a2cb3ccb7c5200baaccd317c1f9beede5622",
+              "size": 12766,
+              "width": 160,
+              "height": 95
+            }
+          }
+        ]
       }
     },
     {

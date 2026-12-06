@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "imageoptim",
+ "arch": "aarch64",
+ "abi": "v1",
+ "date": "2026-12-06",
+ "sha256": "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee",
+ "size": 6117923,
+ "manifest_digest": "a6e41d1388edf5b96b098494f1318714faabab4b4d821f2cb0368e37147386ca",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 3194024,
+  "unpacked": 21431840,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "334 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 3194024 bytes (ImageOptim/Tools/oxipng), 21431840 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "11 ELF file(s) for aarch64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

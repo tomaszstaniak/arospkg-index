@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "imageoptim",
+ "arch": "x86_64",
+ "abi": "v1",
+ "date": "2026-12-06",
+ "sha256": "1bdf3a0a7a4f153794eac59c579455d73690b398206be39858ce3b598a6ba8fa",
+ "size": 6747522,
+ "manifest_digest": "64067c990e2d69e5bbe07298142014d8251f8431e5dc268af4dbb68d7667d705",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 4495736,
+  "unpacked": 26833961,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "330 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 4495736 bytes (ImageOptim/Tools/guetzli), 26833961 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "11 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
