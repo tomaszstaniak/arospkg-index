@@ -10,4 +10,4 @@ abi     = "v1"
 machine = "QEMU raspi3b"
 result  = "passed"
 checked = ["start", "run"]
-note    = "1.9.3-r1: archive files copied, not through apkg; apkg 0.8.6 run --check ok; started from its icon, PNG in the window, JPEG from a Shell, both reopened in MultiView"
+note    = "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
