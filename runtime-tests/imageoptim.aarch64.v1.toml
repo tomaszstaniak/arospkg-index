@@ -1,0 +1,13 @@
+# Runtime tests of imageoptim aarch64/v1: maintainer records, each for the archive
+# bytes named by its sha256. Source: maintainer test logs, kept outside the catalogue repository.
+
+[[test]]
+sha256  = "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee"
+date    = "2026-12-06"
+system  = "AROS Raspberry Pi nightly 2026-11-24"
+arch    = "aarch64"
+abi     = "v1"
+machine = "QEMU raspi3b"
+result  = "passed"
+checked = ["start", "run"]
+note    = "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"

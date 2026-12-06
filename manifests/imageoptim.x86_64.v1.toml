@@ -1,0 +1,49 @@
+# Written by apkg-pack submit from the archive's .arospkg/manifest.toml.
+# Do not edit: a maintainer's change goes in overrides/imageoptim.x86_64.v1.toml, which
+# every later submission applies again.
+
+id              = "imageoptim"
+version         = "1.9.3"
+revision        = 1
+summary         = "Makes PNG, JPEG, GIF and SVG files smaller"
+category        = "graphics/convert"
+license         = "GPL-2.0-or-later; compressors: own licences"
+kind            = "app"
+arch            = "x86_64"
+abi             = "v1"
+subdir          = "ImageOptim"
+icon            = "ImageOptim.info"
+depends         = []
+depends_checked = true
+sha256          = "1bdf3a0a7a4f153794eac59c579455d73690b398206be39858ce3b598a6ba8fa"
+size            = 6747522
+status          = "approved"
+url             = "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-x86_64-abiv1-pc.zip"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "freetype2.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[launch]
+executable = "ImageOptim"
+mode = "workbench"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-imageoptim"
+revision = "v1.9.3-r1"
