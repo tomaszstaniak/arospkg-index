@@ -2,9 +2,9 @@
   "schema": 1,
   "source": "https://archives.arosworld.org/share/FULLINDEX.readme",
   "media_bundle": {
-    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-0c15a132.zip",
-    "sha256": "0c15a132eaf6c6f69b3681834366e86d5ef80f4ebb177b28f7d60f51e5652667",
-    "size": 622036
+    "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/icons-6877ee67.zip",
+    "sha256": "6877ee671ec4781be9ea4638fe1fa1cd97540e35f7120b0c750647164fdf6f8f",
+    "size": 623725
   },
   "packages": [
     {
@@ -10432,9 +10432,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 6117923,
-      "sha256": "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r2/ImageOptim-1.9.3-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 6121068,
+      "sha256": "5432f0171d312b5b15e6fe17a25cd744952a6f82f4e4676af0c25fca68805a3e",
       "depends": [],
       "requires_system": [
         {
@@ -10465,7 +10465,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -10490,35 +10490,21 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-12-06",
-          "result": "passed",
-          "checked": [
-            "start",
-            "run"
-          ],
-          "note": "1.9.3-r1: files copied, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/2e71fb0b-icon.png",
-          "sha256": "2e71fb0b5751ad4f2a71f41330c8b089d04466c8a4121c4940e5c9d69792ef46",
-          "size": 3785,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/5c645ffe-icon.png",
+          "sha256": "5c645ffe627667d0bac03b930bec8059674a8d5cf08582b3aaa86127c2949544",
+          "size": 5292,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/a4024a96-icon-small.png",
-          "sha256": "a4024a9657ca60c59ac76fde9101a80926dc3901c9141d7d8aa7022e0d37c0c1",
-          "size": 1308,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/667a1eec-icon-small.png",
+          "sha256": "667a1eec63aded649c0f5fba1a1d2d90ea169f6841320f536407660759187942",
+          "size": 1490,
           "width": 24,
           "height": 24
         },
@@ -10583,9 +10569,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 6747522,
-      "sha256": "1bdf3a0a7a4f153794eac59c579455d73690b398206be39858ce3b598a6ba8fa",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r2/ImageOptim-1.9.3-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 6749651,
+      "sha256": "d01f2d1ccc575a4eda5bfe7e638c481fb06cbf94eef89abe22a18ca0c9913e5d",
       "depends": [],
       "requires_system": [
         {
@@ -10616,7 +10602,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -10641,35 +10627,21 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS x86_64 ABIv1 nightly 2026-12-01",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU pc",
-          "date": "2026-12-06",
-          "result": "passed",
-          "checked": [
-            "start",
-            "run"
-          ],
-          "note": "1.9.3-r1: unpacked with UnZip, not via apkg; apkg run --check ok; started from its icon; PNG in the window, JPEG from a Shell; both reopened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "media": {
         "icon": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/2e71fb0b-icon.png",
-          "sha256": "2e71fb0b5751ad4f2a71f41330c8b089d04466c8a4121c4940e5c9d69792ef46",
-          "size": 3785,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/5c645ffe-icon.png",
+          "sha256": "5c645ffe627667d0bac03b930bec8059674a8d5cf08582b3aaa86127c2949544",
+          "size": 5292,
           "width": 64,
           "height": 64
         },
         "icon_small": {
-          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/a4024a96-icon-small.png",
-          "sha256": "a4024a9657ca60c59ac76fde9101a80926dc3901c9141d7d8aa7022e0d37c0c1",
-          "size": 1308,
+          "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/667a1eec-icon-small.png",
+          "sha256": "667a1eec63aded649c0f5fba1a1d2d90ea169f6841320f536407660759187942",
+          "size": 1490,
           "width": 24,
           "height": 24
         },
