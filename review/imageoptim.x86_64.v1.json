@@ -5,13 +5,13 @@
  "arch": "x86_64",
  "abi": "v1",
  "date": "2026-12-06",
- "sha256": "d01f2d1ccc575a4eda5bfe7e638c481fb06cbf94eef89abe22a18ca0c9913e5d",
- "size": 6749651,
- "manifest_digest": "0023013c1471dc8f5bf72807ac3cf7b9442bbbcc06ee2cbc876993eb2a19114f",
+ "sha256": "ba72f0e2e762dc3d15402e073a9028eee0c394beb7ad21331de65f0d234d6b1c",
+ "size": 6773140,
+ "manifest_digest": "e3dbfadc7a33fc6912a29be80a4bfe938994258ac6961b9d5e56d144d74a6891",
  "result": "passed",
  "sizes": {
   "largest_member": 4495736,
-  "unpacked": 26836694,
+  "unpacked": 26881547,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "330 members"
+   "detail": "365 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 4495736 bytes (ImageOptim/Tools/guetzli), 26836694 bytes unpacked"
+   "detail": "largest member 4495736 bytes (ImageOptim/Tools/guetzli), 26881547 bytes unpacked"
   },
   {
    "name": "paths",
