@@ -4,7 +4,7 @@
 
 id              = "imageoptim"
 version         = "1.9.3"
-revision        = 1
+revision        = 2
 summary         = "Makes PNG, JPEG, GIF and SVG files smaller"
 category        = "graphics/convert"
 license         = "GPL-2.0-or-later; compressors: own licences"
@@ -15,10 +15,10 @@ subdir          = "ImageOptim"
 icon            = "ImageOptim.info"
 depends         = []
 depends_checked = true
-sha256          = "3e8493ee32a4c5551350f5ebb7d8d372ef03499a4fe0276ad6882d2ec69d3eee"
-size            = 6117923
+sha256          = "5432f0171d312b5b15e6fe17a25cd744952a6f82f4e4676af0c25fca68805a3e"
+size            = 6121068
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r1/ImageOptim-1.9.3-r1-aros-aarch64-abiv1-raspi.zip"
+url             = "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r2/ImageOptim-1.9.3-r2-aros-aarch64-abiv1-raspi.zip"
 
 [[requires_system]]
 type = "library"
@@ -46,4 +46,4 @@ mode = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-imageoptim"
-revision = "v1.9.3-r1"
+revision = "v1.9.3-r2"
