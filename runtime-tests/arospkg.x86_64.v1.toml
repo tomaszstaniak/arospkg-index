@@ -12,3 +12,14 @@ machine = "QEMU (TCG)"
 result = "passed"
 checked = ["run", "verify"]
 note = "0.8.6: update, install, verify and remove of eza; PkgManager showed the catalogue with icons and installed fastfetch from its row"
+
+[[test]]
+sha256 = "5275a0a9d4e53a81ce1c20782f51c7835289191859f2d65bd8857dcb39f8ec52"
+date = "2026-12-07"
+system = "AROS mainline x86_64 nightly 2026-12-01"
+arch = "x86_64"
+abi = "v1"
+machine = "QEMU (TCG)"
+result = "passed"
+checked = ["run", "verify"]
+note = "0.8.7: update, install, verify, remove of imageoptim (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
