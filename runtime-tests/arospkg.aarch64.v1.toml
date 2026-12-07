@@ -55,3 +55,14 @@ machine = "QEMU raspi3b"
 result = "passed"
 checked = ["run", "verify"]
 note = "0.8.6: update, install and verify of eza; PkgManager showed the catalogue with icons and installed fastfetch from its row"
+
+[[test]]
+sha256 = "7240b0212e5916f2c8f4f61c1af0c6ffcd0b20b21d58fa5038fa33ae27cd3523"
+date = "2026-12-07"
+system = "AROS Raspberry Pi nightly 2026-11-24"
+arch = "aarch64"
+abi = "v1"
+machine = "QEMU raspi3b"
+result = "passed"
+checked = ["run", "verify"]
+note = "0.8.7: update, install, verify, remove of imageoptim (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"

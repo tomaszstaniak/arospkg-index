@@ -1,3 +1,5 @@
+# arospkg 0.8.7: the requirement check reads a library's version from its
+# file in LIBS: instead of opening it; --version without build paths.
 # arospkg 0.8.6 for mainline AROS x86_64 (ABIv1), built with the SDK of the
 # nightly 2026-11-24: needs a nightly of 2026-11-24 or later.
 # installs_on stays empty: these bytes ran on mainline x86_64 nightly
@@ -7,20 +9,20 @@
 
 status          = "approved"
 id              = "arospkg"
-version         = "0.8.6"
+version         = "0.8.7"
 summary         = "Package manager for AROS: find, install, start, update and remove programs"
 arch            = "x86_64"
 abi             = "v1"
 category        = "utility/system"
-url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.x86_64-aros-v1.zip"
-size            = 925959
-sha256          = "e1dc42b164b0661edcc1b73991a9599c84ff7a14cd4e3ecad20e2dd553c697cc"
+url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.x86_64-aros-v1.zip"
+size            = 927834
+sha256          = "5275a0a9d4e53a81ce1c20782f51c7835289191859f2d65bd8857dcb39f8ec52"
 kind            = "app"
 license         = "MIT"
 
 depends         = []
 depends_checked = true
-subdir          = "arospkg-0.8.6.x86_64-aros-v1"
+subdir          = "arospkg-0.8.7.x86_64-aros-v1"
 installs_on     = []
 does_not_run_on = []
 post_install_notes = [
@@ -59,4 +61,4 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/arospkg"
-revision   = "v0.8.6"
+revision   = "v0.8.7"

@@ -1,3 +1,5 @@
+# arospkg 0.8.7: the requirement check reads a library's version from its
+# file in LIBS: instead of opening it; --version without build paths.
 # arospkg 0.8.6: an archive may be 1 GiB (64 MiB before), one file of a ZIP
 # 1 GiB, all files 2 GiB; a download is written to the disk as it arrives.
 # PkgManager: Upgrade all... above the list; Update index is a button again.
@@ -18,20 +20,20 @@
 
 status          = "approved"
 id              = "arospkg"
-version         = "0.8.6"
+version         = "0.8.7"
 summary         = "Package manager for AROS: find, install, start, update and remove programs"
 arch            = "aarch64"
 abi             = "v1"
 category        = "utility/system"
-url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.aarch64-aros-raspi.zip"
-size            = 1052284
-sha256          = "e78d5316aeca66a562ae2902f71e01a489332adafc69b5b274f542f6a87ee27a"
+url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.aarch64-aros-raspi.zip"
+size            = 1053263
+sha256          = "7240b0212e5916f2c8f4f61c1af0c6ffcd0b20b21d58fa5038fa33ae27cd3523"
 kind            = "app"
 license         = "MIT"
 
 depends         = []
 depends_checked = true
-subdir          = "arospkg-0.8.6.aarch64-aros-raspi"
+subdir          = "arospkg-0.8.7.aarch64-aros-raspi"
 installs_on     = []
 does_not_run_on = []
 
@@ -67,4 +69,4 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/arospkg"
-revision   = "v0.8.6"
+revision   = "v0.8.7"

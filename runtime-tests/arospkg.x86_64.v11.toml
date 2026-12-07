@@ -166,3 +166,14 @@ machine = "QEMU (TCG)"
 result = "passed"
 checked = ["run", "verify"]
 note = "0.8.6: update, install, verify and remove of eza; PkgManager installed and removed fastfetch through its ARexx port"
+
+[[test]]
+sha256 = "9148d578e1281517d7e75b6de27410cc6a7c05849b6b8306307737c362fcffb3"
+date = "2026-12-07"
+system = "AROS One 1.3"
+arch = "x86_64"
+abi = "v11"
+machine = "QEMU (TCG)"
+result = "passed"
+checked = ["run", "verify"]
+note = "0.8.7: update, install, verify, remove of jumpstart (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
