@@ -974,14 +974,14 @@
     },
     {
       "id": "arospkg",
-      "version": "0.8.6",
+      "version": "0.8.7",
       "summary": "Package manager for AROS: find, install, start, update and remove programs",
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/system",
-      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.aarch64-aros-raspi.zip",
-      "size": 1052284,
-      "sha256": "e78d5316aeca66a562ae2902f71e01a489332adafc69b5b274f542f6a87ee27a",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.aarch64-aros-raspi.zip",
+      "size": 1053263,
+      "sha256": "7240b0212e5916f2c8f4f61c1af0c6ffcd0b20b21d58fa5038fa33ae27cd3523",
       "depends": [],
       "requires_system": [
         {
@@ -1013,7 +1013,7 @@
       "runs_on": [],
       "does_not_run_on": [],
       "kind": "app",
-      "subdir": "arospkg-0.8.6.aarch64-aros-raspi",
+      "subdir": "arospkg-0.8.7.aarch64-aros-raspi",
       "icon": "",
       "install": {},
       "source": "https://github.com/tomaszstaniak/arospkg",
@@ -1026,7 +1026,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-07",
         "checked": [
           "metadata",
           "download",
@@ -1042,17 +1042,17 @@
       },
       "runtime_tests": [
         {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
+          "system": "AROS Raspberry Pi nightly 2026-11-24",
           "arch": "aarch64",
           "abi": "v1",
           "machine": "QEMU raspi3b",
-          "date": "2026-11-28",
+          "date": "2026-12-07",
           "result": "passed",
           "checked": [
             "run",
             "verify"
           ],
-          "note": "0.8.6: update, install and verify of eza; PkgManager showed the catalogue with icons and installed fastfetch from its row"
+          "note": "0.8.7: update, install, verify, remove of imageoptim (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
         }
       ],
       "first_added": "2026-10-04",
@@ -1111,14 +1111,14 @@
     },
     {
       "id": "arospkg",
-      "version": "0.8.6",
+      "version": "0.8.7",
       "summary": "Package manager for AROS: find, install, start, update and remove programs",
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/system",
-      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.x86_64-aros-v1.zip",
-      "size": 925959,
-      "sha256": "e1dc42b164b0661edcc1b73991a9599c84ff7a14cd4e3ecad20e2dd553c697cc",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.x86_64-aros-v1.zip",
+      "size": 927834,
+      "sha256": "5275a0a9d4e53a81ce1c20782f51c7835289191859f2d65bd8857dcb39f8ec52",
       "depends": [],
       "requires_system": [
         {
@@ -1150,7 +1150,7 @@
       "runs_on": [],
       "does_not_run_on": [],
       "kind": "app",
-      "subdir": "arospkg-0.8.6.x86_64-aros-v1",
+      "subdir": "arospkg-0.8.7.x86_64-aros-v1",
       "icon": "",
       "install": {},
       "source": "https://github.com/tomaszstaniak/arospkg",
@@ -1166,7 +1166,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-03",
+        "date": "2026-12-07",
         "checked": [
           "metadata",
           "download",
@@ -1182,17 +1182,17 @@
       },
       "runtime_tests": [
         {
-          "system": "AROS mainline x86_64 nightly 2026-11-24",
+          "system": "AROS mainline x86_64 nightly 2026-12-01",
           "arch": "x86_64",
           "abi": "v1",
           "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
+          "date": "2026-12-07",
           "result": "passed",
           "checked": [
             "run",
             "verify"
           ],
-          "note": "0.8.6: update, install, verify and remove of eza; PkgManager showed the catalogue with icons and installed fastfetch from its row"
+          "note": "0.8.7: update, install, verify, remove of imageoptim (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
         }
       ],
       "first_added": "2026-12-03",
@@ -1200,14 +1200,14 @@
     },
     {
       "id": "arospkg",
-      "version": "0.8.6",
+      "version": "0.8.7",
       "summary": "Package manager for AROS: find, install, start, update and remove programs",
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/system",
-      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.6/arospkg-0.8.6.x86_64-aros-v11.zip",
-      "size": 959082,
-      "sha256": "ddf391be5296f7ada5c2fc8f71bf027b94080036a039e63cc5988d1fb263965e",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.x86_64-aros-v11.zip",
+      "size": 959857,
+      "sha256": "9148d578e1281517d7e75b6de27410cc6a7c05849b6b8306307737c362fcffb3",
       "depends": [],
       "requires_system": [
         {
@@ -1239,7 +1239,7 @@
         "mainline-x86_64"
       ],
       "kind": "app",
-      "subdir": "arospkg-0.8.6.x86_64-aros-v11",
+      "subdir": "arospkg-0.8.7.x86_64-aros-v11",
       "icon": "",
       "install": {},
       "source": "https://github.com/tomaszstaniak/arospkg",
@@ -1252,7 +1252,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-07",
         "checked": [
           "metadata",
           "download",
@@ -1272,13 +1272,13 @@
           "arch": "x86_64",
           "abi": "v11",
           "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
+          "date": "2026-12-07",
           "result": "passed",
           "checked": [
             "run",
             "verify"
           ],
-          "note": "0.8.6: update, install, verify and remove of eza; PkgManager installed and removed fastfetch through its ARexx port"
+          "note": "0.8.7: update, install, verify, remove of jumpstart (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
         }
       ],
       "first_added": "2026-10-04",
