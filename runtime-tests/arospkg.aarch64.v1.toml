@@ -66,3 +66,14 @@ machine = "QEMU raspi3b"
 result = "passed"
 checked = ["run", "verify"]
 note = "0.8.7: update, install, verify, remove of imageoptim (needs freetype2.library, read from LIBS:); a second apkg in the same Shell wrote its output correctly"
+
+[[test]]
+sha256 = "b53fee27823d4f5f5caa509ba336c6b2d335874085be0fb80f21de7d16c9e902"
+date = "2026-12-08"
+system = "AROS Raspberry Pi nightly 2026-11-24"
+arch = "aarch64"
+abi = "v1"
+machine = "QEMU raspi3b"
+result = "passed"
+checked = ["run", "verify"]
+note = "0.8.8: update, recent, install, verify, remove of fastfetch; PkgManager started, New and updated listed"

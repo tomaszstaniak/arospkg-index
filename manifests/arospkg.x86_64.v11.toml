@@ -1,3 +1,5 @@
+# arospkg 0.8.8: New and updated (PkgManager) and apkg recent list new
+# versions by the day the catalogue published them.
 # arospkg 0.8.7: the requirement check reads a library's version from its
 # file in LIBS: instead of opening it; --version without build paths.
 # arospkg 0.8.6: an archive may be 1 GiB (64 MiB before), one file of a ZIP
@@ -20,20 +22,20 @@
 
 status          = "approved"
 id              = "arospkg"
-version         = "0.8.7"
+version         = "0.8.8"
 summary         = "Package manager for AROS: find, install, start, update and remove programs"
 arch            = "x86_64"
 abi             = "v11"
 category        = "utility/system"
-url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.7/arospkg-0.8.7.x86_64-aros-v11.zip"
-size            = 959857
-sha256          = "9148d578e1281517d7e75b6de27410cc6a7c05849b6b8306307737c362fcffb3"
+url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.8/arospkg-0.8.8.x86_64-aros-v11.zip"
+size            = 960810
+sha256          = "d0f86c37909b422667a801a32ca95a36dda554542b89b1a9a3970c7f4577e85e"
 kind            = "app"
 license         = "MIT"
 
 depends         = []
 depends_checked = true
-subdir          = "arospkg-0.8.7.x86_64-aros-v11"
+subdir          = "arospkg-0.8.8.x86_64-aros-v11"
 installs_on     = ["aros-one"]
 does_not_run_on = ["mainline-x86_64"]
 
@@ -65,4 +67,4 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/arospkg"
-revision   = "v0.8.7"
+revision   = "v0.8.8"
