@@ -76,6 +76,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ab3dhd/c4f44b9c-icon.png",
@@ -156,6 +157,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/alac/0ebb5aef-icon.png",
@@ -242,6 +244,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/alac/0ebb5aef-icon.png",
@@ -310,6 +313,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/amiberry/15517b89-icon.png",
@@ -390,6 +394,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/antiword/8c7756d7-icon.png",
@@ -532,6 +537,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/antiword/8c7756d7-icon.png",
@@ -618,6 +624,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/apotris/189c93d6-icon.png",
@@ -722,6 +729,7 @@
       ],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/arca/5fc7331a-icon.png",
@@ -853,6 +861,7 @@
       ],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/arca/5fc7331a-icon.png",
@@ -979,6 +988,7 @@
       ],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-16",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/arca/5fc7331a-icon.png",
@@ -1127,6 +1137,7 @@
       ],
       "first_added": "2026-11-06",
       "app_first_added": "2026-11-06",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/04d922dc-icon.png",
@@ -1233,6 +1244,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-06",
       "app_first_added": "2026-11-06",
+      "updated": "2026-11-06",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/aroscapture/04d922dc-icon.png",
@@ -1334,7 +1346,8 @@
         }
       ],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arospkg",
@@ -1385,7 +1398,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-11-13"
     },
     {
       "id": "arospkg",
@@ -1474,7 +1488,8 @@
         }
       ],
       "first_added": "2026-12-03",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arospkg",
@@ -1560,7 +1575,8 @@
         }
       ],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arrakis",
@@ -1632,7 +1648,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "arrakis",
@@ -1706,7 +1723,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "badapple",
@@ -1783,6 +1801,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/badapple/d8059f36-icon.png",
@@ -1869,6 +1888,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/badapple/d8059f36-icon.png",
@@ -2011,6 +2031,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/bin2iso/0ebb5aef-icon.png",
@@ -2157,6 +2178,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/blips/ccfc9f47-icon.png",
@@ -2270,6 +2292,7 @@
       ],
       "first_added": "2026-11-04",
       "app_first_added": "2026-10-19",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/boxer/36e0adaa-icon.png",
@@ -2389,6 +2412,7 @@
       ],
       "first_added": "2026-11-04",
       "app_first_added": "2026-10-19",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/boxer/36e0adaa-icon.png",
@@ -2532,6 +2556,7 @@
       ],
       "first_added": "2026-10-19",
       "app_first_added": "2026-10-19",
+      "updated": "2026-11-04",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/boxer/36e0adaa-icon.png",
@@ -2616,6 +2641,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/boy/71ff9f07-icon.png",
@@ -2706,6 +2732,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/boy/71ff9f07-icon.png",
@@ -2792,6 +2819,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/breakhack/c4f44b9c-icon.png",
@@ -2893,6 +2921,7 @@
       ],
       "first_added": "2026-11-07",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/burntime/408f1362-icon.png",
@@ -2995,6 +3024,7 @@
       ],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/burntime/408f1362-icon.png",
@@ -3081,6 +3111,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-05",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/burntime/408f1362-icon.png",
@@ -3166,7 +3197,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "cadcraft",
@@ -3254,6 +3286,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -3400,6 +3433,7 @@
       ],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -3548,6 +3582,7 @@
       ],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
+      "updated": "2026-11-13",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -3661,6 +3696,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ccd2cue/0ebb5aef-icon.png",
@@ -3803,6 +3839,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ccd2iso/0ebb5aef-icon.png",
@@ -3893,6 +3930,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/davegnukem/ccfc9f47-icon.png",
@@ -3977,6 +4015,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/daysleeper/4a4d1d31-icon.png",
@@ -4063,6 +4102,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/daysleeper/4a4d1d31-icon.png",
@@ -4166,6 +4206,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -4312,6 +4353,7 @@
       ],
       "first_added": "2026-11-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -4459,6 +4501,7 @@
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-20",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -4572,6 +4615,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/delugem/535956ed-icon.png",
@@ -4658,6 +4702,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/demac/0ebb5aef-icon.png",
@@ -4748,6 +4793,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/demoeffects/236cb773-icon.png",
@@ -4834,6 +4880,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/devilutionx/c4f44b9c-icon.png",
@@ -4937,6 +4984,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dirtree/0ebb5aef-icon.png",
@@ -5075,6 +5123,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dirtree/0ebb5aef-icon.png",
@@ -5150,6 +5199,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/diskusage/0ebb5aef-icon.png",
@@ -5302,6 +5352,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/diskusage/0ebb5aef-icon.png",
@@ -5420,6 +5471,7 @@
       ],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
@@ -5539,6 +5591,7 @@
       ],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
@@ -5659,6 +5712,7 @@
       ],
       "first_added": "2026-11-05",
       "app_first_added": "2026-11-05",
+      "updated": "2026-11-17",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dockbar/a7836a41-icon.png",
@@ -5751,6 +5805,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dosbox/f55d395d-icon.png",
@@ -5841,6 +5896,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dosbox/f55d395d-icon.png",
@@ -5925,6 +5981,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dose2/10330880-icon.png",
@@ -6011,6 +6068,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/dose2/10330880-icon.png",
@@ -6117,7 +6175,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "eza",
@@ -6209,7 +6268,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "eza",
@@ -6299,7 +6359,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "fallout",
@@ -6370,6 +6431,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/fallout/c4f44b9c-icon.png",
@@ -6456,6 +6518,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/fallout2/c4f44b9c-icon.png",
@@ -6561,7 +6624,8 @@
         }
       ],
       "first_added": "2026-11-12",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fastfetch",
@@ -6638,7 +6702,8 @@
         }
       ],
       "first_added": "2026-10-29",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fastfetch",
@@ -6721,7 +6786,8 @@
         }
       ],
       "first_added": "2026-10-29",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fheroes2",
@@ -6790,6 +6856,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/fheroes2/c4f44b9c-icon.png",
@@ -6876,6 +6943,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/fheroes2/c4f44b9c-icon.png",
@@ -6960,6 +7028,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/finder/87bdcbf7-icon.png",
@@ -7046,6 +7115,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/finder/87bdcbf7-icon.png",
@@ -7131,7 +7201,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "flx_play",
@@ -7206,6 +7277,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/flx_play/0ebb5aef-icon.png",
@@ -7320,6 +7392,7 @@
       ],
       "first_added": "2026-10-04",
       "app_first_added": "2026-09-26",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/folio/728c9694-icon.png",
@@ -7470,6 +7543,7 @@
       "runtime_tests": [],
       "first_added": "2026-10-04",
       "app_first_added": "2026-09-26",
+      "updated": "2026-10-12",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/folio/728c9694-icon.png",
@@ -7635,6 +7709,7 @@
       ],
       "first_added": "2026-11-08",
       "app_first_added": "2026-09-26",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/folio/728c9694-icon.png",
@@ -7808,6 +7883,7 @@
       ],
       "first_added": "2026-09-26",
       "app_first_added": "2026-09-26",
+      "updated": "2026-11-17",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/folio/728c9694-icon.png",
@@ -7946,6 +8022,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ft2clone/778ac289-icon.png",
@@ -8026,6 +8103,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gicriptofilex/284f6a82-icon.png",
@@ -8093,6 +8171,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gicriptofilex/284f6a82-icon.png",
@@ -8177,6 +8256,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/giddy3/0bfb5518-icon.png",
@@ -8267,6 +8347,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/giddy3/0bfb5518-icon.png",
@@ -8347,6 +8428,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/giocodel15/284f6a82-icon.png",
@@ -8414,6 +8496,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/giocodel15/284f6a82-icon.png",
@@ -8569,7 +8652,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "gmore",
@@ -8634,6 +8718,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gmore/284f6a82-icon.png",
@@ -8776,6 +8861,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gmore/284f6a82-icon.png",
@@ -8866,6 +8952,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gnurobbo/ccfc9f47-icon.png",
@@ -8963,6 +9050,7 @@
       ],
       "first_added": "2026-09-26",
       "app_first_added": "2026-09-26",
+      "updated": "2026-10-08",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/grafx2/c76b58c7-icon.png",
@@ -9110,6 +9198,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/grep/c94bd617-icon.png",
@@ -9225,6 +9314,7 @@
       ],
       "first_added": "2026-11-12",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -9368,6 +9458,7 @@
       ],
       "first_added": "2026-11-12",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -9513,6 +9604,7 @@
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-13",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -9626,6 +9718,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/hexen2/c4f44b9c-icon.png",
@@ -9711,7 +9804,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "hocoslamfy",
@@ -9784,6 +9878,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/hocoslamfy/92db9e76-icon.png",
@@ -9930,6 +10025,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/hocoslamfy/92db9e76-icon.png",
@@ -10019,7 +10115,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "hydracastle",
@@ -10088,6 +10185,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/hydracastle/ccfc9f47-icon.png",
@@ -10178,6 +10276,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/hydracastle/ccfc9f47-icon.png",
@@ -10266,6 +10365,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/iconmake/ad5a9c2a-icon.png",
@@ -10408,6 +10508,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/iconmake/ad5a9c2a-icon.png",
@@ -10509,6 +10610,7 @@
       ],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
+      "updated": "2026-12-08",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/5c645ffe-icon.png",
@@ -10662,6 +10764,7 @@
       ],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
+      "updated": "2026-12-08",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/imageoptim/5c645ffe-icon.png",
@@ -10846,6 +10949,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isomaker/0ebb5aef-icon.png",
@@ -10932,6 +11036,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isomaker-gui/bddee927-icon.png",
@@ -11016,6 +11121,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isotool/0ebb5aef-icon.png",
@@ -11148,6 +11254,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isotool/0ebb5aef-icon.png",
@@ -11236,6 +11343,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isotools-gui/9c16137c-icon.png",
@@ -11322,6 +11430,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/isotools-gui/9c16137c-icon.png",
@@ -11437,7 +11546,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "jumpstart",
@@ -11537,7 +11647,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "jumpstart",
@@ -11637,7 +11748,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "keen4",
@@ -11707,7 +11819,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "lbreakouthd",
@@ -11778,6 +11891,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lbreakouthd/c4f44b9c-icon.png",
@@ -11862,6 +11976,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ledblur/64a084d7-icon.png",
@@ -11952,6 +12067,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ledblur/64a084d7-icon.png",
@@ -12092,6 +12208,7 @@
       ],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/libresprite/d881ab3d-icon.png",
@@ -12233,6 +12350,7 @@
       ],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/libresprite/d881ab3d-icon.png",
@@ -12362,6 +12480,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-16",
       "app_first_added": "2026-11-16",
+      "updated": "2026-11-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/libresprite/d881ab3d-icon.png",
@@ -12461,6 +12580,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-24",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -12576,6 +12696,7 @@
       ],
       "first_added": "2026-10-24",
       "app_first_added": "2026-10-24",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -12692,6 +12813,7 @@
       ],
       "first_added": "2026-10-24",
       "app_first_added": "2026-10-24",
+      "updated": "2026-11-23",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -12795,6 +12917,7 @@
       ],
       "first_added": "2026-11-13",
       "app_first_added": "2026-10-03",
+      "updated": "2026-12-02",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/limpet/1a6c1958-icon.png",
@@ -12895,6 +13018,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-10-03",
+      "updated": "2026-12-02",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/limpet/1a6c1958-icon.png",
@@ -13016,6 +13140,7 @@
       ],
       "first_added": "2026-10-24",
       "app_first_added": "2026-10-03",
+      "updated": "2026-12-02",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/limpet/1a6c1958-icon.png",
@@ -13177,6 +13302,7 @@
       ],
       "first_added": "2026-11-25",
       "app_first_added": "2026-11-22",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/love/ad6cdca0-icon.png",
@@ -13453,6 +13579,7 @@
       ],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/love/ad6cdca0-icon.png",
@@ -13631,7 +13758,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "metemp3",
@@ -13699,7 +13827,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "metemp3",
@@ -13769,7 +13898,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "micropolis",
@@ -13921,6 +14051,7 @@
       ],
       "first_added": "2026-09-25",
       "app_first_added": "2026-09-25",
+      "updated": "2026-09-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/micropolis/b725155d-icon.png",
@@ -14011,6 +14142,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/minislug/ccfc9f47-icon.png",
@@ -14097,6 +14229,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/mplayer/255c7862-icon.png",
@@ -14184,7 +14317,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "nano",
@@ -14258,7 +14392,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "nomarch",
@@ -14329,6 +14464,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/nomarch/0ebb5aef-icon.png",
@@ -14415,6 +14551,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-11-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ominoarcade/284f6a82-icon.png",
@@ -14501,6 +14638,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-11-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/ominostage/284f6a82-icon.png",
@@ -14597,7 +14735,8 @@
         }
       ],
       "first_added": "2026-11-04",
-      "app_first_added": "2026-09-25"
+      "app_first_added": "2026-09-25",
+      "updated": "2026-11-25"
     },
     {
       "id": "openloco",
@@ -14677,7 +14816,8 @@
         }
       ],
       "first_added": "2026-09-25",
-      "app_first_added": "2026-09-25"
+      "app_first_added": "2026-09-25",
+      "updated": "2026-09-25"
     },
     {
       "id": "openswos",
@@ -14752,7 +14892,8 @@
         }
       ],
       "first_added": "2026-10-24",
-      "app_first_added": "2026-10-24"
+      "app_first_added": "2026-10-24",
+      "updated": "2026-11-25"
     },
     {
       "id": "openswos",
@@ -14826,7 +14967,8 @@
         }
       ],
       "first_added": "2026-10-24",
-      "app_first_added": "2026-10-24"
+      "app_first_added": "2026-10-24",
+      "updated": "2026-10-25"
     },
     {
       "id": "opentyrian",
@@ -14895,6 +15037,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/opentyrian/ccfc9f47-icon.png",
@@ -14985,6 +15128,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/opentyrian/ccfc9f47-icon.png",
@@ -15074,7 +15218,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "pdfcraft",
@@ -15162,6 +15307,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15308,6 +15454,7 @@
       ],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15455,6 +15602,7 @@
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-23",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15568,6 +15716,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pekkakana2/732e6e31-icon.png",
@@ -15689,6 +15838,7 @@
       ],
       "first_added": "2026-11-28",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -15837,6 +15987,7 @@
       ],
       "first_added": "2026-11-28",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -15985,6 +16136,7 @@
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -16096,6 +16248,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pkg-54321/0bfb5518-icon.png",
@@ -16186,6 +16339,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pkg-54321/0bfb5518-icon.png",
@@ -16266,6 +16420,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pkg-7mezzoplus/284f6a82-icon.png",
@@ -16333,6 +16488,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pkg-7mezzoplus/284f6a82-icon.png",
@@ -16419,6 +16575,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pkg-7zdec/0ebb5aef-icon.png",
@@ -16499,6 +16656,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/planethively/e7a91ae2-icon.png",
@@ -16589,6 +16747,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/planethively/e7a91ae2-icon.png",
@@ -16669,6 +16828,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/potrace/3a68b201-icon.png",
@@ -16755,6 +16915,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/potrace/3a68b201-icon.png",
@@ -16896,6 +17057,7 @@
       ],
       "first_added": "2026-11-15",
       "app_first_added": "2026-11-15",
+      "updated": "2026-12-01",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/855c9b8e-icon.png",
@@ -17064,6 +17226,7 @@
       ],
       "first_added": "2026-11-15",
       "app_first_added": "2026-11-15",
+      "updated": "2026-12-01",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/855c9b8e-icon.png",
@@ -17231,6 +17394,7 @@
       ],
       "first_added": "2026-11-15",
       "app_first_added": "2026-11-15",
+      "updated": "2026-12-01",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pragtical/855c9b8e-icon.png",
@@ -17344,6 +17508,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/prboom-plus/c4f44b9c-icon.png",
@@ -17434,6 +17599,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/protrekkr/58a67fd0-icon.png",
@@ -17514,6 +17680,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/qlview/de578575-icon.png",
@@ -17600,6 +17767,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/qlview/de578575-icon.png",
@@ -17680,6 +17848,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/rescode/e6d65012-icon.png",
@@ -17822,6 +17991,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/rescode/e6d65012-icon.png",
@@ -17912,6 +18082,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/residualvm/f55d395d-icon.png",
@@ -17992,6 +18163,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/rtf-riddle/09cd8e16-icon.png",
@@ -18078,6 +18250,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/rtf-riddle/09cd8e16-icon.png",
@@ -18145,6 +18318,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/scopagame/284f6a82-icon.png",
@@ -18225,6 +18399,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/screentest/92c9cecb-icon.png",
@@ -18381,6 +18556,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/screentest/92c9cecb-icon.png",
@@ -18541,6 +18717,7 @@
       ],
       "first_added": "2026-09-12",
       "app_first_added": "2026-09-12",
+      "updated": "2026-09-12",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sdllopan/06b5c0a3-icon.png",
@@ -18688,6 +18865,7 @@
       ],
       "first_added": "2026-09-10",
       "app_first_added": "2026-09-10",
+      "updated": "2026-09-10",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sdlpop/54d5c4dd-icon.png",
@@ -18774,6 +18952,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sfsobject/0ebb5aef-icon.png",
@@ -18860,6 +19039,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-11-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/shooterspace/284f6a82-icon.png",
@@ -18940,6 +19120,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/siddump/0ebb5aef-icon.png",
@@ -19026,6 +19207,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/siddump/0ebb5aef-icon.png",
@@ -19105,7 +19287,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "skandalfoclock",
@@ -19231,7 +19414,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "sokobangp2x",
@@ -19306,6 +19490,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sokobangp2x/ccfc9f47-icon.png",
@@ -19462,6 +19647,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/soliton/79b227b5-icon.png",
@@ -19542,6 +19728,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sploiner/0ebb5aef-icon.png",
@@ -19628,6 +19815,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/sploiner/0ebb5aef-icon.png",
@@ -19718,6 +19906,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/stercus/256f3706-icon.png",
@@ -19804,6 +19993,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/stratagus/c4f44b9c-icon.png",
@@ -19890,6 +20080,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/super-haxagon/dcee2668-icon.png",
@@ -19975,7 +20166,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "synchr",
@@ -20072,6 +20264,7 @@
       ],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
+      "updated": "2026-12-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/synchr/f2e24eed-icon.png",
@@ -20213,6 +20406,7 @@
       ],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
+      "updated": "2026-12-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/synchr/f2e24eed-icon.png",
@@ -20348,6 +20542,7 @@
       ],
       "first_added": "2026-11-22",
       "app_first_added": "2026-11-22",
+      "updated": "2026-12-07",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/synchr/f2e24eed-icon.png",
@@ -20461,6 +20656,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tbftss/dcee2668-icon.png",
@@ -20551,6 +20747,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tiltnroll/ccfc9f47-icon.png",
@@ -20635,6 +20832,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/timeless/7a05b679-icon.png",
@@ -20725,6 +20923,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/timeless/7a05b679-icon.png",
@@ -20881,6 +21080,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tinysid/0ebb5aef-icon.png",
@@ -20971,6 +21171,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tinytris/ccfc9f47-icon.png",
@@ -21055,6 +21256,7 @@
       ],
       "first_added": "2026-10-03",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-03",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tressette/284f6a82-icon.png",
@@ -21122,6 +21324,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/tressette/284f6a82-icon.png",
@@ -21264,6 +21467,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/unlzx/0ebb5aef-icon.png",
@@ -21350,6 +21554,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/unrar/0ebb5aef-icon.png",
@@ -21435,7 +21640,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "untangle",
@@ -21553,6 +21759,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/untangle/ccfc9f47-icon.png",
@@ -21639,6 +21846,7 @@
       ],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-09-29",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/untarka/0ebb5aef-icon.png",
@@ -21759,6 +21967,7 @@
       ],
       "first_added": "2026-11-28",
       "app_first_added": "2026-11-07",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -21907,6 +22116,7 @@
       ],
       "first_added": "2026-11-07",
       "app_first_added": "2026-11-07",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -22054,6 +22264,7 @@
       ],
       "first_added": "2026-11-07",
       "app_first_added": "2026-11-07",
+      "updated": "2026-11-28",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -22164,7 +22375,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "wildmidi",
@@ -22234,7 +22446,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "wordcraft",
@@ -22337,6 +22550,7 @@
       ],
       "first_added": "2026-11-07",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",
@@ -22483,6 +22697,7 @@
       ],
       "first_added": "2026-11-07",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-25",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",
@@ -22630,6 +22845,7 @@
       ],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
+      "updated": "2026-11-13",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",
@@ -22729,6 +22945,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/xrick/c4f44b9c-icon.png",
@@ -22875,7 +23092,8 @@
         }
       ],
       "first_added": "2026-09-10",
-      "app_first_added": "2026-09-10"
+      "app_first_added": "2026-09-10",
+      "updated": "2026-09-10"
     },
     {
       "id": "zgloom",
@@ -22927,6 +23145,7 @@
       "runtime_tests": [],
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
+      "updated": "2026-10-14",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/zgloom/db9c4757-icon.png",
@@ -23065,6 +23284,7 @@
       ],
       "first_added": "2026-09-19",
       "app_first_added": "2026-09-19",
+      "updated": "2026-09-19",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/zunecalc/3d301fe2-icon.png",

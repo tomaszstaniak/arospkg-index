@@ -70,7 +70,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "alac",
@@ -134,7 +135,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "alac",
@@ -204,7 +206,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "amiberry",
@@ -256,7 +259,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "antiword",
@@ -320,7 +324,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "antiword",
@@ -446,7 +451,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "apotris",
@@ -516,7 +522,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "arca",
@@ -604,7 +611,8 @@
         }
       ],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-25"
     },
     {
       "id": "arca",
@@ -692,7 +700,8 @@
         }
       ],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-25"
     },
     {
       "id": "arca",
@@ -775,7 +784,8 @@
         }
       ],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-16"
     },
     {
       "id": "aroscapture",
@@ -880,7 +890,8 @@
         }
       ],
       "first_added": "2026-11-06",
-      "app_first_added": "2026-11-06"
+      "app_first_added": "2026-11-06",
+      "updated": "2026-11-25"
     },
     {
       "id": "aroscapture",
@@ -970,7 +981,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-11-06",
-      "app_first_added": "2026-11-06"
+      "app_first_added": "2026-11-06",
+      "updated": "2026-11-06"
     },
     {
       "id": "arospkg",
@@ -1056,7 +1068,8 @@
         }
       ],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arospkg",
@@ -1107,7 +1120,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-11-13"
     },
     {
       "id": "arospkg",
@@ -1196,7 +1210,8 @@
         }
       ],
       "first_added": "2026-12-03",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arospkg",
@@ -1282,7 +1297,8 @@
         }
       ],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-10-04"
+      "app_first_added": "2026-10-04",
+      "updated": "2026-12-07"
     },
     {
       "id": "arrakis",
@@ -1354,7 +1370,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "arrakis",
@@ -1428,7 +1445,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "badapple",
@@ -1504,7 +1522,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "badapple",
@@ -1574,7 +1593,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "bin2iso",
@@ -1700,7 +1720,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "blips",
@@ -1830,7 +1851,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "boxer",
@@ -1927,7 +1949,8 @@
         }
       ],
       "first_added": "2026-11-04",
-      "app_first_added": "2026-10-19"
+      "app_first_added": "2026-10-19",
+      "updated": "2026-11-25"
     },
     {
       "id": "boxer",
@@ -2030,7 +2053,8 @@
         }
       ],
       "first_added": "2026-11-04",
-      "app_first_added": "2026-10-19"
+      "app_first_added": "2026-10-19",
+      "updated": "2026-11-25"
     },
     {
       "id": "boxer",
@@ -2157,7 +2181,8 @@
         }
       ],
       "first_added": "2026-10-19",
-      "app_first_added": "2026-10-19"
+      "app_first_added": "2026-10-19",
+      "updated": "2026-11-04"
     },
     {
       "id": "boy",
@@ -2225,7 +2250,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "boy",
@@ -2299,7 +2325,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "breakhack",
@@ -2369,7 +2396,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "burntime",
@@ -2454,7 +2482,8 @@
         }
       ],
       "first_added": "2026-11-07",
-      "app_first_added": "2026-11-05"
+      "app_first_added": "2026-11-05",
+      "updated": "2026-11-25"
     },
     {
       "id": "burntime",
@@ -2540,7 +2569,8 @@
         }
       ],
       "first_added": "2026-11-05",
-      "app_first_added": "2026-11-05"
+      "app_first_added": "2026-11-05",
+      "updated": "2026-11-25"
     },
     {
       "id": "burntime",
@@ -2610,7 +2640,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-11-05",
-      "app_first_added": "2026-11-05"
+      "app_first_added": "2026-11-05",
+      "updated": "2026-11-05"
     },
     {
       "id": "cabextract",
@@ -2680,7 +2711,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "ccd2cue",
@@ -2750,7 +2782,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "ccd2iso",
@@ -2876,7 +2909,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "davegnukem",
@@ -2950,7 +2984,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "daysleeper",
@@ -3018,7 +3053,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "daysleeper",
@@ -3088,7 +3124,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "delugem",
@@ -3158,7 +3195,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "demac",
@@ -3228,7 +3266,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "demoeffects",
@@ -3302,7 +3341,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "devilutionx",
@@ -3372,7 +3412,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "dirtree",
@@ -3459,7 +3500,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "dirtree",
@@ -3581,7 +3623,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "diskusage",
@@ -3640,7 +3683,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "diskusage",
@@ -3776,7 +3820,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "dosbox",
@@ -3852,7 +3897,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "dosbox",
@@ -3926,7 +3972,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "dose2",
@@ -3994,7 +4041,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "dose2",
@@ -4064,7 +4112,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "eza",
@@ -4155,7 +4204,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "eza",
@@ -4247,7 +4297,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "eza",
@@ -4337,7 +4388,8 @@
         }
       ],
       "first_added": "2026-11-14",
-      "app_first_added": "2026-11-14"
+      "app_first_added": "2026-11-14",
+      "updated": "2026-11-30"
     },
     {
       "id": "fallout",
@@ -4407,7 +4459,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "fallout2",
@@ -4477,7 +4530,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "fastfetch",
@@ -4567,7 +4621,8 @@
         }
       ],
       "first_added": "2026-11-12",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fastfetch",
@@ -4644,7 +4699,8 @@
         }
       ],
       "first_added": "2026-10-29",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fastfetch",
@@ -4727,7 +4783,8 @@
         }
       ],
       "first_added": "2026-10-29",
-      "app_first_added": "2026-10-29"
+      "app_first_added": "2026-10-29",
+      "updated": "2026-11-30"
     },
     {
       "id": "fheroes2",
@@ -4795,7 +4852,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "fheroes2",
@@ -4865,7 +4923,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "finder",
@@ -4933,7 +4992,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "finder",
@@ -5003,7 +5063,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "fireoftheapes",
@@ -5073,7 +5134,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "flx_play",
@@ -5147,7 +5209,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "folio",
@@ -5245,7 +5308,8 @@
         }
       ],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-09-26"
+      "app_first_added": "2026-09-26",
+      "updated": "2026-11-25"
     },
     {
       "id": "folio",
@@ -5327,7 +5391,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-10-04",
-      "app_first_added": "2026-09-26"
+      "app_first_added": "2026-09-26",
+      "updated": "2026-10-12"
     },
     {
       "id": "folio",
@@ -5424,7 +5489,8 @@
         }
       ],
       "first_added": "2026-11-08",
-      "app_first_added": "2026-09-26"
+      "app_first_added": "2026-09-26",
+      "updated": "2026-11-25"
     },
     {
       "id": "folio",
@@ -5529,7 +5595,8 @@
         }
       ],
       "first_added": "2026-09-26",
-      "app_first_added": "2026-09-26"
+      "app_first_added": "2026-09-26",
+      "updated": "2026-11-17"
     },
     {
       "id": "ft2clone",
@@ -5599,7 +5666,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "gicriptofilex",
@@ -5663,7 +5731,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "gicriptofilex",
@@ -5714,7 +5783,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "giddy3",
@@ -5782,7 +5852,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "giddy3",
@@ -5856,7 +5927,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "giocodel15",
@@ -5920,7 +5992,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "giocodel15",
@@ -5971,7 +6044,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "gisplita",
@@ -6111,7 +6185,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "gmore",
@@ -6175,7 +6250,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "gmore",
@@ -6301,7 +6377,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "gnurobbo",
@@ -6375,7 +6452,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "grafx2",
@@ -6456,7 +6534,8 @@
         }
       ],
       "first_added": "2026-09-26",
-      "app_first_added": "2026-09-26"
+      "app_first_added": "2026-09-26",
+      "updated": "2026-10-08"
     },
     {
       "id": "grep",
@@ -6587,7 +6666,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "gridcraft",
@@ -6686,7 +6766,8 @@
         }
       ],
       "first_added": "2026-11-12",
-      "app_first_added": "2026-10-20"
+      "app_first_added": "2026-10-20",
+      "updated": "2026-11-25"
     },
     {
       "id": "gridcraft",
@@ -6786,7 +6867,8 @@
         }
       ],
       "first_added": "2026-11-12",
-      "app_first_added": "2026-10-20"
+      "app_first_added": "2026-10-20",
+      "updated": "2026-11-25"
     },
     {
       "id": "gridcraft",
@@ -6888,7 +6970,8 @@
         }
       ],
       "first_added": "2026-10-20",
-      "app_first_added": "2026-10-20"
+      "app_first_added": "2026-10-20",
+      "updated": "2026-11-13"
     },
     {
       "id": "hexen2",
@@ -6958,7 +7041,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "hivelyreplay",
@@ -7028,7 +7112,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "hocoslamfy",
@@ -7100,7 +7185,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "hocoslamfy",
@@ -7230,7 +7316,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "hostile-takeover",
@@ -7304,7 +7391,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "hydracastle",
@@ -7372,7 +7460,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "hydracastle",
@@ -7446,7 +7535,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "iconmake",
@@ -7518,7 +7608,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "iconmake",
@@ -7644,7 +7735,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "imageoptim",
@@ -7729,7 +7821,8 @@
         }
       ],
       "first_added": "2026-12-06",
-      "app_first_added": "2026-12-06"
+      "app_first_added": "2026-12-06",
+      "updated": "2026-12-08"
     },
     {
       "id": "imageoptim",
@@ -7814,7 +7907,8 @@
         }
       ],
       "first_added": "2026-12-06",
-      "app_first_added": "2026-12-06"
+      "app_first_added": "2026-12-06",
+      "updated": "2026-12-08"
     },
     {
       "id": "isomaker",
@@ -7930,7 +8024,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "isomaker-gui",
@@ -8000,7 +8095,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "isotool",
@@ -8068,7 +8164,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "isotool",
@@ -8184,7 +8281,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "isotools-gui",
@@ -8256,7 +8354,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "isotools-gui",
@@ -8326,7 +8425,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "jumpstart",
@@ -8426,7 +8526,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "jumpstart",
@@ -8526,7 +8627,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "jumpstart",
@@ -8626,7 +8728,8 @@
         }
       ],
       "first_added": "2026-11-18",
-      "app_first_added": "2026-11-18"
+      "app_first_added": "2026-11-18",
+      "updated": "2026-11-25"
     },
     {
       "id": "keen4",
@@ -8696,7 +8799,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "lbreakouthd",
@@ -8766,7 +8870,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "ledblur",
@@ -8834,7 +8939,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "ledblur",
@@ -8908,7 +9014,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "libresprite",
@@ -9032,7 +9139,8 @@
         }
       ],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-25"
     },
     {
       "id": "libresprite",
@@ -9157,7 +9265,8 @@
         }
       ],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-25"
     },
     {
       "id": "libresprite",
@@ -9270,7 +9379,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-11-16",
-      "app_first_added": "2026-11-16"
+      "app_first_added": "2026-11-16",
+      "updated": "2026-11-19"
     },
     {
       "id": "limpet",
@@ -9357,7 +9467,8 @@
         }
       ],
       "first_added": "2026-11-13",
-      "app_first_added": "2026-10-03"
+      "app_first_added": "2026-10-03",
+      "updated": "2026-12-02"
     },
     {
       "id": "limpet",
@@ -9441,7 +9552,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-10-03"
+      "app_first_added": "2026-10-03",
+      "updated": "2026-12-02"
     },
     {
       "id": "limpet",
@@ -9546,7 +9658,8 @@
         }
       ],
       "first_added": "2026-10-24",
-      "app_first_added": "2026-10-03"
+      "app_first_added": "2026-10-03",
+      "updated": "2026-12-02"
     },
     {
       "id": "love",
@@ -9691,7 +9804,8 @@
         }
       ],
       "first_added": "2026-11-25",
-      "app_first_added": "2026-11-22"
+      "app_first_added": "2026-11-22",
+      "updated": "2026-11-25"
     },
     {
       "id": "love",
@@ -9849,7 +9963,8 @@
         }
       ],
       "first_added": "2026-11-22",
-      "app_first_added": "2026-11-22"
+      "app_first_added": "2026-11-22",
+      "updated": "2026-11-25"
     },
     {
       "id": "mcamiga",
@@ -9910,7 +10025,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "metemp3",
@@ -9978,7 +10094,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "metemp3",
@@ -10048,7 +10165,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "micropolis",
@@ -10199,7 +10317,8 @@
         }
       ],
       "first_added": "2026-09-25",
-      "app_first_added": "2026-09-25"
+      "app_first_added": "2026-09-25",
+      "updated": "2026-09-25"
     },
     {
       "id": "minislug",
@@ -10273,7 +10392,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "mplayer",
@@ -10343,7 +10463,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "nano",
@@ -10415,7 +10536,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "nano",
@@ -10489,7 +10611,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "nomarch",
@@ -10559,7 +10682,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "ominoarcade",
@@ -10629,7 +10753,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-11-07"
     },
     {
       "id": "ominostage",
@@ -10699,7 +10824,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-11-07"
     },
     {
       "id": "openloco",
@@ -10780,7 +10906,8 @@
         }
       ],
       "first_added": "2026-11-04",
-      "app_first_added": "2026-09-25"
+      "app_first_added": "2026-09-25",
+      "updated": "2026-11-25"
     },
     {
       "id": "openloco",
@@ -10860,7 +10987,8 @@
         }
       ],
       "first_added": "2026-09-25",
-      "app_first_added": "2026-09-25"
+      "app_first_added": "2026-09-25",
+      "updated": "2026-09-25"
     },
     {
       "id": "openswos",
@@ -10935,7 +11063,8 @@
         }
       ],
       "first_added": "2026-10-24",
-      "app_first_added": "2026-10-24"
+      "app_first_added": "2026-10-24",
+      "updated": "2026-11-25"
     },
     {
       "id": "openswos",
@@ -11009,7 +11138,8 @@
         }
       ],
       "first_added": "2026-10-24",
-      "app_first_added": "2026-10-24"
+      "app_first_added": "2026-10-24",
+      "updated": "2026-10-25"
     },
     {
       "id": "opentyrian",
@@ -11077,7 +11207,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "opentyrian",
@@ -11151,7 +11282,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "openxcom",
@@ -11225,7 +11357,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "pekkakana2",
@@ -11295,7 +11428,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "pkg-54321",
@@ -11363,7 +11497,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "pkg-54321",
@@ -11437,7 +11572,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "pkg-7mezzoplus",
@@ -11501,7 +11637,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "pkg-7mezzoplus",
@@ -11552,7 +11689,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "pkg-7zdec",
@@ -11622,7 +11760,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "planethively",
@@ -11686,7 +11825,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "planethively",
@@ -11760,7 +11900,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "potrace",
@@ -11824,7 +11965,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "potrace",
@@ -11894,7 +12036,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "pragtical",
@@ -12019,7 +12162,8 @@
         }
       ],
       "first_added": "2026-11-15",
-      "app_first_added": "2026-11-15"
+      "app_first_added": "2026-11-15",
+      "updated": "2026-12-01"
     },
     {
       "id": "pragtical",
@@ -12144,7 +12288,8 @@
         }
       ],
       "first_added": "2026-11-15",
-      "app_first_added": "2026-11-15"
+      "app_first_added": "2026-11-15",
+      "updated": "2026-12-01"
     },
     {
       "id": "pragtical",
@@ -12268,7 +12413,8 @@
         }
       ],
       "first_added": "2026-11-15",
-      "app_first_added": "2026-11-15"
+      "app_first_added": "2026-11-15",
+      "updated": "2026-12-01"
     },
     {
       "id": "prboom-plus",
@@ -12338,7 +12484,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "protrekkr",
@@ -12412,7 +12559,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "qlview",
@@ -12476,7 +12624,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "qlview",
@@ -12546,7 +12695,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "rescode",
@@ -12610,7 +12760,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "rescode",
@@ -12736,7 +12887,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "residualvm",
@@ -12810,7 +12962,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "rtf-riddle",
@@ -12874,7 +13027,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "rtf-riddle",
@@ -12944,7 +13098,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "scopagame",
@@ -12995,7 +13150,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "screentest",
@@ -13059,7 +13215,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "screentest",
@@ -13199,7 +13356,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "sdllopan",
@@ -13343,7 +13501,8 @@
         }
       ],
       "first_added": "2026-09-12",
-      "app_first_added": "2026-09-12"
+      "app_first_added": "2026-09-12",
+      "updated": "2026-09-12"
     },
     {
       "id": "sdlpop",
@@ -13474,7 +13633,8 @@
         }
       ],
       "first_added": "2026-09-10",
-      "app_first_added": "2026-09-10"
+      "app_first_added": "2026-09-10",
+      "updated": "2026-09-10"
     },
     {
       "id": "sfsobject",
@@ -13544,7 +13704,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "shooterspace",
@@ -13614,7 +13775,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-11-07"
     },
     {
       "id": "siddump",
@@ -13678,7 +13840,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "siddump",
@@ -13748,7 +13911,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "skandalfoclock",
@@ -13812,7 +13976,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-03"
     },
     {
       "id": "skandalfoclock",
@@ -13938,7 +14103,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "sokobangp2x",
@@ -14012,7 +14178,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "soliton",
@@ -14152,7 +14319,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "sploiner",
@@ -14216,7 +14384,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "sploiner",
@@ -14286,7 +14455,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "stercus",
@@ -14360,7 +14530,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "stratagus",
@@ -14430,7 +14601,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "super-haxagon",
@@ -14500,7 +14672,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "super_trevor_land",
@@ -14570,7 +14743,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "synchr",
@@ -14666,7 +14840,8 @@
         }
       ],
       "first_added": "2026-11-22",
-      "app_first_added": "2026-11-22"
+      "app_first_added": "2026-11-22",
+      "updated": "2026-12-07"
     },
     {
       "id": "synchr",
@@ -14764,7 +14939,8 @@
         }
       ],
       "first_added": "2026-11-22",
-      "app_first_added": "2026-11-22"
+      "app_first_added": "2026-11-22",
+      "updated": "2026-12-07"
     },
     {
       "id": "synchr",
@@ -14856,7 +15032,8 @@
         }
       ],
       "first_added": "2026-11-22",
-      "app_first_added": "2026-11-22"
+      "app_first_added": "2026-11-22",
+      "updated": "2026-12-07"
     },
     {
       "id": "tbftss",
@@ -14926,7 +15103,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "tiltnroll",
@@ -15000,7 +15178,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "timeless",
@@ -15068,7 +15247,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "timeless",
@@ -15142,7 +15322,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "tinysid",
@@ -15282,7 +15463,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "tinytris",
@@ -15356,7 +15538,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "tressette",
@@ -15424,7 +15607,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "tressette",
@@ -15475,7 +15659,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "unlzx",
@@ -15601,7 +15786,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "unrar",
@@ -15671,7 +15857,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "unshield",
@@ -15741,7 +15928,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "untangle",
@@ -15858,7 +16046,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     },
     {
       "id": "untarka",
@@ -15928,7 +16117,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "wildmidi",
@@ -15996,7 +16186,8 @@
         }
       ],
       "first_added": "2026-10-03",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-03"
     },
     {
       "id": "wildmidi",
@@ -16066,7 +16257,8 @@
         }
       ],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-09-29"
     },
     {
       "id": "xrick",
@@ -16122,7 +16314,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-10-14"
     },
     {
       "id": "zaphod",
@@ -16253,7 +16446,8 @@
         }
       ],
       "first_added": "2026-09-10",
-      "app_first_added": "2026-09-10"
+      "app_first_added": "2026-09-10",
+      "updated": "2026-09-10"
     },
     {
       "id": "zgloom",
@@ -16304,7 +16498,8 @@
       },
       "runtime_tests": [],
       "first_added": "2026-09-29",
-      "app_first_added": "2026-09-29"
+      "app_first_added": "2026-09-29",
+      "updated": "2026-10-14"
     },
     {
       "id": "zunecalc",
@@ -16426,7 +16621,8 @@
         }
       ],
       "first_added": "2026-09-19",
-      "app_first_added": "2026-09-19"
+      "app_first_added": "2026-09-19",
+      "updated": "2026-09-19"
     }
   ]
 }
