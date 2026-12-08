@@ -10432,9 +10432,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r3/ImageOptim-1.9.3-r3-aros-aarch64-abiv1-raspi.zip",
-      "size": 6141231,
-      "sha256": "71f206a808f075dc2746e41e2cca55b07ad1ce9ace4c2f7b7437b18e4d6fa05d",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r4/ImageOptim-1.9.3-r4-aros-aarch64-abiv1-raspi.zip",
+      "size": 6157136,
+      "sha256": "545c415c91b0fe57bd984e3185c136748587f2980023c64360a7a783bd957a65",
       "depends": [],
       "requires_system": [
         {
@@ -10465,7 +10465,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 3,
+      "revision": 4,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -10476,7 +10476,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "checked": [
           "metadata",
           "download",
@@ -10490,23 +10490,7 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-12-06",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "run",
-            "remove"
-          ],
-          "note": "1.9.3-r3: apkg 0.8.6 from the public catalogue; verify ok; all compressors from a Shell; apkg run and ARexx QUIT"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "media": {
@@ -10585,9 +10569,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r3/ImageOptim-1.9.3-r3-aros-x86_64-abiv1-pc.zip",
-      "size": 6773140,
-      "sha256": "ba72f0e2e762dc3d15402e073a9028eee0c394beb7ad21331de65f0d234d6b1c",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r4/ImageOptim-1.9.3-r4-aros-x86_64-abiv1-pc.zip",
+      "size": 6786504,
+      "sha256": "c408dc7ef55569817a95e62d75018c7659922d4ceef5816e435da59fdae62d81",
       "depends": [],
       "requires_system": [
         {
@@ -10618,7 +10602,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 3,
+      "revision": 4,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -10629,7 +10613,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-06",
+        "date": "2026-12-08",
         "checked": [
           "metadata",
           "download",
@@ -10643,23 +10627,7 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS x86_64 ABIv1 nightly 2026-12-01",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU pc",
-          "date": "2026-12-06",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "run",
-            "remove"
-          ],
-          "note": "1.9.3-r3: apkg 0.8.6 from the public catalogue; verify ok; all compressors from a Shell; apkg run and ARexx QUIT"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "media": {
