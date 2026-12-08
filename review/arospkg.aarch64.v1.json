@@ -4,14 +4,14 @@
  "id": "arospkg",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-12-07",
- "sha256": "7240b0212e5916f2c8f4f61c1af0c6ffcd0b20b21d58fa5038fa33ae27cd3523",
- "size": 1053263,
- "manifest_digest": "c9e6e54b28067d787d336c4f3dc2af9b8653e2f3761e8556a35f9720a65a453c",
+ "date": "2026-12-08",
+ "sha256": "b53fee27823d4f5f5caa509ba336c6b2d335874085be0fb80f21de7d16c9e902",
+ "size": 1054463,
+ "manifest_digest": "e14b12d16da883916b78e70bbdd9bbb85ac665d822c8e48a26b7a53aa566c9ce",
  "result": "passed",
  "sizes": {
-  "largest_member": 1740416,
-  "unpacked": 3337964,
+  "largest_member": 1741488,
+  "unpacked": 3341681,
   "kind": "zip"
  },
  "checks": [
@@ -33,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 1740416 bytes (arospkg-0.8.7.aarch64-aros-raspi/PkgManager), 3337964 bytes unpacked"
+   "detail": "largest member 1741488 bytes (arospkg-0.8.8.aarch64-aros-raspi/PkgManager), 3341681 bytes unpacked"
   },
   {
    "name": "paths",

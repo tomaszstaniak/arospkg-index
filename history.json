@@ -88,9 +88,9 @@
   "arospkg/aarch64/v1": {
    "first_added": "2026-10-04",
    "commit": "0873f1dcb633",
-   "archive": "7240b0212e5916f2c8f4f61c1af0c6ffcd0b20b21d58fa5038fa33ae27cd3523",
-   "updated": "2026-12-07",
-   "updated_commit": "7c7bd49aaf96"
+   "archive": "b53fee27823d4f5f5caa509ba336c6b2d335874085be0fb80f21de7d16c9e902",
+   "updated": "2026-12-08",
+   "updated_commit": "914ad78c904d"
   },
   "arospkg/i386/v0": {
    "first_added": "2026-10-04",
@@ -102,16 +102,16 @@
   "arospkg/x86_64/v1": {
    "first_added": "2026-12-03",
    "commit": "664e0d91faa9",
-   "archive": "5275a0a9d4e53a81ce1c20782f51c7835289191859f2d65bd8857dcb39f8ec52",
-   "updated": "2026-12-07",
-   "updated_commit": "7c7bd49aaf96"
+   "archive": "1076b383a434429eaebdc949bc4d7dc1f9f534cd994c257e15fc3dfb510d62ad",
+   "updated": "2026-12-08",
+   "updated_commit": "914ad78c904d"
   },
   "arospkg/x86_64/v11": {
    "first_added": "2026-10-04",
    "commit": "0873f1dcb633",
-   "archive": "9148d578e1281517d7e75b6de27410cc6a7c05849b6b8306307737c362fcffb3",
-   "updated": "2026-12-07",
-   "updated_commit": "7c7bd49aaf96"
+   "archive": "d0f86c37909b422667a801a32ca95a36dda554542b89b1a9a3970c7f4577e85e",
+   "updated": "2026-12-08",
+   "updated_commit": "914ad78c904d"
   },
   "arrakis/i386/v0": {
    "first_added": "2026-10-03",
