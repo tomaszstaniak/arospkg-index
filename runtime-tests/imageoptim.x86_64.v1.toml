@@ -33,3 +33,14 @@ machine = "QEMU pc"
 result  = "passed"
 checked = ["install", "verify", "run", "remove"]
 note    = "1.9.3-r3: apkg 0.8.6 from the public catalogue; verify ok; all compressors from a Shell; apkg run and ARexx QUIT"
+
+[[test]]
+sha256  = "c408dc7ef55569817a95e62d75018c7659922d4ceef5816e435da59fdae62d81"
+date    = "2026-12-08"
+system  = "AROS x86_64 ABIv1 nightly 2026-12-01"
+arch    = "x86_64"
+abi     = "v1"
+machine = "QEMU pc"
+result  = "passed"
+checked = ["upgrade", "verify", "run", "remove"]
+note    = "1.9.3-r4: apkg 0.8.7 upgrade from r3; saved settings kept; verify ok; PNG and JPEG compressors from a Shell; window and ARexx QUIT"

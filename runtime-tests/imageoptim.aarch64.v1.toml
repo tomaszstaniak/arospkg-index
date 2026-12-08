@@ -33,3 +33,14 @@ machine = "QEMU raspi3b"
 result  = "passed"
 checked = ["install", "verify", "run", "remove"]
 note    = "1.9.3-r3: apkg 0.8.6 from the public catalogue; verify ok; all compressors from a Shell; apkg run and ARexx QUIT"
+
+[[test]]
+sha256  = "545c415c91b0fe57bd984e3185c136748587f2980023c64360a7a783bd957a65"
+date    = "2026-12-08"
+system  = "AROS Raspberry Pi nightly 2026-11-24"
+arch    = "aarch64"
+abi     = "v1"
+machine = "QEMU raspi3b"
+result  = "passed"
+checked = ["upgrade", "verify", "run", "remove"]
+note    = "1.9.3-r4: apkg 0.8.7 upgrade from r3; saved settings kept; verify ok; PNG and JPEG compressors from a Shell; window and ARexx QUIT"
