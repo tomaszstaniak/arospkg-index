@@ -4,14 +4,14 @@
  "id": "imageoptim",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-12-08",
- "sha256": "c408dc7ef55569817a95e62d75018c7659922d4ceef5816e435da59fdae62d81",
- "size": 6786504,
- "manifest_digest": "304e66ab57e926f396f8fdaef77ab429249335c703f2bda94298f76837934438",
+ "date": "2026-12-09",
+ "sha256": "a1782e588c7ecd78bd20145750831add6f372c176c6cecb51421717f12341035",
+ "size": 6786781,
+ "manifest_digest": "78138abff1b3106e472df4dc2e2257f1f66b7dabd61d8ebd1a4f200e83f53c19",
  "result": "passed",
  "sizes": {
   "largest_member": 4495736,
-  "unpacked": 26919230,
+  "unpacked": 26920469,
   "kind": "zip"
  },
  "checks": [
@@ -33,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 4495736 bytes (ImageOptim/Tools/guetzli), 26919230 bytes unpacked"
+   "detail": "largest member 4495736 bytes (ImageOptim/Tools/guetzli), 26920469 bytes unpacked"
   },
   {
    "name": "paths",

@@ -732,16 +732,16 @@
   "imageoptim/aarch64/v1": {
    "first_added": "2026-12-06",
    "commit": "408b83ebf334",
-   "archive": "545c415c91b0fe57bd984e3185c136748587f2980023c64360a7a783bd957a65",
-   "updated": "2026-12-08",
-   "updated_commit": "0d8e524ed3cc"
+   "archive": "26c60184760a4ecb7cacdc04521816758eac091a1525eeed2c2ee3a7dbe62992",
+   "updated": "2026-12-09",
+   "updated_commit": "826855ef4182"
   },
   "imageoptim/x86_64/v1": {
    "first_added": "2026-12-06",
    "commit": "408b83ebf334",
-   "archive": "c408dc7ef55569817a95e62d75018c7659922d4ceef5816e435da59fdae62d81",
-   "updated": "2026-12-08",
-   "updated_commit": "0d8e524ed3cc"
+   "archive": "a1782e588c7ecd78bd20145750831add6f372c176c6cecb51421717f12341035",
+   "updated": "2026-12-09",
+   "updated_commit": "826855ef4182"
   },
   "isomaker-gui/x86_64/v11": {
    "first_added": "2026-09-29",

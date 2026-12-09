@@ -7745,9 +7745,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r4/ImageOptim-1.9.3-r4-aros-aarch64-abiv1-raspi.zip",
-      "size": 6157136,
-      "sha256": "545c415c91b0fe57bd984e3185c136748587f2980023c64360a7a783bd957a65",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r5/ImageOptim-1.9.3-r5-aros-aarch64-abiv1-raspi.zip",
+      "size": 6157530,
+      "sha256": "26c60184760a4ecb7cacdc04521816758eac091a1525eeed2c2ee3a7dbe62992",
       "depends": [],
       "requires_system": [
         {
@@ -7778,7 +7778,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 4,
+      "revision": 5,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -7789,7 +7789,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "checked": [
           "metadata",
           "download",
@@ -7803,26 +7803,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-12-08",
-          "result": "passed",
-          "checked": [
-            "upgrade",
-            "verify",
-            "run",
-            "remove"
-          ],
-          "note": "1.9.3-r4: apkg 0.8.7 upgrade from r3; saved settings kept; verify ok; PNG and JPEG compressors from a Shell; window and ARexx QUIT"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "imageoptim",
@@ -7831,9 +7815,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/convert",
-      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r4/ImageOptim-1.9.3-r4-aros-x86_64-abiv1-pc.zip",
-      "size": 6786504,
-      "sha256": "c408dc7ef55569817a95e62d75018c7659922d4ceef5816e435da59fdae62d81",
+      "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r5/ImageOptim-1.9.3-r5-aros-x86_64-abiv1-pc.zip",
+      "size": 6786781,
+      "sha256": "a1782e588c7ecd78bd20145750831add6f372c176c6cecb51421717f12341035",
       "depends": [],
       "requires_system": [
         {
@@ -7864,7 +7848,7 @@
       "subdir": "ImageOptim",
       "icon": "ImageOptim.info",
       "install": {},
-      "revision": 4,
+      "revision": 5,
       "source": "https://github.com/tomaszstaniak/aros-imageoptim",
       "license": "GPL-2.0-or-later; compressors: own licences",
       "launch": {
@@ -7875,7 +7859,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "checked": [
           "metadata",
           "download",
@@ -7889,26 +7873,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS x86_64 ABIv1 nightly 2026-12-01",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU pc",
-          "date": "2026-12-08",
-          "result": "passed",
-          "checked": [
-            "upgrade",
-            "verify",
-            "run",
-            "remove"
-          ],
-          "note": "1.9.3-r4: apkg 0.8.7 upgrade from r3; saved settings kept; verify ok; PNG and JPEG compressors from a Shell; window and ARexx QUIT"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
-      "updated": "2026-12-08"
+      "updated": "2026-12-09"
     },
     {
       "id": "isomaker",
