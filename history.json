@@ -1499,6 +1499,41 @@
    "updated": "2026-11-28",
    "updated_commit": "03091c6cdbac"
   },
+  "wget/aarch64/v1": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6",
+   "archive": "b703287bebfa443a4a8152aa151867216fd50baaa4f9737dbd1ad266effbaa52",
+   "updated": "2026-12-10",
+   "updated_commit": "08d14ccae1a6"
+  },
+  "wget/x86_64/v1": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6",
+   "archive": "3e63fff7cb8a789e38e875e0fe5cdefb3f70d211cf6ea26ce3e99083eba5da46",
+   "updated": "2026-12-10",
+   "updated_commit": "08d14ccae1a6"
+  },
+  "wget/x86_64/v11": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6",
+   "archive": "e6d5c2427d9853e3c7ac6c5de3ae55a4033b5c0afbcf95ca8fb57079a56e64bd",
+   "updated": "2026-12-10",
+   "updated_commit": "08d14ccae1a6"
+  },
+  "wget2/aarch64/v1": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6",
+   "archive": "4a97450d8428822fc3f96b83aca9b23f4503c6840bfdc14f301352978a221649",
+   "updated": "2026-12-10",
+   "updated_commit": "08d14ccae1a6"
+  },
+  "wget2/x86_64/v1": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6",
+   "archive": "3b08b078064451fc3cd8bc65fbc9fca80245143242fd1f392ba4fe7d2090e00b",
+   "updated": "2026-12-10",
+   "updated_commit": "08d14ccae1a6"
+  },
   "wildmidi/i386/v0": {
    "first_added": "2026-10-03",
    "commit": "9c5cb008aded",
@@ -2071,6 +2106,14 @@
   "vectorcraft": {
    "first_added": "2026-11-07",
    "commit": "f309f5b9bac4"
+  },
+  "wget": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6"
+  },
+  "wget2": {
+   "first_added": "2026-12-10",
+   "commit": "08d14ccae1a6"
   },
   "wildmidi": {
    "first_added": "2026-09-29",

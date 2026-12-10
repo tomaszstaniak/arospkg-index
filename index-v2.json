@@ -16105,6 +16105,352 @@
       "updated": "2026-09-29"
     },
     {
+      "id": "wget",
+      "version": "1.25.0",
+      "summary": "GNU Wget: downloads over HTTP, HTTPS and FTP from the Shell",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "network/misc",
+      "url": "https://github.com/tomaszstaniak/aros-wget/releases/download/v1.25.0-r4/Wget-1.25.0-r4-aros-aarch64-abiv1-raspi.zip",
+      "size": 2671099,
+      "sha256": "b703287bebfa443a4a8152aa151867216fd50baaa4f9737dbd1ad266effbaa52",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Wget",
+      "icon": "",
+      "install": {},
+      "revision": 4,
+      "license": "GPL-3.0-or-later",
+      "post_install_notes": [
+        "For now wget stays in its package drawer: start it with apkg run wget <address> or copy it to C:. A later revision puts it on the Shell path.",
+        "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+        "For TAB completion in Limpet copy Completions/wget to ENVARC:Limpet/Completions/."
+      ],
+      "launch": {
+        "executable": "wget",
+        "mode": "shell",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-10",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-10",
+      "app_first_added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "wget",
+      "version": "1.25.0",
+      "summary": "GNU Wget: downloads over HTTP, HTTPS and FTP from the Shell",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "network/misc",
+      "url": "https://github.com/tomaszstaniak/aros-wget/releases/download/v1.25.0-r4/Wget-1.25.0-r4-aros-x86_64-abiv1-pc.zip",
+      "size": 2458945,
+      "sha256": "3e63fff7cb8a789e38e875e0fe5cdefb3f70d211cf6ea26ce3e99083eba5da46",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Wget",
+      "icon": "",
+      "install": {},
+      "revision": 4,
+      "license": "GPL-3.0-or-later",
+      "post_install_notes": [
+        "For now wget stays in its package drawer: start it with apkg run wget <address> or copy it to C:. A later revision puts it on the Shell path.",
+        "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+        "For TAB completion in Limpet copy Completions/wget to ENVARC:Limpet/Completions/."
+      ],
+      "launch": {
+        "executable": "wget",
+        "mode": "shell",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-10",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-10",
+      "app_first_added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "wget",
+      "version": "1.25.0",
+      "summary": "GNU Wget: downloads over HTTP, HTTPS and FTP from the Shell",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "network/misc",
+      "url": "https://github.com/tomaszstaniak/aros-wget/releases/download/v1.25.0-r4/Wget-1.25.0-r4-aros-x86_64-abiv11-pc.zip",
+      "size": 2019988,
+      "sha256": "e6d5c2427d9853e3c7ac6c5de3ae55a4033b5c0afbcf95ca8fb57079a56e64bd",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "crt.library"
+        },
+        {
+          "type": "library",
+          "id": "stdlib.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Wget",
+      "icon": "",
+      "install": {},
+      "revision": 4,
+      "license": "GPL-3.0-or-later",
+      "post_install_notes": [
+        "For now wget stays in its package drawer: start it with apkg run wget <address> or copy it to C:. A later revision puts it on the Shell path.",
+        "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+        "For TAB completion in Limpet copy Completions/wget to ENVARC:Limpet/Completions/."
+      ],
+      "launch": {
+        "executable": "wget",
+        "mode": "shell",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-10",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-10",
+      "app_first_added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "wget2",
+      "version": "2.3.0",
+      "summary": "GNU Wget2: several downloads at a time over HTTP and HTTPS from the Shell",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "network/misc",
+      "url": "https://github.com/tomaszstaniak/aros-wget2/releases/download/v2.3.0-r3/Wget2-2.3.0-r3-aros-aarch64-abiv1-raspi.zip",
+      "size": 2905351,
+      "sha256": "4a97450d8428822fc3f96b83aca9b23f4503c6840bfdc14f301352978a221649",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Wget2",
+      "icon": "",
+      "install": {},
+      "revision": 3,
+      "license": "GPL-3.0-or-later",
+      "post_install_notes": [
+        "For now wget2 stays in its package drawer: start it with apkg run wget2 <address> or copy it to C:. A later revision puts it on the Shell path.",
+        "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+        "For TAB completion in Limpet copy Completions/wget2 to ENVARC:Limpet/Completions/."
+      ],
+      "launch": {
+        "executable": "wget2",
+        "mode": "shell",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-10",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-10",
+      "app_first_added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
+      "id": "wget2",
+      "version": "2.3.0",
+      "summary": "GNU Wget2: several downloads at a time over HTTP and HTTPS from the Shell",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "network/misc",
+      "url": "https://github.com/tomaszstaniak/aros-wget2/releases/download/v2.3.0-r3/Wget2-2.3.0-r3-aros-x86_64-abiv1-pc.zip",
+      "size": 2701556,
+      "sha256": "3b08b078064451fc3cd8bc65fbc9fca80245143242fd1f392ba4fe7d2090e00b",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "z1.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Wget2",
+      "icon": "",
+      "install": {},
+      "revision": 3,
+      "license": "GPL-3.0-or-later",
+      "post_install_notes": [
+        "For now wget2 stays in its package drawer: start it with apkg run wget2 <address> or copy it to C:. A later revision puts it on the Shell path.",
+        "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+        "For TAB completion in Limpet copy Completions/wget2 to ENVARC:Limpet/Completions/."
+      ],
+      "launch": {
+        "executable": "wget2",
+        "mode": "shell",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-10",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-10",
+      "app_first_added": "2026-12-10",
+      "updated": "2026-12-10"
+    },
+    {
       "id": "wildmidi",
       "version": "0.4.6",
       "summary": "Midi Player",

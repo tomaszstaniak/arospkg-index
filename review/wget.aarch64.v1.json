@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "wget",
+ "arch": "aarch64",
+ "abi": "v1",
+ "date": "2026-12-10",
+ "sha256": "b703287bebfa443a4a8152aa151867216fd50baaa4f9737dbd1ad266effbaa52",
+ "size": 2671099,
+ "manifest_digest": "4f8905416e10626eba2f798fcb05460bc770fcf5d89d54e8537d4ac9edaa41e6",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 10215840,
+  "unpacked": 10273093,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "8 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 10215840 bytes (Wget/wget), 10273093 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "1 ELF file(s) for aarch64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
