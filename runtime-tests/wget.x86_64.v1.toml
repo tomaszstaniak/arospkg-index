@@ -1,0 +1,13 @@
+# Runtime tests of wget x86_64/v1: maintainer records, each for the archive
+# bytes named by its sha256. Source: maintainer test logs, kept outside the catalogue repository.
+
+[[test]]
+sha256  = "3e63fff7cb8a789e38e875e0fe5cdefb3f70d211cf6ea26ce3e99083eba5da46"
+date    = "2026-12-11"
+system  = "AROS mainline x86_64 nightly 2026-12-08"
+arch    = "x86_64"
+abi     = "v1"
+machine = "QEMU (TCG)"
+result  = "passed"
+checked = ["install", "verify", "run", "remove"]
+note    = "1.25.0-r4: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget fetched a file over HTTPS with the system certificates"
