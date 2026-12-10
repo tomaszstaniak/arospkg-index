@@ -22358,7 +22358,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi nightly 2026-12-07 (SMP)",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b",
+          "date": "2026-12-11",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "1.25.0-r4: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget fetched a file over HTTPS with the system certificates"
+        }
+      ],
       "first_added": "2026-12-10",
       "app_first_added": "2026-12-10",
       "updated": "2026-12-10"
@@ -22428,7 +22444,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS mainline x86_64 nightly 2026-12-08",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG)",
+          "date": "2026-12-11",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "1.25.0-r4: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget fetched a file over HTTPS with the system certificates"
+        }
+      ],
       "first_added": "2026-12-10",
       "app_first_added": "2026-12-10",
       "updated": "2026-12-10"
@@ -22494,7 +22526,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS One 1.3",
+          "arch": "x86_64",
+          "abi": "v11",
+          "machine": "QEMU (TCG)",
+          "date": "2026-12-11",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "1.25.0-r4: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget fetched a file over HTTPS with the system certificates"
+        }
+      ],
       "first_added": "2026-12-10",
       "app_first_added": "2026-12-10",
       "updated": "2026-12-10"
@@ -22564,7 +22612,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi nightly 2026-12-07 (SMP)",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b",
+          "date": "2026-12-11",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "2.3.0-r3: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget2 fetched a file over HTTPS with the system certificates"
+        }
+      ],
       "first_added": "2026-12-10",
       "app_first_added": "2026-12-10",
       "updated": "2026-12-10"
@@ -22634,7 +22698,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS mainline x86_64 nightly 2026-12-08",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU (TCG)",
+          "date": "2026-12-11",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "2.3.0-r3: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget2 fetched a file over HTTPS with the system certificates"
+        }
+      ],
       "first_added": "2026-12-10",
       "app_first_added": "2026-12-10",
       "updated": "2026-12-10"
