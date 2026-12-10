@@ -1,0 +1,13 @@
+# Runtime tests of wget aarch64/v1: maintainer records, each for the archive
+# bytes named by its sha256. Source: maintainer test logs, kept outside the catalogue repository.
+
+[[test]]
+sha256  = "b703287bebfa443a4a8152aa151867216fd50baaa4f9737dbd1ad266effbaa52"
+date    = "2026-12-11"
+system  = "AROS Raspberry Pi nightly 2026-12-07 (SMP)"
+arch    = "aarch64"
+abi     = "v1"
+machine = "QEMU raspi3b"
+result  = "passed"
+checked = ["install", "verify", "run", "remove"]
+note    = "1.25.0-r4: apkg 0.8.8 from the public catalogue; verify ok; apkg run wget fetched a file over HTTPS with the system certificates"
