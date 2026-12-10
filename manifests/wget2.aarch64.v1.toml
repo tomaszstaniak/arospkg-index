@@ -1,0 +1,49 @@
+# Hand-written: the archive has no description inside.
+# requires_system: the libraries the program opens at start (C runtime, z1.library
+# for zlib). bsdsocket.library is opened when a download starts and comes with
+# the network stack, so it is not listed.
+# Install location: a Shell command belongs on the Shell path (C: or a Path ADD
+# entry), not only in SYS:Packages. Until apkg can do that, the first note says
+# how to start it; change this entry when apkg gains it.
+
+id              = "wget2"
+version         = "2.3.0"
+revision        = 3
+summary         = "GNU Wget2: several downloads at a time over HTTP and HTTPS from the Shell"
+category        = "network/misc"
+license         = "GPL-3.0-or-later"
+kind            = "app"
+arch            = "aarch64"
+abi             = "v1"
+subdir          = "Wget2"
+depends         = []
+depends_checked = true
+post_install_notes = [
+  "For now wget2 stays in its package drawer: start it with apkg run wget2 <address> or copy it to C:. A later revision puts it on the Shell path.",
+  "Needs a running network. HTTPS uses the system certificates in ENV:SYS/Certificates/ca-bundle.crt.",
+  "For TAB completion in Limpet copy Completions/wget2 to ENVARC:Limpet/Completions/.",
+]
+sha256          = "4a97450d8428822fc3f96b83aca9b23f4503c6840bfdc14f301352978a221649"
+size            = 2905351
+status          = "approved"
+url             = "https://github.com/tomaszstaniak/aros-wget2/releases/download/v2.3.0-r3/Wget2-2.3.0-r3-aros-aarch64-abiv1-raspi.zip"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"
+
+[launch]
+executable = "wget2"
+mode = "shell"
