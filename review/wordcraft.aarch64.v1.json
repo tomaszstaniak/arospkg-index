@@ -4,14 +4,15 @@
  "id": "wordcraft",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "15bba7c93f625055059c3c801f51725a905da9d1e6c93640df1eba84d586280f",
- "size": 51209917,
- "manifest_digest": "bea72cebe715a920e2d3409ddf50190527ced6c197ee0b14082769574ca2a836",
+ "date": "2026-12-11",
+ "sha256": "1443daf09741d6d07fc2d902a988a2a8dd18f6f15237060ee8228a93dc784245",
+ "size": 51211625,
+ "manifest_digest": "5740964a46b462affcc9a2d919ac59254e7db3f42ce390f021c0cb3b9b0147d0",
  "result": "passed",
  "sizes": {
-  "largest_member": 108206432,
-  "unpacked": 182010641
+  "largest_member": 108208728,
+  "unpacked": 182013465,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 108206432 bytes (WordCraft/WordCraft), 182010641 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
+   "detail": "largest member 108208728 bytes (WordCraft/WordCraft), 182013465 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
   },
   {
    "name": "paths",

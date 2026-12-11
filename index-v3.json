@@ -3207,9 +3207,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/cad",
-      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r2/CADCraft-0.20.1-r2-aros-aarch64-abiv1-raspi.zip",
-      "size": 37131852,
-      "sha256": "608397278f02c087b6068ec4e61a234fc48df792b3165876d13c85e08172a4a7",
+      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-aarch64-abiv1-raspi.zip",
+      "size": 37133384,
+      "sha256": "0f209293c01becc18f5f0d4c3d08d5b8407e8a426667bf8dae97411637a23249",
       "depends": [],
       "client_features": [
         "large-members"
@@ -3251,7 +3251,7 @@
       "subdir": "CADCraft",
       "icon": "CADCraft.info",
       "install": {},
-      "revision": 2,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-cadcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -3269,7 +3269,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -3286,7 +3286,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -3338,9 +3338,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/cad",
-      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r2/CADCraft-0.20.1-r2-aros-x86_64-abiv1-pc.zip",
-      "size": 38220075,
-      "sha256": "617514d8b5fc40e81608666cc857a4cf14af5ab9bb54dbb21db29cb19f5fca85",
+      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-x86_64-abiv1-pc.zip",
+      "size": 38220576,
+      "sha256": "bf3cd9f65002547401cd50cd314100a3e2968309625459aa7bf7136c3f30330f",
       "depends": [],
       "client_features": [
         "large-members"
@@ -3382,7 +3382,7 @@
       "subdir": "CADCraft",
       "icon": "CADCraft.info",
       "install": {},
-      "revision": 2,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-cadcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -3401,7 +3401,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -3415,25 +3415,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.20.1-r2: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -3485,9 +3470,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/cad",
-      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r1/CADCraft-0.20.1-r1-aros-x86_64-abiv11-pc.zip",
-      "size": 43239734,
-      "sha256": "114df78c42ea0e1d1fd03d1db024bfb3ab0fc929d409b2fcda0c5e43c20bd206",
+      "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-x86_64-abiv11-pc.zip",
+      "size": 43241345,
+      "sha256": "220ec1b1efe5950c6ae6a4b244c3f01a7d259be129e87e4da8c21a49592523ca",
       "depends": [],
       "client_features": [
         "large-members"
@@ -3529,7 +3514,7 @@
       "subdir": "CADCraft",
       "icon": "CADCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-cadcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -3547,7 +3532,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -3561,28 +3546,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3 (ABIv11)",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-13",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.20.1, CADCraftData and a user file kept; verify ok; drew, zoomed, Save As, exit 0; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-13",
       "app_first_added": "2026-11-13",
-      "updated": "2026-11-13",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/cadcraft/15bad013-icon.png",
@@ -4127,9 +4094,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "office/presentation",
-      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r1/DeckCraft-0.18.1-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 51656597,
-      "sha256": "7fd6e93255b5eceabdacefbe1a49a59d155f49fb1b895d9810a3438f35a74a70",
+      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 51655321,
+      "sha256": "24174e5f45a732f539b851a552ae82fbb637148c2dce8f27e5927bb78dfc8ebc",
       "depends": [],
       "client_features": [
         "large-members"
@@ -4171,7 +4138,7 @@
       "subdir": "DeckCraft",
       "icon": "DeckCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-deckcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -4189,7 +4156,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -4206,7 +4173,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -4258,9 +4225,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "office/presentation",
-      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r1/DeckCraft-0.18.1-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 52555142,
-      "sha256": "e2a8573794b6b1a566a8a7ca9ea707893b901b8ab8ca35e3733a85c6d34db1b8",
+      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 52559017,
+      "sha256": "7f1e501ac66e124a671e43b891ff5c6acf88db1e8fd608ed70ae3e88010d7cd4",
       "depends": [],
       "client_features": [
         "large-members"
@@ -4302,7 +4269,7 @@
       "subdir": "DeckCraft",
       "icon": "DeckCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-deckcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -4321,7 +4288,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -4335,25 +4302,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.18.1-r1: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -4405,9 +4357,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "office/presentation",
-      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1/DeckCraft-0.18.1-aros-x86_64-abiv11-pc.zip",
-      "size": 56595287,
-      "sha256": "e8c5b558cd7ae77b0d2a6ee1bade525c6edd45dfd9d2111ba049f39797e79e7a",
+      "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 56598388,
+      "sha256": "9daebc7fe34c12b5a340ec78e957e4b4172a2625358281c459d9aeb2750c93a6",
       "depends": [],
       "client_features": [
         "large-members"
@@ -4449,6 +4401,7 @@
       "subdir": "DeckCraft",
       "icon": "DeckCraft.info",
       "install": {},
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-deckcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -4466,7 +4419,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -4480,28 +4433,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-20",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.8.0-test4, a user file kept; verify ok; new slide, Save As, undo, redo, Save, exit 0; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-20",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/deckcraft/aedf669c-icon.png",
@@ -9223,9 +9158,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "office/spreadsheet",
-      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r3/GridCraft-0.19.1-r3-aros-aarch64-abiv1-raspi.zip",
-      "size": 24290692,
-      "sha256": "659506afc9a6ff76ba18b5d2cc99648d483ad508b9b17b8a28ed8784717a6bf0",
+      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-aarch64-abiv1-raspi.zip",
+      "size": 24289325,
+      "sha256": "96add6d83fb2439a954483fbb89e6e550a2f313332bec7dbe5215355c563a9a0",
       "depends": [],
       "requires_system": [
         {
@@ -9264,7 +9199,7 @@
       "subdir": "GridCraft",
       "icon": "GridCraft.info",
       "install": {},
-      "revision": 3,
+      "revision": 4,
       "source": "https://github.com/tomaszstaniak/aros-gridcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -9282,7 +9217,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -9296,25 +9231,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "run"
-          ],
-          "note": "0.19.1-r3: installed from a local index by apkg 0.8.4; verify ok; command-line program ran; window not opened"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-12",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -9366,9 +9286,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "office/spreadsheet",
-      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r3/GridCraft-0.19.1-r3-aros-x86_64-abiv1-pc.zip",
-      "size": 24098952,
-      "sha256": "264f342e3f17d3b6e08bf4e7a9caee3abe20cb153a4a84a71eb19e39a6ec2a55",
+      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-x86_64-abiv1-pc.zip",
+      "size": 24099026,
+      "sha256": "792ad9aa34f55b8ae5300e126c101fbcba9850c288efb908db95ba91ba8c0e02",
       "depends": [],
       "requires_system": [
         {
@@ -9407,7 +9327,7 @@
       "subdir": "GridCraft",
       "icon": "GridCraft.info",
       "install": {},
-      "revision": 3,
+      "revision": 4,
       "source": "https://github.com/tomaszstaniak/aros-gridcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -9426,7 +9346,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -9440,25 +9360,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.19.1-r3: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-12",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -9510,9 +9415,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "office/spreadsheet",
-      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r2/GridCraft-0.19.1-r2-aros-x86_64-abiv11-pc.zip",
-      "size": 27429123,
-      "sha256": "df2049cae48ae4aa1d3a37847971f620f0810221dc675ce314bdb97d7e829879",
+      "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-x86_64-abiv11-pc.zip",
+      "size": 27431876,
+      "sha256": "5bcc3856d2e7552ea5ed87336d321324688ecd6496a5b580a2e6a8cfa26330fd",
       "depends": [],
       "requires_system": [
         {
@@ -9551,7 +9456,7 @@
       "subdir": "GridCraft",
       "icon": "GridCraft.info",
       "install": {},
-      "revision": 2,
+      "revision": 4,
       "source": "https://github.com/tomaszstaniak/aros-gridcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -9569,7 +9474,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -9583,28 +9488,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3 (ABIv11)",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-13",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.19.1-r1, data and a user file kept; verify ok; cell edits, two saves, exit 0; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-13",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/gridcraft/51ceba9f-icon.png",
@@ -12489,9 +12376,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r1/LightCraft-0.21.1-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 47227205,
-      "sha256": "58780c48f801ee9dc557e1ef8a82c46b08912137ddca71a37435a05e03b9f051",
+      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 47224497,
+      "sha256": "5f73a1841792440cbb002893ad4b5bce2c2cd377c47cb790cd8df607e02fa2e8",
       "depends": [],
       "client_features": [
         "large-members"
@@ -12529,7 +12416,7 @@
       "subdir": "LightCraft",
       "icon": "LightCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-lightcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -12547,7 +12434,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -12564,7 +12451,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-24",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -12589,9 +12476,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r1/LightCraft-0.21.1-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 45123930,
-      "sha256": "f5e06f585d2d26dd2bec4937eb7adc6811f9c765f42cf50cd3138106bb20907b",
+      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 45126076,
+      "sha256": "90c79df170ab60496f058156bb8ad1a58cc316dc65db4bb48b0534d04d1bcf8e",
       "depends": [],
       "client_features": [
         "large-members"
@@ -12629,7 +12516,7 @@
       "subdir": "LightCraft",
       "icon": "LightCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-lightcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -12648,7 +12535,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -12662,25 +12549,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.21.1-r1: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-24",
       "app_first_added": "2026-10-24",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -12705,9 +12577,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1/LightCraft-0.21.1-aros-x86_64-abiv11-pc.zip",
-      "size": 51250888,
-      "sha256": "acfb63920f33d9e3fa134e84bfe93d7c79f6f66581a142a06920438cd9363e7e",
+      "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 51258339,
+      "sha256": "fb28806d366169a50c34944dde836206ca20b7564b78693257420dc4f838bc51",
       "depends": [],
       "client_features": [
         "large-members"
@@ -12745,6 +12617,7 @@
       "subdir": "LightCraft",
       "icon": "LightCraft.info",
       "install": {},
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-lightcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -12762,7 +12635,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -12776,28 +12649,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-23",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.13.0 with an edited library and a user file, both kept; verify ok; library reopened twice, exit 0; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-24",
       "app_first_added": "2026-10-24",
-      "updated": "2026-11-23",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/lightcraft/8c38413d-icon.png",
@@ -15212,9 +15067,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r1/PdfCraft-0.22.0-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 60356123,
-      "sha256": "b2d80f5d333dcc2461adb1733a06518eadb9173b08c2be88aa675f9651112ae3",
+      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 60356296,
+      "sha256": "e74651e6882545ff3a50b269290a6cd6892e2b4c87956ff59c5091158ab87c37",
       "depends": [],
       "client_features": [
         "large-members"
@@ -15256,7 +15111,7 @@
       "subdir": "PdfCraft",
       "icon": "PdfCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-pdfcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -15274,7 +15129,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -15291,7 +15146,7 @@
       "runtime_tests": [],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15343,9 +15198,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r1/PdfCraft-0.22.0-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 57596329,
-      "sha256": "321c95828c7fed1c3c1985bfcccda3e116a289b073cb9faca4a5fa16edf24a49",
+      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 57601948,
+      "sha256": "75d7434c08d43092c0bb4a999235dee86212c848f820973afb321577c7adf295",
       "depends": [],
       "client_features": [
         "large-members"
@@ -15387,7 +15242,7 @@
       "subdir": "PdfCraft",
       "icon": "PdfCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-pdfcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -15406,7 +15261,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -15420,25 +15275,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.22.0-r1: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-23",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15490,9 +15330,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "office/misc",
-      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0/PdfCraft-0.22.0-aros-x86_64-abiv11-pc.zip",
-      "size": 64590166,
-      "sha256": "c2623446ce541847f8add78b78da91aaa5ab8df2851d2f1a013817c5bd49b902",
+      "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 64590819,
+      "sha256": "ac02d0742115a7d0c1aa98e2c2b975d8174658f731cbc4624a0dfabf8cc13363",
       "depends": [],
       "client_features": [
         "large-members"
@@ -15534,6 +15374,7 @@
       "subdir": "PdfCraft",
       "icon": "PdfCraft.info",
       "install": {},
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-pdfcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -15551,7 +15392,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -15565,28 +15406,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-23",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.9.0-test4, its settings taken over; verify ok; rotate, Save As, undo, redo, Save, exit 0; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/pdfcraft/664425a5-icon.png",
@@ -15725,9 +15548,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 68567414,
-      "sha256": "556984abc5c4a89b7d14600316911561ac7e5bf83d60fefbc821ed1f8cf291c8",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 68570362,
+      "sha256": "0ffd96a6199aa6c23ce975271cddf8a37c3c980acf59308b5d76f52a3fe69b2a",
       "depends": [],
       "client_features": [
         "large-members",
@@ -15770,7 +15593,7 @@
       "subdir": "PhotoCraft",
       "icon": "PhotoCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-photocraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -15788,7 +15611,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -15802,27 +15625,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi nightly 20261124",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: install, verify; invert, Save As, undo, redo, Save, read back by the CLI; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-28",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -15874,9 +15680,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 65054596,
-      "sha256": "929c95aac65b2f151aaca31547b7d93d454a769387cb47b70216933daf119f17",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 65054049,
+      "sha256": "a57cb386455f7cff50afa1f3fa8a04ebb2d71ee0facde838a1048310334023bb",
       "depends": [],
       "client_features": [
         "large-members"
@@ -15918,7 +15724,7 @@
       "subdir": "PhotoCraft",
       "icon": "PhotoCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-photocraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -15937,7 +15743,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -15951,27 +15757,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 20261124",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: invert, Save As, undo, redo, Save, read back by the CLI; second start; removed, data kept; GPU mode on VirGL also run"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-28",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -16023,9 +15812,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv11-pc.zip",
-      "size": 73165302,
-      "sha256": "b6e13b7944aff120bcba3212069e0c2449eef1e049d92f3a6dc6d62adc15ee83",
+      "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 73166726,
+      "sha256": "5bf32a4b7c8dd89e5a78c975b78dbed464e9b6d1577e5920b2db559c5c3730f6",
       "depends": [],
       "client_features": [
         "large-members",
@@ -16068,7 +15857,7 @@
       "subdir": "PhotoCraft",
       "icon": "PhotoCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-photocraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -16086,7 +15875,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -16100,27 +15889,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "upgrade",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: upgrade from 0.7.0-preview5 kept PhotoCraftData; invert, Save As, undo, redo, Save, read back by the CLI; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/photocraft/f9710c07-icon.png",
@@ -21855,9 +21627,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r1/VectorCraft-0.24.1-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 61949023,
-      "sha256": "279d95d9f35a1d043600810d6a98fce16c8b28a03c1313e422bb16236840c472",
+      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-aarch64-abiv1-raspi.zip",
+      "size": 61951112,
+      "sha256": "2661cb52894eef19084278c499124a0168439eebf1cffaf644bedb1834eeed72",
       "depends": [],
       "client_features": [
         "large-members"
@@ -21899,7 +21671,7 @@
       "subdir": "VectorCraft",
       "icon": "VectorCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-vectorcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -21917,7 +21689,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -21931,27 +21703,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi nightly 20261124 (non-SMP)",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: verify ok; new shape, Save As through the requester, undo, redo, Save, read back by the CLI; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-28",
       "app_first_added": "2026-11-07",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -22003,9 +21758,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r1/VectorCraft-0.24.1-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 60251432,
-      "sha256": "7c6e7e6b83b7e5ccc60f73ed9a1a93756cc13f71ea377c1f95d243ad327c0042",
+      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-x86_64-abiv1-pc.zip",
+      "size": 60239276,
+      "sha256": "2d6ce10659943aa8f5984adfaae22ffb2b62c71d3c08fc3659cf826d247e2b21",
       "depends": [],
       "client_features": [
         "large-members"
@@ -22047,7 +21802,7 @@
       "subdir": "VectorCraft",
       "icon": "VectorCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-vectorcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -22066,7 +21821,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -22080,27 +21835,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 20261124",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: verify ok; new shape, Save As through the requester, undo, redo, Save, read back by the CLI; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-07",
       "app_first_added": "2026-11-07",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -22152,9 +21890,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/edit",
-      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r2/VectorCraft-0.24.1-r2-aros-x86_64-abiv11-pc.zip",
-      "size": 59355118,
-      "sha256": "e2031f7d5cd4fee8220cf1efd994114e9234514d00d0dfedb64dd7a357149500",
+      "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-x86_64-abiv11-pc.zip",
+      "size": 59256967,
+      "sha256": "7badbee1ba3f7000d9e7b004acad6d6cf0a9f4afb23d906782a67d66108ffdd0",
       "depends": [],
       "client_features": [
         "large-members"
@@ -22196,7 +21934,7 @@
       "subdir": "VectorCraft",
       "icon": "VectorCraft.info",
       "install": {},
-      "revision": 2,
+      "revision": 3,
       "source": "https://github.com/tomaszstaniak/aros-vectorcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -22214,7 +21952,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-28",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -22228,27 +21966,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-28",
-          "result": "passed",
-          "checked": [
-            "install",
-            "start",
-            "run",
-            "verify",
-            "remove"
-          ],
-          "note": "apkg 0.8.4, local index: from test 3 by remove and install with VectorCraftData moved back, settings kept; edit, Save As, Save; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-07",
       "app_first_added": "2026-11-07",
-      "updated": "2026-11-28",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/vectorcraft/15c15a65-icon.png",
@@ -22866,9 +22587,9 @@
       "arch": "aarch64",
       "abi": "v1",
       "category": "office/text",
-      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r1/WordCraft-0.18.1-r1-aros-aarch64-abiv1-raspi.zip",
-      "size": 51209917,
-      "sha256": "15bba7c93f625055059c3c801f51725a905da9d1e6c93640df1eba84d586280f",
+      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-aarch64-abiv1-raspi.zip",
+      "size": 51211625,
+      "sha256": "1443daf09741d6d07fc2d902a988a2a8dd18f6f15237060ee8228a93dc784245",
       "depends": [],
       "client_features": [
         "large-members"
@@ -22910,7 +22631,7 @@
       "subdir": "WordCraft",
       "icon": "WordCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-wordcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -22928,7 +22649,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -22942,25 +22663,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS Raspberry Pi AArch64 nightly 2026-11-24",
-          "arch": "aarch64",
-          "abi": "v1",
-          "machine": "QEMU raspi3b",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.18.1-r1: installed from a local index by apkg 0.8.4; verify ok; command-line program ran; window opened from Workbench"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-07",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",
@@ -23012,9 +22718,9 @@
       "arch": "x86_64",
       "abi": "v1",
       "category": "office/text",
-      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r1/WordCraft-0.18.1-r1-aros-x86_64-abiv1-pc.zip",
-      "size": 52472041,
-      "sha256": "a485d9fda292ea9bc747c6a0944d3e077a041bff81e0833210d94e271a589ad4",
+      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip",
+      "size": 52471031,
+      "sha256": "e9f767b818f0c1c460b4c9e4bf709a44ff2d302bf244eef739e75278ec2e29c4",
       "depends": [],
       "client_features": [
         "large-members"
@@ -23056,7 +22762,7 @@
       "subdir": "WordCraft",
       "icon": "WordCraft.info",
       "install": {},
-      "revision": 1,
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-wordcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -23075,7 +22781,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-25",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -23089,25 +22795,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "mainline AROS x86_64 nightly 2026-11-24",
-          "arch": "x86_64",
-          "abi": "v1",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-25",
-          "result": "passed",
-          "checked": [
-            "install",
-            "verify",
-            "start"
-          ],
-          "note": "0.18.1-r1: installed from a local index by apkg 0.8.3 rebuilt for this nightly; verify ok; window opened from Workbench; no document work"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-11-07",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-25",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",
@@ -23159,9 +22850,9 @@
       "arch": "x86_64",
       "abi": "v11",
       "category": "office/text",
-      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1/WordCraft-0.18.1-aros-x86_64-abiv11-pc.zip",
-      "size": 58646028,
-      "sha256": "53cf674695ff5702670492ee839df0ef6f54af7c172d95afdfb05a7b14b47f4c",
+      "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip",
+      "size": 58649970,
+      "sha256": "b0d3c9a7b646eae56e666c794a3616f8144cc864f6470ff0368369245898ed06",
       "depends": [],
       "client_features": [
         "large-members"
@@ -23203,6 +22894,7 @@
       "subdir": "WordCraft",
       "icon": "WordCraft.info",
       "install": {},
+      "revision": 2,
       "source": "https://github.com/tomaszstaniak/aros-wordcraft",
       "license": "MIT OR Apache-2.0",
       "post_install_notes": [
@@ -23220,7 +22912,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-11-23",
+        "date": "2026-12-11",
         "checked": [
           "metadata",
           "download",
@@ -23234,28 +22926,10 @@
           "abi"
         ]
       },
-      "runtime_tests": [
-        {
-          "system": "AROS One 1.3 (ABIv11)",
-          "arch": "x86_64",
-          "abi": "v11",
-          "machine": "QEMU (TCG)",
-          "date": "2026-11-13",
-          "result": "passed",
-          "checked": [
-            "install",
-            "upgrade",
-            "verify",
-            "start",
-            "run",
-            "remove"
-          ],
-          "note": "apkg 0.7.8, local index: upgraded from 0.16.0-r1, data and a user file kept; verify ok; typed, Save As, undo, redo, Save; second start; removed"
-        }
-      ],
+      "runtime_tests": [],
       "first_added": "2026-10-20",
       "app_first_added": "2026-10-20",
-      "updated": "2026-11-13",
+      "updated": "2026-12-11",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/wordcraft/846483b5-icon.png",

@@ -4,14 +4,15 @@
  "id": "deckcraft",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "7fd6e93255b5eceabdacefbe1a49a59d155f49fb1b895d9810a3438f35a74a70",
- "size": 51656597,
- "manifest_digest": "707eeb60b34b249f3398fe1dbfd17fae6ee31cc8eb62b075501e3217981ded93",
+ "date": "2026-12-11",
+ "sha256": "24174e5f45a732f539b851a552ae82fbb637148c2dce8f27e5927bb78dfc8ebc",
+ "size": 51655321,
+ "manifest_digest": "54510a143d57bc0bc42bc933fc1737e05142c9d9bb522a19c504c47ce831cdba",
  "result": "passed",
  "sizes": {
-  "largest_member": 86834840,
-  "unpacked": 157727848
+  "largest_member": 86834560,
+  "unpacked": 157728400,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 86834840 bytes (DeckCraft/DeckCraft), 157727848 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
+   "detail": "largest member 86834560 bytes (DeckCraft/DeckCraft), 157728400 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
   },
   {
    "name": "paths",

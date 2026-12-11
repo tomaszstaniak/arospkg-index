@@ -228,23 +228,23 @@
   "cadcraft/aarch64/v1": {
    "first_added": "2026-11-13",
    "commit": "cb5f49a41de0",
-   "archive": "608397278f02c087b6068ec4e61a234fc48df792b3165876d13c85e08172a4a7",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "0f209293c01becc18f5f0d4c3d08d5b8407e8a426667bf8dae97411637a23249",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "cadcraft/x86_64/v1": {
    "first_added": "2026-11-13",
    "commit": "cb5f49a41de0",
-   "archive": "617514d8b5fc40e81608666cc857a4cf14af5ab9bb54dbb21db29cb19f5fca85",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "bf3cd9f65002547401cd50cd314100a3e2968309625459aa7bf7136c3f30330f",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "cadcraft/x86_64/v11": {
    "first_added": "2026-11-13",
    "commit": "cb5f49a41de0",
-   "archive": "114df78c42ea0e1d1fd03d1db024bfb3ab0fc929d409b2fcda0c5e43c20bd206",
-   "updated": "2026-11-13",
-   "updated_commit": "420e2665dcc2"
+   "archive": "220ec1b1efe5950c6ae6a4b244c3f01a7d259be129e87e4da8c21a49592523ca",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "ccd2cue/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -284,23 +284,23 @@
   "deckcraft/aarch64/v1": {
    "first_added": "2026-11-20",
    "commit": "e5ab598954f9",
-   "archive": "7fd6e93255b5eceabdacefbe1a49a59d155f49fb1b895d9810a3438f35a74a70",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "24174e5f45a732f539b851a552ae82fbb637148c2dce8f27e5927bb78dfc8ebc",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "deckcraft/x86_64/v1": {
    "first_added": "2026-11-20",
    "commit": "e5ab598954f9",
-   "archive": "e2a8573794b6b1a566a8a7ca9ea707893b901b8ab8ca35e3733a85c6d34db1b8",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "7f1e501ac66e124a671e43b891ff5c6acf88db1e8fd608ed70ae3e88010d7cd4",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "deckcraft/x86_64/v11": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d",
-   "archive": "e8c5b558cd7ae77b0d2a6ee1bade525c6edd45dfd9d2111ba049f39797e79e7a",
-   "updated": "2026-11-20",
-   "updated_commit": "f36f35cc517f"
+   "archive": "9daebc7fe34c12b5a340ec78e957e4b4172a2625358281c459d9aeb2750c93a6",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "delugem/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -648,23 +648,23 @@
   "gridcraft/aarch64/v1": {
    "first_added": "2026-11-12",
    "commit": "66efac6535aa",
-   "archive": "659506afc9a6ff76ba18b5d2cc99648d483ad508b9b17b8a28ed8784717a6bf0",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "96add6d83fb2439a954483fbb89e6e550a2f313332bec7dbe5215355c563a9a0",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "gridcraft/x86_64/v1": {
    "first_added": "2026-11-12",
    "commit": "66efac6535aa",
-   "archive": "264f342e3f17d3b6e08bf4e7a9caee3abe20cb153a4a84a71eb19e39a6ec2a55",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "792ad9aa34f55b8ae5300e126c101fbcba9850c288efb908db95ba91ba8c0e02",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "gridcraft/x86_64/v11": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d",
-   "archive": "df2049cae48ae4aa1d3a37847971f620f0810221dc675ce314bdb97d7e829879",
-   "updated": "2026-11-13",
-   "updated_commit": "420e2665dcc2"
+   "archive": "5bcc3856d2e7552ea5ed87336d321324688ecd6496a5b580a2e6a8cfa26330fd",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "hexen2/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -858,23 +858,23 @@
   "lightcraft/aarch64/v1": {
    "first_added": "2026-11-23",
    "commit": "3015198d080c",
-   "archive": "58780c48f801ee9dc557e1ef8a82c46b08912137ddca71a37435a05e03b9f051",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "5f73a1841792440cbb002893ad4b5bce2c2cd377c47cb790cd8df607e02fa2e8",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "lightcraft/x86_64/v1": {
    "first_added": "2026-10-24",
    "commit": "2a59a7412fad",
-   "archive": "f5e06f585d2d26dd2bec4937eb7adc6811f9c765f42cf50cd3138106bb20907b",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "90c79df170ab60496f058156bb8ad1a58cc316dc65db4bb48b0534d04d1bcf8e",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "lightcraft/x86_64/v11": {
    "first_added": "2026-10-24",
    "commit": "1dc15080d883",
-   "archive": "acfb63920f33d9e3fa134e84bfe93d7c79f6f66581a142a06920438cd9363e7e",
-   "updated": "2026-11-23",
-   "updated_commit": "83f907440cf1"
+   "archive": "fb28806d366169a50c34944dde836206ca20b7564b78693257420dc4f838bc51",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "limpet/aarch64/v1": {
    "first_added": "2026-11-13",
@@ -1040,23 +1040,23 @@
   "pdfcraft/aarch64/v1": {
    "first_added": "2026-11-23",
    "commit": "d2340f5b3bac",
-   "archive": "b2d80f5d333dcc2461adb1733a06518eadb9173b08c2be88aa675f9651112ae3",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "e74651e6882545ff3a50b269290a6cd6892e2b4c87956ff59c5091158ab87c37",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "pdfcraft/x86_64/v1": {
    "first_added": "2026-11-23",
    "commit": "d2340f5b3bac",
-   "archive": "321c95828c7fed1c3c1985bfcccda3e116a289b073cb9faca4a5fa16edf24a49",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "75d7434c08d43092c0bb4a999235dee86212c848f820973afb321577c7adf295",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "pdfcraft/x86_64/v11": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d",
-   "archive": "c2623446ce541847f8add78b78da91aaa5ab8df2851d2f1a013817c5bd49b902",
-   "updated": "2026-11-23",
-   "updated_commit": "a8438ae01cd1"
+   "archive": "ac02d0742115a7d0c1aa98e2c2b975d8174658f731cbc4624a0dfabf8cc13363",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "pekkakana2/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -1068,23 +1068,23 @@
   "photocraft/aarch64/v1": {
    "first_added": "2026-11-28",
    "commit": "11756dfb2631",
-   "archive": "556984abc5c4a89b7d14600316911561ac7e5bf83d60fefbc821ed1f8cf291c8",
-   "updated": "2026-11-28",
-   "updated_commit": "11756dfb2631"
+   "archive": "0ffd96a6199aa6c23ce975271cddf8a37c3c980acf59308b5d76f52a3fe69b2a",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "photocraft/x86_64/v1": {
    "first_added": "2026-11-28",
    "commit": "11756dfb2631",
-   "archive": "929c95aac65b2f151aaca31547b7d93d454a769387cb47b70216933daf119f17",
-   "updated": "2026-11-28",
-   "updated_commit": "11756dfb2631"
+   "archive": "a57cb386455f7cff50afa1f3fa8a04ebb2d71ee0facde838a1048310334023bb",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "photocraft/x86_64/v11": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d",
-   "archive": "b6e13b7944aff120bcba3212069e0c2449eef1e049d92f3a6dc6d62adc15ee83",
-   "updated": "2026-11-28",
-   "updated_commit": "29c8ab75c9ce"
+   "archive": "5bf32a4b7c8dd89e5a78c975b78dbed464e9b6d1577e5920b2db559c5c3730f6",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "pkg-54321/i386/v0": {
    "first_added": "2026-10-03",
@@ -1481,23 +1481,23 @@
   "vectorcraft/aarch64/v1": {
    "first_added": "2026-11-28",
    "commit": "8e1f373d5f2c",
-   "archive": "279d95d9f35a1d043600810d6a98fce16c8b28a03c1313e422bb16236840c472",
-   "updated": "2026-11-28",
-   "updated_commit": "8e1f373d5f2c"
+   "archive": "2661cb52894eef19084278c499124a0168439eebf1cffaf644bedb1834eeed72",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "vectorcraft/x86_64/v1": {
    "first_added": "2026-11-07",
    "commit": "f309f5b9bac4",
-   "archive": "7c6e7e6b83b7e5ccc60f73ed9a1a93756cc13f71ea377c1f95d243ad327c0042",
-   "updated": "2026-11-28",
-   "updated_commit": "03091c6cdbac"
+   "archive": "2d6ce10659943aa8f5984adfaae22ffb2b62c71d3c08fc3659cf826d247e2b21",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "vectorcraft/x86_64/v11": {
    "first_added": "2026-11-07",
    "commit": "f309f5b9bac4",
-   "archive": "e2031f7d5cd4fee8220cf1efd994114e9234514d00d0dfedb64dd7a357149500",
-   "updated": "2026-11-28",
-   "updated_commit": "03091c6cdbac"
+   "archive": "7badbee1ba3f7000d9e7b004acad6d6cf0a9f4afb23d906782a67d66108ffdd0",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "wget/aarch64/v1": {
    "first_added": "2026-12-10",
@@ -1551,23 +1551,23 @@
   "wordcraft/aarch64/v1": {
    "first_added": "2026-11-07",
    "commit": "7adab035b56d",
-   "archive": "15bba7c93f625055059c3c801f51725a905da9d1e6c93640df1eba84d586280f",
-   "updated": "2026-11-25",
-   "updated_commit": "9713ba563735"
+   "archive": "1443daf09741d6d07fc2d902a988a2a8dd18f6f15237060ee8228a93dc784245",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "wordcraft/x86_64/v1": {
    "first_added": "2026-11-07",
    "commit": "7adab035b56d",
-   "archive": "a485d9fda292ea9bc747c6a0944d3e077a041bff81e0833210d94e271a589ad4",
-   "updated": "2026-11-25",
-   "updated_commit": "0a1b5655154f"
+   "archive": "e9f767b818f0c1c460b4c9e4bf709a44ff2d302bf244eef739e75278ec2e29c4",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "wordcraft/x86_64/v11": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d",
-   "archive": "53cf674695ff5702670492ee839df0ef6f54af7c172d95afdfb05a7b14b47f4c",
-   "updated": "2026-11-13",
-   "updated_commit": "420e2665dcc2"
+   "archive": "b0d3c9a7b646eae56e666c794a3616f8144cc864f6470ff0368369245898ed06",
+   "updated": "2026-12-11",
+   "updated_commit": "c2bb21294a84"
   },
   "xrick/x86_64/v11": {
    "first_added": "2026-09-19",

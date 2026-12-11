@@ -4,14 +4,15 @@
  "id": "gridcraft",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "659506afc9a6ff76ba18b5d2cc99648d483ad508b9b17b8a28ed8784717a6bf0",
- "size": 24290692,
- "manifest_digest": "f3795f94708c41c31f2423437acd338bdf4a0a508898c81fcbdf9d3ecbbb01e3",
+ "date": "2026-12-11",
+ "sha256": "96add6d83fb2439a954483fbb89e6e550a2f313332bec7dbe5215355c563a9a0",
+ "size": 24289325,
+ "manifest_digest": "db47d030b06385cffca178d613c7d5a77829192dc886ea8697c4b6024dc8f384",
  "result": "passed",
  "sizes": {
-  "largest_member": 53533728,
-  "unpacked": 89229951
+  "largest_member": 53517392,
+  "unpacked": 89213615,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 53533728 bytes (GridCraft/GridCraft), 89229951 bytes unpacked"
+   "detail": "largest member 53517392 bytes (GridCraft/GridCraft), 89213615 bytes unpacked"
   },
   {
    "name": "paths",

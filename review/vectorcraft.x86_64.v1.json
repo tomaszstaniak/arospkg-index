@@ -4,14 +4,15 @@
  "id": "vectorcraft",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-11-28",
- "sha256": "7c6e7e6b83b7e5ccc60f73ed9a1a93756cc13f71ea377c1f95d243ad327c0042",
- "size": 60251432,
- "manifest_digest": "b7ca10c16c71ae1de7bc4c8afd1e8726e87d6c4d81113c648a3cdab5ca78571f",
+ "date": "2026-12-11",
+ "sha256": "2d6ce10659943aa8f5984adfaae22ffb2b62c71d3c08fc3659cf826d247e2b21",
+ "size": 60239276,
+ "manifest_digest": "6ec21b555a1697715070b7a1e57e67717fdf01bc98c39df51b6b1bd4623530bf",
  "result": "passed",
  "sizes": {
-  "largest_member": 103051824,
-  "unpacked": 176206155
+  "largest_member": 103015632,
+  "unpacked": 176169985,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 103051824 bytes (VectorCraft/VectorCraft), 176206155 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
+   "detail": "largest member 103015632 bytes (VectorCraft/VectorCraft), 176169985 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
   },
   {
    "name": "paths",

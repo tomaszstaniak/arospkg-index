@@ -4,14 +4,15 @@
  "id": "lightcraft",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-25",
- "sha256": "58780c48f801ee9dc557e1ef8a82c46b08912137ddca71a37435a05e03b9f051",
- "size": 47227205,
- "manifest_digest": "667685929abd779addd0618333bb03de9d5bf5185396effc686e9411c115dff0",
+ "date": "2026-12-11",
+ "sha256": "5f73a1841792440cbb002893ad4b5bce2c2cd377c47cb790cd8df607e02fa2e8",
+ "size": 47224497,
+ "manifest_digest": "48bfdd18329659122a0e0e1211241f12c245418b5caa74b493c1fdbf8849c081",
  "result": "passed",
  "sizes": {
-  "largest_member": 70276296,
-  "unpacked": 144534261
+  "largest_member": 70276264,
+  "unpacked": 144531437,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 70276296 bytes (LightCraft/LightCraft), 144534261 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
+   "detail": "largest member 70276264 bytes (LightCraft/LightCraft), 144531437 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
   },
   {
    "name": "paths",

@@ -4,14 +4,14 @@
  "id": "photocraft",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-11-28",
- "sha256": "556984abc5c4a89b7d14600316911561ac7e5bf83d60fefbc821ed1f8cf291c8",
- "size": 68567414,
- "manifest_digest": "efb5ce238d8b1c0a7159410316a7eb234ea3a1da61dc90549b84a7ae4fb900d4",
+ "date": "2026-12-11",
+ "sha256": "0ffd96a6199aa6c23ce975271cddf8a37c3c980acf59308b5d76f52a3fe69b2a",
+ "size": 68570362,
+ "manifest_digest": "51bd614aac5f36870280fc7686befddea6c8e953b0d8c87f1d183e80ea53cd90",
  "result": "passed",
  "sizes": {
-  "largest_member": 109101480,
-  "unpacked": 195258938,
+  "largest_member": 109102880,
+  "unpacked": 195260840,
   "kind": "zip"
  },
  "checks": [
@@ -33,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 109101480 bytes (PhotoCraft/PhotoCraft), 195258938 bytes unpacked; over a limit of clients up to 0.8.5, which refuse it"
+   "detail": "largest member 109102880 bytes (PhotoCraft/PhotoCraft), 195260840 bytes unpacked; over a limit of clients up to 0.8.5, which refuse it"
   },
   {
    "name": "paths",

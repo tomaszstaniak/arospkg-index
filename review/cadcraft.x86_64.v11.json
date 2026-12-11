@@ -4,14 +4,15 @@
  "id": "cadcraft",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-11-23",
- "sha256": "114df78c42ea0e1d1fd03d1db024bfb3ab0fc929d409b2fcda0c5e43c20bd206",
- "size": 43239734,
- "manifest_digest": "7559114cdad71495e2e03394dad0a7109ebb28d33214e23061c87edaf80e9fef",
+ "date": "2026-12-11",
+ "sha256": "220ec1b1efe5950c6ae6a4b244c3f01a7d259be129e87e4da8c21a49592523ca",
+ "size": 43241345,
+ "manifest_digest": "84d6edb8fcb1febd1789c8c4898f7e8ebab383762b1ddca2354d82e2a9fe9648",
  "result": "passed",
  "sizes": {
-  "largest_member": 92123856,
-  "unpacked": 161184023
+  "largest_member": 92131864,
+  "unpacked": 161192031,
+  "kind": "zip"
  },
  "checks": [
   {
@@ -32,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 92123856 bytes (CADCraft/CADCraft), 161184023 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
+   "detail": "largest member 92131864 bytes (CADCraft/CADCraft), 161192031 bytes unpacked; over 64 MiB, which clients before 0.6 refuse"
   },
   {
    "name": "paths",
