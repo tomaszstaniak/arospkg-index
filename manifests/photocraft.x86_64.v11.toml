@@ -4,7 +4,7 @@
 
 id              = "photocraft"
 version         = "0.23.1"
-revision        = 1
+revision        = 2
 summary         = "Image editor: layers, masks, painting, adjustments, PSD and other image files"
 category        = "graphics/edit"
 license         = "MIT OR Apache-2.0"
@@ -22,10 +22,10 @@ post_install_notes = [
   "Settings, presets, PhotoCraft.log and crash recovery are kept in PhotoCraftData in the program drawer; keep it when upgrading.",
   "No printing. Updates come through the AROS package manager.",
 ]
-sha256          = "b6e13b7944aff120bcba3212069e0c2449eef1e049d92f3a6dc6d62adc15ee83"
-size            = 73165302
+sha256          = "5bf32a4b7c8dd89e5a78c975b78dbed464e9b6d1577e5920b2db559c5c3730f6"
+size            = 73166726
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r1/PhotoCraft-0.23.1-r1-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -57,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-photocraft"
-revision = "v0.23.1-r1"
-archive = "PhotoCraft-0.23.1-r1-source.zip"
+revision = "v0.23.1-r2"
+archive = "PhotoCraft-0.23.1-r2-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

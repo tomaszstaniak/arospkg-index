@@ -4,6 +4,7 @@
 
 id              = "pdfcraft"
 version         = "0.22.0"
+revision        = 2
 summary         = "PDF viewer and editor: annotate, fill forms, organise pages, sign, export"
 category        = "office/misc"
 license         = "MIT OR Apache-2.0"
@@ -21,10 +22,10 @@ post_install_notes = [
   "Settings, AutoRecover data and PdfCraft.log are kept in PdfCraftData in the program drawer; keep it when upgrading.",
   "No printing and no OCR. Updates come through the AROS package manager.",
 ]
-sha256          = "c2623446ce541847f8add78b78da91aaa5ab8df2851d2f1a013817c5bd49b902"
-size            = 64590166
+sha256          = "ac02d0742115a7d0c1aa98e2c2b975d8174658f731cbc4624a0dfabf8cc13363"
+size            = 64590819
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0/PdfCraft-0.22.0-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -56,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-pdfcraft"
-revision = "v0.22.0"
-archive = "PdfCraft-0.22.0-source.zip"
+revision = "v0.22.0-r2"
+archive = "PdfCraft-0.22.0-r2-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

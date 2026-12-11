@@ -4,7 +4,7 @@
 
 id              = "cadcraft"
 version         = "0.20.1"
-revision        = 2
+revision        = 3
 summary         = "2D CAD drafting for DWG and DXF drawings with PDF and SVG export"
 category        = "graphics/cad"
 license         = "MIT OR Apache-2.0"
@@ -22,10 +22,10 @@ post_install_notes = [
   "Settings, autosave files and CADCraft.log are kept in CADCraftData in the program drawer; keep it when upgrading.",
   "Updates come through the AROS package manager.",
 ]
-sha256          = "608397278f02c087b6068ec4e61a234fc48df792b3165876d13c85e08172a4a7"
-size            = 37131852
+sha256          = "0f209293c01becc18f5f0d4c3d08d5b8407e8a426667bf8dae97411637a23249"
+size            = 37133384
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r2/CADCraft-0.20.1-r2-aros-aarch64-abiv1-raspi.zip"
+url             = "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-aarch64-abiv1-raspi.zip"
 
 [[requires_system]]
 type = "library"
@@ -57,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-cadcraft"
-revision = "v0.20.1-r2"
-archive = "CADCraft-0.20.1-r2-source.zip"
+revision = "v0.20.1-r3"
+archive = "CADCraft-0.20.1-r3-source.zip"
 built_with = "Raspberry Pi AArch64 ABIv1 (nightly 2026-11-24 SDK), Clang 20.1.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

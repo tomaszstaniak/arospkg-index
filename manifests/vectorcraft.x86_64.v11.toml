@@ -4,7 +4,7 @@
 
 id              = "vectorcraft"
 version         = "0.24.1"
-revision        = 2
+revision        = 3
 summary         = "Vector drawing program with SVG, PDF and EPS import and export"
 category        = "graphics/edit"
 license         = "MIT OR Apache-2.0"
@@ -22,10 +22,10 @@ post_install_notes = [
   "Settings, libraries, Data Recovery and the logs are kept in VectorCraftData in the program drawer; keep it when upgrading.",
   "File > Print saves a PDF; the clipboard carries text only. Updates come through the AROS package manager.",
 ]
-sha256          = "e2031f7d5cd4fee8220cf1efd994114e9234514d00d0dfedb64dd7a357149500"
-size            = 59355118
+sha256          = "7badbee1ba3f7000d9e7b004acad6d6cf0a9f4afb23d906782a67d66108ffdd0"
+size            = 59256967
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r2/VectorCraft-0.24.1-r2-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -57,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-vectorcraft"
-revision = "v0.24.1-r2"
-archive = "VectorCraft-0.24.1-r2-source.zip"
+revision = "v0.24.1-r3"
+archive = "VectorCraft-0.24.1-r3-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

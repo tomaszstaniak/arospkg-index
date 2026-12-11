@@ -4,6 +4,7 @@
 
 id              = "wordcraft"
 version         = "0.18.1"
+revision        = 2
 summary         = "Word processor for DOCX, ODT, RTF and more with PDF export"
 category        = "office/text"
 license         = "MIT OR Apache-2.0"
@@ -21,10 +22,10 @@ post_install_notes = [
   "Settings, dictionary, fonts and WordCraft.log are kept in WordCraftData in the program drawer; keep it when upgrading.",
   "Clipboard text in the system character set or UTF-8; a picture on the clipboard is pasted with Ctrl+V.",
 ]
-sha256          = "53cf674695ff5702670492ee839df0ef6f54af7c172d95afdfb05a7b14b47f4c"
-size            = 58646028
+sha256          = "b0d3c9a7b646eae56e666c794a3616f8144cc864f6470ff0368369245898ed06"
+size            = 58649970
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1/WordCraft-0.18.1-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -56,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-wordcraft"
-revision = "v0.18.1"
-archive = "WordCraft-0.18.1-source.zip"
+revision = "v0.18.1-r2"
+archive = "WordCraft-0.18.1-r2-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

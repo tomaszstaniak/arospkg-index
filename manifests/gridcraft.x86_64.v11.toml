@@ -4,7 +4,7 @@
 
 id              = "gridcraft"
 version         = "0.19.1"
-revision        = 2
+revision        = 4
 summary         = "Spreadsheet for XLSX, ODS and CSV with formulas and PDF export"
 category        = "office/spreadsheet"
 license         = "MIT OR Apache-2.0"
@@ -22,10 +22,10 @@ post_install_notes = [
   "Settings, recent files and GridCraft.log are kept in GridCraftData in the program drawer; keep it when upgrading.",
   "No printing. Updates come through the AROS package manager.",
 ]
-sha256          = "df2049cae48ae4aa1d3a37847971f620f0810221dc675ce314bdb97d7e829879"
-size            = 27429123
+sha256          = "5bcc3856d2e7552ea5ed87336d321324688ecd6496a5b580a2e6a8cfa26330fd"
+size            = 27431876
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r2/GridCraft-0.19.1-r2-aros-x86_64-abiv11-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-x86_64-abiv11-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -57,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-gridcraft"
-revision = "v0.19.1-r2"
-archive = "GridCraft-0.19.1-r2-source.zip"
+revision = "v0.19.1-r4"
+archive = "GridCraft-0.19.1-r4-source.zip"
 built_with = "x86_64 ABIv11, GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]
