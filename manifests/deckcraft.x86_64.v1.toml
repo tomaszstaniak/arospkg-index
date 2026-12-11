@@ -4,7 +4,7 @@
 
 id              = "deckcraft"
 version         = "0.18.1"
-revision        = 1
+revision        = 2
 summary         = "Presentation program for PPTX with slide show and PDF export"
 category        = "office/presentation"
 license         = "MIT OR Apache-2.0"
@@ -23,10 +23,10 @@ post_install_notes = [
   "Settings, AutoRecover data and DeckCraft.log are kept in DeckCraftData in the program drawer; keep it when upgrading.",
   "Media plays without sound. No printing: export to PDF instead. Updates come through the AROS package manager.",
 ]
-sha256          = "e2a8573794b6b1a566a8a7ca9ea707893b901b8ab8ca35e3733a85c6d34db1b8"
-size            = 52555142
+sha256          = "7f1e501ac66e124a671e43b891ff5c6acf88db1e8fd608ed70ae3e88010d7cd4"
+size            = 52559017
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r1/DeckCraft-0.18.1-r1-aros-x86_64-abiv1-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -58,8 +58,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-deckcraft"
-revision = "v0.18.1-r1"
-archive = "DeckCraft-0.18.1-r1-source.zip"
+revision = "v0.18.1-r2"
+archive = "DeckCraft-0.18.1-r2-source.zip"
 built_with = "x86_64 mainline ABIv1 (nightly 2026-11-24 SDK), GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

@@ -4,7 +4,7 @@
 
 id              = "lightcraft"
 version         = "0.21.1"
-revision        = 1
+revision        = 2
 summary         = "Photo library and non-destructive RAW developer"
 category        = "graphics/edit"
 license         = "MIT OR Apache-2.0"
@@ -23,10 +23,10 @@ post_install_notes = [
   "Settings, the default library and LightCraft.log are kept in LightCraftData in the program drawer; keep it when upgrading.",
   "Develop and export run on the CPU. Not built in: AI Denoise, AI masks, HEIC/HEIF import. Use a library in one LightCraft at a time.",
 ]
-sha256          = "f5e06f585d2d26dd2bec4937eb7adc6811f9c765f42cf50cd3138106bb20907b"
-size            = 45123930
+sha256          = "90c79df170ab60496f058156bb8ad1a58cc316dc65db4bb48b0534d04d1bcf8e"
+size            = 45126076
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r1/LightCraft-0.21.1-r1-aros-x86_64-abiv1-pc.zip"
+url             = "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-x86_64-abiv1-pc.zip"
 
 [[requires_system]]
 type = "library"
@@ -54,8 +54,8 @@ id = "asl.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-lightcraft"
-revision = "v0.21.1-r1"
-archive = "LightCraft-0.21.1-r1-source.zip"
+revision = "v0.21.1-r2"
+archive = "LightCraft-0.21.1-r2-source.zip"
 built_with = "x86_64 mainline ABIv1 (nightly 2026-11-24 SDK), GCC 10.5.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]

@@ -4,7 +4,7 @@
 
 id              = "pdfcraft"
 version         = "0.22.0"
-revision        = 1
+revision        = 2
 summary         = "PDF viewer and editor: annotate, fill forms, organise pages, sign, export"
 category        = "office/misc"
 license         = "MIT OR Apache-2.0"
@@ -22,10 +22,10 @@ post_install_notes = [
   "Settings, AutoRecover data and PdfCraft.log are kept in PdfCraftData in the program drawer; keep it when upgrading.",
   "No printing and no OCR. Updates come through the AROS package manager.",
 ]
-sha256          = "b2d80f5d333dcc2461adb1733a06518eadb9173b08c2be88aa675f9651112ae3"
-size            = 60356123
+sha256          = "e74651e6882545ff3a50b269290a6cd6892e2b4c87956ff59c5091158ab87c37"
+size            = 60356296
 status          = "approved"
-url             = "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r1/PdfCraft-0.22.0-r1-aros-aarch64-abiv1-raspi.zip"
+url             = "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-aarch64-abiv1-raspi.zip"
 
 [[requires_system]]
 type = "library"
@@ -57,8 +57,8 @@ id = "datatypes.library"
 
 [source]
 repository = "https://github.com/tomaszstaniak/aros-pdfcraft"
-revision = "v0.22.0-r1"
-archive = "PdfCraft-0.22.0-r1-source.zip"
+revision = "v0.22.0-r2"
+archive = "PdfCraft-0.22.0-r2-source.zip"
 built_with = "Raspberry Pi AArch64 ABIv1 (nightly 2026-11-24 SDK), Clang 20.1.0, Rust nightly 1.100 (rust-aros), egui 0.37 through egui-aros"
 
 [launch]
