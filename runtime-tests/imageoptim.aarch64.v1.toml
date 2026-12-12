@@ -55,3 +55,14 @@ machine = "QEMU raspi3b, 4 cores"
 result  = "passed"
 checked = ["upgrade", "verify", "run", "remove"]
 note    = "1.9.3-r5: apkg 0.8.8 upgrade from r4; settings kept; verify ok; compressors from a Shell; AROS Capture picture pasted in the window, pixels equal"
+
+[[test]]
+sha256  = "a1e1d0c8e19754c2a1dea479a3e157a471d59953cc80a3bae0443940b17295fd"
+date    = "2026-12-12"
+system  = "AROS Raspberry Pi SMP nightly 2026-12-07"
+arch    = "aarch64"
+abi     = "v1"
+machine = "QEMU raspi3b, 4 cores"
+result  = "passed"
+checked = ["install", "verify", "run", "remove"]
+note    = "1.9.3-r6: apkg 0.8.8 from the public catalogue; verify ok; PNG from a Shell; upgrade from r5 checked on the same build"
