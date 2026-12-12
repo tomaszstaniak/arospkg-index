@@ -7755,7 +7755,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS Raspberry Pi SMP nightly 2026-12-07",
+          "arch": "aarch64",
+          "abi": "v1",
+          "machine": "QEMU raspi3b, 4 cores",
+          "date": "2026-12-12",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "1.9.3-r6: apkg 0.8.8 from the public catalogue; verify ok; PNG from a Shell; upgrade from r5 checked on the same build"
+        }
+      ],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "updated": "2026-12-12"
@@ -7825,7 +7841,23 @@
           "abi"
         ]
       },
-      "runtime_tests": [],
+      "runtime_tests": [
+        {
+          "system": "AROS x86_64 ABIv1 nightly 2026-12-08",
+          "arch": "x86_64",
+          "abi": "v1",
+          "machine": "QEMU pc",
+          "date": "2026-12-12",
+          "result": "passed",
+          "checked": [
+            "install",
+            "verify",
+            "run",
+            "remove"
+          ],
+          "note": "1.9.3-r6: apkg 0.8.8 from the public catalogue; verify ok; PNG from a Shell; Limpet 0.16.2 TAB completes options"
+        }
+      ],
       "first_added": "2026-12-06",
       "app_first_added": "2026-12-06",
       "updated": "2026-12-12"
