@@ -4,14 +4,14 @@
  "id": "imageoptim",
  "arch": "aarch64",
  "abi": "v1",
- "date": "2026-12-09",
- "sha256": "26c60184760a4ecb7cacdc04521816758eac091a1525eeed2c2ee3a7dbe62992",
- "size": 6157530,
- "manifest_digest": "c31fca0819f7aedd6062bb199173c7342addb22ce6d89e0ec2498fd45ccfde1e",
+ "date": "2026-12-12",
+ "sha256": "a1e1d0c8e19754c2a1dea479a3e157a471d59953cc80a3bae0443940b17295fd",
+ "size": 6210020,
+ "manifest_digest": "dbb63f044b306e7daa8009399cf114d353466fff69e143067343daf7f7b102ba",
  "result": "passed",
  "sizes": {
-  "largest_member": 3191072,
-  "unpacked": 21533588,
+  "largest_member": 3194400,
+  "unpacked": 21708950,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "369 members"
+   "detail": "371 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 3191072 bytes (ImageOptim/Tools/oxipng), 21533588 bytes unpacked"
+   "detail": "largest member 3194400 bytes (ImageOptim/Tools/oxipng), 21708950 bytes unpacked"
   },
   {
    "name": "paths",
