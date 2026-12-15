@@ -1,0 +1,23 @@
+id = "hocoslamfy"
+version = "2014"
+summary = "SDL Flappy Bird clone."
+category = "game/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Hocoslamfy"
+icon = "Hocoslamfy.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "png.library"

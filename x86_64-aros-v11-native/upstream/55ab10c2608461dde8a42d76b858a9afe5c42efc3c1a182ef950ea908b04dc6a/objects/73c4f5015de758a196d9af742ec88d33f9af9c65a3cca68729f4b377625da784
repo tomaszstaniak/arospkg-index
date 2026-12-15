@@ -1,0 +1,19 @@
+id = "breakhack"
+version = "4.0.3"
+summary = "A casual coffee-break roguelike"
+category = "game/roleplaying"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "BreakHack"
+icon = "BreakHack.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,22 @@
+id = "arrakis"
+version = "1.0"
+summary = "Arrakis demo x86_64 by Kakiarts/trbl"
+category = "demo/scene"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "arrakis"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
