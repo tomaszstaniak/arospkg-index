@@ -1,0 +1,18 @@
+id = "fireoftheapes"
+version = "1.3"
+summary = "Atypical FPS/survival horror game"
+category = "game/fps"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "FireOfTheApes"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

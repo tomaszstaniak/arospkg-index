@@ -1,0 +1,23 @@
+id = "tiltnroll"
+version = "1.2.0"
+summary = "OpenGL and SDL ball-rolling game"
+category = "game/action"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Tilt-N-Roll"
+icon = "Tilt-N-Roll.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

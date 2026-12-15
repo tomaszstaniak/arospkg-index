@@ -1,0 +1,19 @@
+id = "ledblur"
+version = "2006"
+summary = "Port of oldskool GP32 Demo from '06."
+category = "demo/scene"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "LedBlur"
+icon = "LedBlur.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

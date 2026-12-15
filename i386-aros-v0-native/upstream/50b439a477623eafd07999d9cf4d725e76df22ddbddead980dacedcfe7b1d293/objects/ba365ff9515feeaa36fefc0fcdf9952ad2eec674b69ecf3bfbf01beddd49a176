@@ -1,0 +1,19 @@
+id = "dose2"
+version = "2002"
+summary = "Pulsating demo with bawdy humor from Assembly '01."
+category = "demo/scene"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "dose2"
+icon = "dose2.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

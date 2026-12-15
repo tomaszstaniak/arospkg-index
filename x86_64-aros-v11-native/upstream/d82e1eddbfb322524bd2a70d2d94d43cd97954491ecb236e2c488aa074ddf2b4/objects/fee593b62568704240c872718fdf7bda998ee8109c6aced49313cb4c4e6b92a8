@@ -1,0 +1,23 @@
+id = "flx_play"
+version = "0.3"
+summary = "Simple FLI/FLC/FLX Animation Player"
+category = "video/play"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "FLX Play"
+icon = "FLX Play.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

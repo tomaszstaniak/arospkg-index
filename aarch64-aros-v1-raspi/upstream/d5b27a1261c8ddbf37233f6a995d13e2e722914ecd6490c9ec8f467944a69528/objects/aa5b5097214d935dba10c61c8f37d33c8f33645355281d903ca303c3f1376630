@@ -1,0 +1,32 @@
+id = "burntime"
+version = "1.3"
+revision = 3
+summary = "Burntime Remastered 1.3, Max Design's survival strategy game (Raspberry Pi; needs your own game data)"
+category = "game/strategy"
+license = "MIT; libraries: Zlib, BSD-3-Clause, LGPL-2.1-or-later"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Burntime"
+icon = "Burntime.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "Burntime"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-burntime"

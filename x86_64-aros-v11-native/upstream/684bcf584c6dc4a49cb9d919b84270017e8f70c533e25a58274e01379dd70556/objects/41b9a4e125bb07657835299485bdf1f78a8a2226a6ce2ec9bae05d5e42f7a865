@@ -1,0 +1,19 @@
+id = "ft2clone"
+version = "2.19"
+summary = "FastTracker II Clone is a music tracker program"
+category = "audio/tracker"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "FastTracker2-Clone"
+icon = "FastTracker2-Clone.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
