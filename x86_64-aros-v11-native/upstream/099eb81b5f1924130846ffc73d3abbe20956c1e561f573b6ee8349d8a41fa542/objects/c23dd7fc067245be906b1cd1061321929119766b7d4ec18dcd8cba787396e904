@@ -1,0 +1,19 @@
+id = "iconmake"
+version = "1.2"
+summary = "The DualPNG Icon Creator for AROS"
+category = "utility/misc"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "IconMake"
+icon = "IconMake.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

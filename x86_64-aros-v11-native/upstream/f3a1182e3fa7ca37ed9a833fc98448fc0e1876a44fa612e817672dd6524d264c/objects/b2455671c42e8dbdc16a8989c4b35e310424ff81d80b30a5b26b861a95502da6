@@ -1,0 +1,19 @@
+id = "sploiner"
+version = "1.01"
+summary = "split, join and recover files + AROS build"
+category = "utility/misc"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Sploiner"
+icon = "Sploiner.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

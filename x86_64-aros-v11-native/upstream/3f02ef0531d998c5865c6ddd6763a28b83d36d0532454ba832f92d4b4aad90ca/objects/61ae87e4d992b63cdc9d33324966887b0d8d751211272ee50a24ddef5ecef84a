@@ -1,0 +1,15 @@
+id = "zunecalc"
+version = "1.0"
+summary = "Simple Calculator"
+category = "office/misc"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "ZuneCalc"
+icon = "ZuneCalc.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

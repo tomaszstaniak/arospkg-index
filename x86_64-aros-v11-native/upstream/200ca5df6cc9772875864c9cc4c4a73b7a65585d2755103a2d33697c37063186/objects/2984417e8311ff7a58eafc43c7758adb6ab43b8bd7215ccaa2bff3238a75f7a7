@@ -1,0 +1,18 @@
+id = "gisplita"
+version = "1.5"
+summary = "little program to split large files"
+category = "utility/shell"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Split1.5"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
