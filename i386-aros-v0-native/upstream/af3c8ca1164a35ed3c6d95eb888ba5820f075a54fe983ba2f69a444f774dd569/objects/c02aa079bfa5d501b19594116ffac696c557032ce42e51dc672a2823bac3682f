@@ -1,0 +1,20 @@
+id = "edgesnap"
+version = "0.61"
+revision = 1
+summary = "Tile windows by dragging them to an edge"
+category = "utility/workbench"
+license = "MIT"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "EdgeSnap"
+icon = "EdgeSnap.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "EdgeSnap"
+mode = "workbench"
+
+[source]
+repository = "https://github.com/kaffeine1/edgesnap"

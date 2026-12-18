@@ -1,0 +1,19 @@
+id = "prboom-plus"
+version = "2.6.66"
+summary = "a version of the classic 3D shoot'em'up game Doom"
+category = "game/fps"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Prboom-plus"
+icon = "Prboom-plus.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

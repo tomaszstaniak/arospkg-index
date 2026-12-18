@@ -1,0 +1,27 @@
+id = "openswos"
+version = "0.1.0-rc3"
+revision = 2
+summary = "OpenSWOS football game for AROS Raspberry Pi (experimental, silent audio)"
+category = "game/sports"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "OpenSWOS-aarch64-v1"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-swos"

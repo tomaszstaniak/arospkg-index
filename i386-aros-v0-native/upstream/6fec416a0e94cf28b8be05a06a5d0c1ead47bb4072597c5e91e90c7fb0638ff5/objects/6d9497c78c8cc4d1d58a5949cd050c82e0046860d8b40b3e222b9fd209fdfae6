@@ -1,0 +1,19 @@
+id = "tressette"
+version = "0.7.4"
+summary = "Is a popular Italian card game"
+category = "game/card"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Tressette"
+icon = "Tressette.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

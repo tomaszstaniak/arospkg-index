@@ -1,0 +1,15 @@
+id = "siddump"
+version = "1.08"
+summary = "C64 music debug output utility"
+category = "audio/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "SIDdump"
+icon = "SIDdump.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

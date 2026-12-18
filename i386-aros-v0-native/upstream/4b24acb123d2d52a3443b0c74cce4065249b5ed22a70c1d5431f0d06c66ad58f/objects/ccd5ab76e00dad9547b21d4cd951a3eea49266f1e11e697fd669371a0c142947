@@ -1,0 +1,14 @@
+id = "pkg-7mezzoplus"
+version = "1.0"
+summary = "Popular Italian Christmas game"
+category = "game/card"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "7MezzoPlus1.0"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

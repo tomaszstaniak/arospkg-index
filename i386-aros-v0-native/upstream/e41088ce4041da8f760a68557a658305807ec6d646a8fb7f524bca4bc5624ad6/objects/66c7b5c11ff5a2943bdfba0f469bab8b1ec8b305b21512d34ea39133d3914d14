@@ -1,0 +1,14 @@
+id = "screentest"
+version = "1"
+summary = "Tests the stability of your screen"
+category = "demo/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Screentest"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

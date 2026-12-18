@@ -1,0 +1,11 @@
+id = "diskusage"
+version = "40.8"
+summary = "Estimates file space usage"
+category = "utility/shell"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "DiskUsage"
+icon = "DiskUsage.info"
+depends = []
+depends_checked = true

@@ -1,0 +1,27 @@
+id = "badapple"
+version = "1.0"
+summary = "The famous Bad Apple animation with player and xm"
+category = "demo/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Bad_Apple"
+icon = "Bad_Apple.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

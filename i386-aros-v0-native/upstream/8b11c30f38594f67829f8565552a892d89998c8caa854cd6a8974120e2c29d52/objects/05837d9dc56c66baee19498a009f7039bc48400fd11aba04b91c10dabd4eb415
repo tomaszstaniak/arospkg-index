@@ -1,0 +1,15 @@
+id = "rescode"
+version = "1.2"
+summary = "Calculates resistor values (4 and 5 band)"
+category = "utility/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "ResCode"
+icon = "ResCode.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
