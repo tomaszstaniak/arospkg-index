@@ -7,4 +7,4 @@ abi = "v11"
 machine = "QEMU (TCG)"
 result = "passed"
 checked = ["install", "verify", "start", "remove"]
-note = "apkg 0.8.8 installed r4 in RAM from a local copy of the public catalogue and cached release ZIP. All 16 files verified. Workbench launch opened iGame. Removal kept gameslist.csv and a user file."
+note = "apkg 0.8.8, local index and cached ZIP in RAM. Verified 16 files and Workbench start. Removal kept gameslist.csv and a user file."
