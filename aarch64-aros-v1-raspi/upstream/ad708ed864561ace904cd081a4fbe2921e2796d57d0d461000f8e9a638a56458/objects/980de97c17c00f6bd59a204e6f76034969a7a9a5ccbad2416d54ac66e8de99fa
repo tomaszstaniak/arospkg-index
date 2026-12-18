@@ -1,0 +1,44 @@
+id = "lightcraft"
+version = "0.21.1"
+revision = 2
+summary = "Photo library and non-destructive RAW developer"
+category = "graphics/edit"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "LightCraft"
+icon = "LightCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "LightCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-lightcraft"

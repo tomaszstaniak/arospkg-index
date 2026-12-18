@@ -1,0 +1,19 @@
+id = "finder"
+version = "3.1"
+summary = "MUI File Search Tool"
+category = "utility/filetool"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Finder"
+icon = "Finder.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

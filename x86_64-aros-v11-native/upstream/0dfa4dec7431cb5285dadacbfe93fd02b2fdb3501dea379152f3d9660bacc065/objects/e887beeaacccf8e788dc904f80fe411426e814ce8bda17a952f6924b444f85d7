@@ -1,0 +1,19 @@
+id = "tinysid"
+version = "0.94"
+summary = "A small, multiplatform SID player"
+category = "audio/play"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "TinySID"
+icon = "TinySID.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

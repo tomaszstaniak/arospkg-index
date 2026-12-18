@@ -1,0 +1,19 @@
+id = "boy"
+version = "2008"
+summary = "Port of OpenGL demo from Icons '08"
+category = "demo/scene/fit"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Boy"
+icon = "Boy.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

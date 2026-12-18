@@ -1,0 +1,32 @@
+id = "wget"
+version = "1.25.0"
+revision = 4
+summary = "GNU Wget: downloads over HTTP, HTTPS and FTP from the Shell"
+category = "network/misc"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Wget"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "wget"
+mode = "shell"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"

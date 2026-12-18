@@ -1,0 +1,19 @@
+id = "ominostage"
+version = "1.2"
+summary = "avoid the syringes and face the virus in the final levels"
+category = "game/platform"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Omino1.2"
+icon = "Omino1.2.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

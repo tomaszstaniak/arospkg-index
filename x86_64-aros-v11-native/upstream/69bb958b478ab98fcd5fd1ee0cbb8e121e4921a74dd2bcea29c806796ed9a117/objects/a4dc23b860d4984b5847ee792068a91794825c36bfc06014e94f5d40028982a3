@@ -1,0 +1,19 @@
+id = "isotool"
+version = "1.0"
+summary = "Boot Extraction ISO And Rename Volume"
+category = "utility"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "IsoTool"
+icon = "IsoTool.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

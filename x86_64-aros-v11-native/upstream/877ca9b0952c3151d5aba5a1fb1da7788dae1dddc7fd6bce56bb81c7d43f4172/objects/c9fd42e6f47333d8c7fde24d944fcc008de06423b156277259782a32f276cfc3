@@ -1,0 +1,11 @@
+id = "mcamiga"
+version = "1.0"
+summary = "File Manager"
+category = "utility/filetool"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "MCAmiga"
+icon = "MCAmiga.info"
+depends = []
+depends_checked = true

@@ -1,0 +1,19 @@
+id = "timeless"
+version = "1.0.1"
+summary = "SDL port of Tran's Timeless MS-DOS demo."
+category = "demo/scene"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Timeless"
+icon = "Timeless.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

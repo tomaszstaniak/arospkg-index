@@ -1,0 +1,18 @@
+id = "wildmidi"
+version = "0.4.6"
+summary = "Midi Player"
+category = "audio/play"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "WildMidi"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

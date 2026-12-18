@@ -1,0 +1,48 @@
+id = "wordcraft"
+version = "0.18.1"
+revision = 2
+summary = "Word processor for DOCX, ODT, RTF and more with PDF export"
+category = "office/text"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "WordCraft"
+icon = "WordCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "WordCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-wordcraft"
