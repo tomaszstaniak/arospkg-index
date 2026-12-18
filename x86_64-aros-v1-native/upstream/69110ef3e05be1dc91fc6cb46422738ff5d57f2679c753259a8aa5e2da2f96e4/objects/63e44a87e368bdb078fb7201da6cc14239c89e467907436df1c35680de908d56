@@ -1,0 +1,76 @@
+id = "pragtical"
+version = "3.16.0"
+revision = 1
+summary = "Lightweight code editor: syntax highlighting, project tree, find in files"
+category = "development/edit"
+license = "MIT"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "Pragtical"
+icon = "Pragtical.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "pragtical"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "gadtools.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "icon.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "keymap.library"
+
+[[requires_system]]
+type = "library"
+id = "lowlevel.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "commodities.library"
+
+[[requires_system]]
+type = "library"
+id = "workbench.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-pragtical"

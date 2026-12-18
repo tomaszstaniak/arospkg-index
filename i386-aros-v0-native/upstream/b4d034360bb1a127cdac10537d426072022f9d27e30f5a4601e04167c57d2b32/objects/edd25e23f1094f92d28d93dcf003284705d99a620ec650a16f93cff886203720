@@ -1,0 +1,18 @@
+id = "metemp3"
+version = "0.3"
+summary = "a Mp3,Flac,Wav Player"
+category = "audio/play"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "meteMP3"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"

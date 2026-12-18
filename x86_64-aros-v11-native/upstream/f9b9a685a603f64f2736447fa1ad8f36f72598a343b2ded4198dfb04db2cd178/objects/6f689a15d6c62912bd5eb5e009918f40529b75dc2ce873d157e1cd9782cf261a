@@ -1,0 +1,19 @@
+id = "antiword"
+version = "0.37"
+summary = "Convert Word documents to TXT/PDF/PS"
+category = "utility/text/convert"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Antiword"
+icon = "Antiword.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,15 @@
+id = "alac"
+version = "0.1.3"
+summary = "Apple Lossless Audio Codec decoder"
+category = "audio/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "ALAC_Decoder"
+icon = "ALAC_Decoder.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

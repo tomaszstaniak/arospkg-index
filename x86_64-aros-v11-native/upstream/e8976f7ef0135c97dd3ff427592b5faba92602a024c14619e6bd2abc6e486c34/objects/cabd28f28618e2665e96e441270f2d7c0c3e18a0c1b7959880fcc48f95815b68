@@ -1,0 +1,19 @@
+id = "isomaker"
+version = "1.0"
+summary = "Create an ISO CD from DOS"
+category = "utility"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "IsoMaker"
+icon = "IsoMaker.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

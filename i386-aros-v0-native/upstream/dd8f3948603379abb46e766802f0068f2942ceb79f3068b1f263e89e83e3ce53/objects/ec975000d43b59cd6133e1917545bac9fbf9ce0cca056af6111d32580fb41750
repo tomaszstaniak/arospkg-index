@@ -1,0 +1,11 @@
+id = "dirtree"
+version = "40.8"
+summary = "Shell command displaying directory trees"
+category = "utility/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "DirTree"
+icon = "DirTree.info"
+depends = []
+depends_checked = true

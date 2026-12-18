@@ -1,0 +1,11 @@
+id = "untangle"
+version = "1.2"
+summary = "Untangle set of dots joined by lines"
+category = "game/puzzle"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Untangle"
+icon = "Untangle.info"
+depends = []
+depends_checked = true

@@ -1,0 +1,13 @@
+{
+ "authorities": {
+  "apps": "fe83988c3db200517210a82e2ff40055",
+  "system": "7321350c9d455e36f08f2ee464247a04"
+ },
+ "channels": {
+  "aarch64-aros-v1-raspi": "5d44a62bbfc63494fbf5b8bc488439f9",
+  "i386-aros-v0-native": "8ae8d6d0bcfed28a6460bf6ce549525b",
+  "x86_64-aros-v1-native": "091dcba5ce29888f9f28970319dac1df",
+  "x86_64-aros-v11-native": "1ad43a220c710b67ae08b208565ee4c4"
+ },
+ "name": "AROS Packages"
+}
