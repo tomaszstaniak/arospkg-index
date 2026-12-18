@@ -99,3 +99,5 @@ reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only b
 id = "arospkg"
 target = "x86_64-aros-v11-native"
 reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only by apkg 0.9, which a root already has. Installed with apkg 0.9 into SYS:Packages, its apkg and PkgManager open SYS:Packages as their own root and create SYS:Packages/db there, after which apkg 0.9 refuses every change to that root; its self-update also offers to replace C:apkg with the 0.8 one. Remove this line when an arospkg built on apkg 0.9 is approved."
+
+# (probe of the check workflow with new tools; not merged)
