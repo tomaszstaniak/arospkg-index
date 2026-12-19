@@ -1,0 +1,22 @@
+id = "arospkg"
+version = "0.7.8"
+summary = "Package manager for AROS: find, install, start, update and remove programs"
+category = "utility/system"
+license = "MIT"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "arospkg-0.7.8.i386-aros-v0"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/arospkg"

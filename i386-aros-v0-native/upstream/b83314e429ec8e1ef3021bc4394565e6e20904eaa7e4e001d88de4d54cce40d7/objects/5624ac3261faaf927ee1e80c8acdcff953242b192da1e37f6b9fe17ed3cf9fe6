@@ -1,0 +1,15 @@
+id = "qlview"
+version = "25.09"
+summary = "Sinclair QL Screen viewer"
+category = "graphics/viewer"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "QLView"
+icon = "QLView.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
