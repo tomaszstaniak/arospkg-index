@@ -1,0 +1,28 @@
+id = "eza"
+version = "0.23.5"
+revision = 4
+summary = "A modern replacement for List and Dir: colours, icons, tree view, Git status"
+category = "utility/shell"
+license = "EUPL-1.2"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Eza"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "eza"
+mode = "shell"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"

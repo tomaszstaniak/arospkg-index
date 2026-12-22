@@ -1,0 +1,30 @@
+id = "igame"
+version = "2.6.1"
+revision = 4
+summary = "Unofficial AROS port of iGame: lists WHDLoad game archives and starts them in Amiberry"
+category = "emulation/computer"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "iGame"
+icon = "iGame.info"
+depends = []
+depends_checked = true
+config = ["genres", "igame.iff", "logo.iff", "iGame.info"]
+
+[launch]
+executable = "iGame"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"

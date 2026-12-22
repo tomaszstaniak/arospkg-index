@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "synchr",
+  "version": "0.4",
+  "revision": 2,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    },
+    {
+      "type": "library",
+      "id": "intuition.library"
+    },
+    {
+      "type": "library",
+      "id": "utility.library"
+    }
+  ],
+  "launch": {
+    "executable": "Synchr",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

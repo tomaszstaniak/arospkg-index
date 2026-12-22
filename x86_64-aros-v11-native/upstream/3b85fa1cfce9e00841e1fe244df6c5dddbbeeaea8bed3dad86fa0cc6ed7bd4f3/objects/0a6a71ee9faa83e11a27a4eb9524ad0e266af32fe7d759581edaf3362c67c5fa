@@ -1,0 +1,19 @@
+id = "apotris"
+version = "4.2.0.1"
+summary = "Tetris-style block-stacking game"
+category = "game/puzzle"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Apotris"
+icon = "Apotris.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

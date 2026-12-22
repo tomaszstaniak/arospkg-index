@@ -1,0 +1,27 @@
+id = "openswos"
+version = "0.1.0-rc3"
+revision = 1
+summary = "OpenSWOS football game with SDL3, career and local or network multiplayer"
+category = "game/sports"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "OpenSWOS-v11"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-swos"

@@ -1,0 +1,48 @@
+id = "folio"
+version = "0.7"
+revision = 2
+summary = "PDF reader with two-page spreads, search and highlighting"
+category = "office/misc"
+license = "AGPL-3.0-or-later"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Folio"
+icon = "Folio.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "Folio"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-foliopdf"
