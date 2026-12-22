@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "wget",
+  "version": "1.25.0",
+  "revision": 4,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "aarch64",
+      "abi": "v1"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "posixc.library"
+    },
+    {
+      "type": "library",
+      "id": "stdc.library"
+    },
+    {
+      "type": "library",
+      "id": "stdcio.library"
+    },
+    {
+      "type": "library",
+      "id": "z1.library"
+    }
+  ],
+  "launch": {
+    "executable": "wget",
+    "mode": "shell",
+    "working_directory": "."
+  }
+}

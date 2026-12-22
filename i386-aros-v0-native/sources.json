@@ -1,0 +1,485 @@
+{
+ "061a8cc7fc144b1dea035b423dcf39c157886e7dde298b8f695b0c4de856e200": {
+  "build": "fb738536b63b78a8d819097388c78ed0e9b4d6a78b00e5e9633504632f7b3566",
+  "left_out": [
+   "QLView/QLView",
+   "QLView/QLView.info"
+  ],
+  "manifest": "qlview.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "ef031b1814450656a124334ae3adc9f212a210ae4ebb1a0dc5f96b762fd64721",
+  "size": 258083,
+  "url": "https://archives.arosworld.org/share/graphics/viewer/qlview.i386-aros.lha"
+ },
+ "1807c98b9aa3f69be8877f241911fcedf12c676b2bd353bb6ebc75c7a7894d21": {
+  "build": "fe0bf646caffa18166cee82577b032b7e86631dcca77c6452505fe4687b86d36",
+  "manifest": "daysleeper.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "f0a21a5b72895fb7a890d2dcb501c552a7b087e1c31ab60eac0b520497f9f29c",
+  "size": 157619,
+  "url": "https://archives.arosworld.org/share/utility/misc/daysleeper.i386-aros.lha"
+ },
+ "1d3624c28cc2c0e2600c14a49e89381e46d2385e38869b51965547190812ff39": {
+  "build": "d2355a1fcc8366f237ed5f144fcb0e68dde8f1eef270789cf6a4247c9ab1ad5c",
+  "manifest": "isotools-gui.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "8f8854fd44b549eccb8723d145253326cea7ffca8c0a4efbb3425ef1af680526",
+  "size": 211054,
+  "url": "https://archives.arosworld.org/share/utility/isotools-gui.i386-aros.zip"
+ },
+ "2a2368633c49655476bf273fa516fb7d8e02a3e9b55a18fe6b4ca4be26df68f8": {
+  "build": "bf0b2d95811ac745ffe7248bee165aca4a3b1c8d271122d467a09b8eb2864d3f",
+  "manifest": "fheroes2.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "aee75aae8d623622be48d854e81b0415f4aa2e4fd1cebbf55521425ca25c24f3",
+  "size": 6158795,
+  "url": "https://archives.arosworld.org/share/game/strategy/fheroes2.i386-aros.lha"
+ },
+ "2a8f6b31f2f259615a86a9d7e7608e4838ef1f18bb05dab3f753f21d1f0c9ade": {
+  "build": "4d671e8b69cb6369dbcda5197ecf289476bcc6be9a9fd9d454b7703520eab861",
+  "manifest": "boy.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "c7cbf0314992d0b216de2a12a9fc8e677ae05cea7186d9fbdb33549bf15cf75d",
+  "size": 6892187,
+  "url": "https://archives.arosworld.org/share/demo/scene/fit/boy.i386-aros.zip"
+ },
+ "34c93fb6067eb2a27dc0885a31dab90189d70000943ad7e726b80a4a6ee35643": {
+  "build": "c7a1b8929c1dbec9ec9d8b569a8f39b73be00e9ca517ecfc1076143f28d599e8",
+  "manifest": "isotool.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "66f8e7a38a2403a3ba3d32e77fa0fdfbb5c7a2957c3d9dca3bcc3b563f4f680e",
+  "size": 35496,
+  "url": "https://archives.arosworld.org/share/utility/isotool.i386-aros.zip"
+ },
+ "3fb36414129cd7ff283020c64c9f012e644430069ba9d0a83d5e9b5b0c796226": {
+  "build": "48f52bb4d569a98a568f8a062636cd11d26011d520f5bbabae7b81d3a1d1b48c",
+  "manifest": "folio.i386.v0.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "2e2be9157c021b3572549b14a10b64437c17749dd225db8ddd45b1cc742c1e4f",
+  "size": 28336154,
+  "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.5/Folio-0.5.i386-aros-v0.zip"
+ },
+ "4155113228b1a5f505fbc135da5233f85e3682f9e4e7db255d301b0899bf3c6f": {
+  "build": "c0869138b63f2a100d2c761d7be011a697a8038ef0d65815765d2d8eefd6fa2e",
+  "manifest": "pkg-54321.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "04ef5ed116f173d0bec3d0717f80e6fcd870dd30fc8986a1288e6eb15e02a03f",
+  "size": 978621,
+  "url": "https://archives.arosworld.org/share/game/board/54321.i386-aros.zip"
+ },
+ "46cb7d5fb1559c7b5f05407aec91c296e0c74a5196cfd80517ba55b138d938b3": {
+  "build": "1b235f7d9c603d51caad90e29dc871d9da07fdf8ea9abe7ccd002bb38b783399",
+  "manifest": "alac.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "3b2d5d19acbe9f3ad14e734b031473a4e73ed34052f32528bc4fcc17dd7b0164",
+  "size": 6803851,
+  "url": "https://archives.arosworld.org/share/audio/misc/alac.i386-aros.lha"
+ },
+ "4ac20d09b605e8ede3b8977c520c41c49e7262a900b5f05390d4beb0e8ae4327": {
+  "build": "bbe8d5ed3f8950e9f6166732f99d57b553638edab84a6f03b8ae9a30078b58ca",
+  "manifest": "rtf-riddle.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "d53b2edc4f77143b7474319c795d0a88b92c7e072312ba0466a939cfc730a82f",
+  "size": 168299,
+  "url": "https://archives.arosworld.org/share/utility/text/convert/rtf-riddle.i386-aros.lha"
+ },
+ "4ee73ca24e8d295f602b4db876df6e96487a5815d68c3a54c6695a6b93b84b89": {
+  "build": "27795e7ace9fec2f18a6de0c797fc4e9ba8f10536459d0148428dec85b13e39f",
+  "manifest": "screentest.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "5aeed06063af110c2a5fbc26721388d188330d5614f5d35fe769ed4494d573d5",
+  "size": 4854,
+  "url": "https://archives.arosworld.org/share/demo/misc/screentest.i386.zip"
+ },
+ "569e776ae31e858c61583887d7bfd3938841e672a5c22ba7a4c16ee05bd65ed5": {
+  "build": "7bd5607bbf874407922720b3a0c566cbc12343cd64bd65ff97c8c73d98ebb287",
+  "manifest": "giddy3.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "79a7af2571fb31ea9818d5c732efcba5194caa7011642a9dbc63008a75caf2de",
+  "size": 3590990,
+  "url": "https://archives.arosworld.org/share/game/puzzle/giddy3.i386-aros.zip"
+ },
+ "590f648b5a888431a0366c627d83e7ac56a32d7c45ba5905192e35ae7996e2bf": {
+  "build": "d5fa0232fe82eb4a12742223ac7820369a0e782744c1259294dfe94f7bf2e316",
+  "manifest": "dirtree.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "046e0ea9364c60f82779a8e3f3021d2519badb53ba3b3f2abf2276b52760bd4d",
+  "size": 60764,
+  "url": "https://archives.arosworld.org/share/utility/shell/dirtree.i386-aros.lha"
+ },
+ "5b0f7b641a58cfdeb63266ba2ffe09a2e27d6dadd1cafebc79b80c1fbab24640": {
+  "build": "3e33e3e7b9a3b9945c6c695691bfa49ae68569ea4b6af2430ebb792765502969",
+  "left_out": [
+   "sploiner/sploiner.amiga",
+   "sploiner/sploiner.morphos"
+  ],
+  "manifest": "sploiner.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "286e8a3a42160dfc2f4fa8a288d3274d0af2127822a479e302c1debd3ca88b11",
+  "size": 127956,
+  "url": "https://archives.arosworld.org/share/utility/filetool/sploiner.i386-aros.zip"
+ },
+ "63646fc5d21be4ea19247103d7f6a121b7514b755e6c72dcf4074dd38b213dde": {
+  "build": "21c27dcf823fe85900129f38b60cff4f3eecfb157958d2551e2586157e96b415",
+  "manifest": "hydracastle.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "544f9c434d981ec07f39079c60156282980165afd8bd1a5367a2819f36334449",
+  "size": 1911077,
+  "url": "https://archives.arosworld.org/share/game/platform/hydracastle.i386-aros.zip"
+ },
+ "66b57469a519daf2bcf64617bc7b070dac639e3c654590e22a10e3ffa400ac5e": {
+  "build": "1e515e1fc32657ed0dc1761acf5a2aa181e6b7a7ea232675d0c9b4661b6f3662",
+  "manifest": "potrace.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "45d1652507892809b002f6f2331f277c697c50ad51b2c59bd3fdfef852f3d1d4",
+  "size": 1006164,
+  "url": "https://archives.arosworld.org/share/graphics/convert/potrace.i386-aros.zip"
+ },
+ "700499d1019551128738ec5bce71cd22f8492f50a7ff555e610747346c91336c": {
+  "build": "81f9ad2b8ed229f8e655268aa16390f161ff0c6f53eaffa950af5126c6aef5db",
+  "manifest": "timeless.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "342f1b5471738d97dec431e4de5b8b3066464d899ae18898d3ece91df9380f6a",
+  "size": 483766,
+  "url": "https://archives.arosworld.org/share/demo/scene/timeless.i386-aros.zip"
+ },
+ "7aad106abaac0741a87b30d577002894d6254b55063126cd987d0c288fd2e5a7": {
+  "build": "1143e6fbf6e2887b7540b4dec99b77582e19bc6464e3d26b74632eb4e9d028d1",
+  "manifest": "arospkg.i386.v0.toml",
+  "sha256": "e2d57bed60d77400e3c1eb3fa0f5c802f90e80281033e70145d2425abcd47343",
+  "size": 376470,
+  "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.7.8/arospkg-0.7.8.i386-aros-v0.zip"
+ },
+ "7c2ed92ff543819feac7ad6f6bc583dcec0a2fbbd68270327616b16664dfaee0": {
+  "build": "527fb48ce1b1b73e8653bfac968cd85c4d7214f245cba296d7a8b35eaa0e30b8",
+  "manifest": "gmore.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "4b87468238a4600ea9850a5fa52c14bb3e9a9f74605679f340c2e15d09f7140e",
+  "size": 24716,
+  "url": "https://archives.arosworld.org/share/utility/text/misc/gmore.i386-aros.zip"
+ },
+ "867602a7aef770ea9e49d265e391e1b22b7da0472767a2c282a608356dd7bd9d": {
+  "build": "94f2bc2ce2e9000ac716b0aa634975d1c2586376048c7aebae60642360158986",
+  "left_out": [
+   "skandalfoclock/catalogs/catal\u00e0\\skandalfoclock.catalog",
+   "skandalfoclock/catalogs/\u00edslenska",
+   "skandalfoclock/source/catal\u00e0.ct",
+   "skandalfoclock/source/\u00edslenska.ct"
+  ],
+  "manifest": "skandalfoclock.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "79479f0c25ca4700f9052291e2d4e24da535e205f7afcaa2334b82bb1088b767",
+  "size": 103849,
+  "url": "https://archives.arosworld.org/share/utility/workbench/skandalfoclock.i386-aros.lha"
+ },
+ "86c2bfdbdff345e6f5ee5ea7fefcf352dc24660c52e9b1d80ad636cd1780b364": {
+  "build": "61f15d50ac64f7a532d404d8752649b78a7c610f4d07a6a09283a2320b78cdc5",
+  "manifest": "hocoslamfy.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "63772cda41250b9bac98ce2cd79cfbe300853088483ed32761ba1ab25afcc896",
+  "size": 2471216,
+  "url": "https://archives.arosworld.org/share/game/misc/hocoslamfy.i386-aros.zip"
+ },
+ "86c6f805711e5262bb1d650f5910393ee9038313d9439e9c5c6859047024e6aa": {
+  "build": "4e4c7f4bc9eedb91ddce67888c764c5150e64e8d6c42cc67dcbaa13aa3496f77",
+  "manifest": "tressette.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "2ff5e7c91def1ab83194021c2f2235c4a1386a7434cb2e90371640999eb81830",
+  "size": 4119001,
+  "url": "https://archives.arosworld.org/share/game/card/tressette.i386-aros.zip"
+ },
+ "871e2cc9c73e4032b5b0c6683f92517207d6631d9198b0ddf19779f523d45911": {
+  "build": "775f4cfd3a7a2a7f750595c413733f0891dda68c8b88b5dff04a77aa0aca249d",
+  "manifest": "siddump.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "e8e3ea9599a628fd87468b90f89c7d380e23094b8aca2406d2838434d7883d6a",
+  "size": 108441,
+  "url": "https://archives.arosworld.org/share/audio/tracker/siddump.i386-aros.lha"
+ },
+ "87d07c152d3ef5ff7014ad6050bb73d0df8890facaea559e5b0ab04f675ca21b": {
+  "build": "b13b271e5c5c6f34ea7ab2f3bd8ac49c2aa935b6c7bae66c1bc5ed3cfd51063f",
+  "manifest": "dose2.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "5bbedf38e778aef4d2ab3579f0691dd59923dbfeebdcf104c673bdbf0e2f2f7e",
+  "size": 5359751,
+  "url": "https://archives.arosworld.org/share/demo/scene/dose2.i386-aros.zip"
+ },
+ "8b3a102cf381775d0e9772f28928248aeb4cfc48f70a340ba26e58992bdebacb": {
+  "build": "341245839f89cdee47283f3bdfde1005348dda284639b758db69e49717bd276e",
+  "manifest": "gicriptofilex.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "cdd5dfbecbbe99671d082de9d7210382be1b326c125542ae5ec45e1fedb102b0",
+  "size": 377005,
+  "url": "https://archives.arosworld.org/share/utility/misc/gicriptofilex.i386-aros.zip"
+ },
+ "9494c96408e7f628fcf577549ba78987647e27ebdd0e76f7741ad6063344c61a": {
+  "build": "82184c290d1977755a3486301f1f70c332b7323f128bdc0930e62cb93edc3359",
+  "manifest": "planethively.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "d4ae102cb1716e41b7d3265fc1335ec7adf8601fe5fe298543690d2426b02665",
+  "size": 473725,
+  "url": "https://archives.arosworld.org/share/demo/music/planethively.i386-aros.lha"
+ },
+ "9c8569ce9ead14e9cd1d8f9cc6365abaf7a324f2dfa36594553f41fe851effac": {
+  "build": "5358afa8ab47a39b44133c8e380c9387cde2352ec851cd6f89a040deee3a8b18",
+  "manifest": "metemp3.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "3ea06a74e47a89ab189d3f6bc50e6c53994b628f70db4780a903f5dd842be6e0",
+  "size": 193088,
+  "url": "https://archives.arosworld.org/share/audio/play/metemp3.i386-aros.zip"
+ },
+ "9ce6dfcba52607ee2455c5637c412b3c3415ab0b4cd289c087082a6c1113f196": {
+  "build": "94c56a4962ec52186cb34a95657f633292697eda918fd6fab014c5fc5fe99dab",
+  "manifest": "ledblur.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "5683c08a79232a5b3b053049f4dfbb55a23106732416b040ac3edadaaca4978d",
+  "size": 597349,
+  "url": "https://archives.arosworld.org/share/demo/scene/ledblur.i386-aros.zip"
+ },
+ "9eaae9dcb475fa70ce5c80f8995f3efb33e51a49da039b681f722c74cdcda95e": {
+  "build": "8adcdd2b56f24dcfe423cd7daaa941086c3322e8adea245d391c3c8cf8f7790b",
+  "manifest": "diskusage.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "47b54eeefd6aa651ba79a5068399b5f4b5443a041c5dcefcf59a662b2f5a5369",
+  "size": 60666,
+  "url": "https://archives.arosworld.org/share/utility/shell/diskusage.i386-aros.lha"
+ },
+ "a24498dbaf8752cbba0f248c997be8460402c012bf71c8e9904b1933e3683b02": {
+  "build": "b6c5980204f3d7565504fbd6804ac452d0d99fff59f6fc860c6b445b7a7b4f66",
+  "manifest": "iconmake.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "93241739418611094f84de94f8985840433f6aeb7d36fae0f16f657e71b4f037",
+  "size": 54071,
+  "url": "https://archives.arosworld.org/share/utility/misc/iconmake.i386-aros.zip"
+ },
+ "a8744e6ed3f440930e86094041fc6a892d7df57b8d83200fed9381151d968768": {
+  "build": "ab13e931e245d268987200973ab7e493d147c143be3a1a94047e1abbeb024fcb",
+  "manifest": "nano.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "488bca0270b2ff1141c317e126e261205a1c4e295f420b352190401f9d059953",
+  "size": 3911860,
+  "url": "https://archives.arosworld.org/share/demo/scene/nano.i386-aros.zip"
+ },
+ "b05587bce57c967035fbe083e8ba5f905cd0d38d9c07b47ca382818de3ea972e": {
+  "build": "692a8c9f10380170bf0fbc477781d961307bbc1c35d69546633bc2637c6ba503",
+  "left_out": [
+   "ResCode/rescode_68k"
+  ],
+  "manifest": "rescode.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "40fcacf43ae2b8a0a1d5af6eac1f45721a039da05f3dac6384ff2e980f3b351b",
+  "size": 29771,
+  "url": "https://archives.arosworld.org/share/utility/misc/rescode.i386-aros.zip"
+ },
+ "c02dd4b077e7907a4c7221444b2e21885f839cd1b1d00ea12f018dfa49da17aa": {
+  "build": "fb545d07c88a6640339d69e781223915a1b4bb77e9b497576e695783e57ef5a9",
+  "manifest": "opentyrian.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "f1e7be4558957e949f5397c149c4349dd432b22a0586c2695816c2019840fa57",
+  "size": 6851132,
+  "url": "https://archives.arosworld.org/share/game/action/opentyrian.i386-aros.zip"
+ },
+ "c4ea230eabde71add91f7573b23aa6d5d32d51d658a582e255849f95d4c4cd29": {
+  "build": "61064bc3aecfa6cc1686c7cb4d76e0d2f1d57a124cb7c3452b14cf93fcd9a5ea",
+  "manifest": "dosbox.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "8bc8bea1b54290fef553ff12d890cc626d788b2dc05087f7b6df03293e6a2306",
+  "size": 1713180,
+  "url": "https://archives.arosworld.org/share/emulation/computer/dosbox.i386-aros.zip"
+ },
+ "c89fe46147f4577111e332f1d5c7140bbfc2d5c500774d6b1e3f52fea5fa12a2": {
+  "build": "18b03ab1960dba1e063812e1e1a2676f38196abf7b3e807074305591bf6831e4",
+  "manifest": "antiword.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "f9d32e01acae01ddafc5be801c13d382f6d9dedfc3fd893619586b9efb6fee2b",
+  "size": 247828,
+  "url": "https://archives.arosworld.org/share/utility/text/convert/antiword.i386-aros.zip"
+ },
+ "d9aac6d4c0d38135f37c4a2d090248dfcdbf29a3f2ab329f1c7c741c307875e3": {
+  "build": "2d6e9282980a567f0c0523369312ab8feb6e4f9b242b95aaf578a3debc47d59b",
+  "manifest": "amigram.i386.v0.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
+  "size": 1267536,
+  "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-i386-beta-0.9/Amigram-0.9-aros-i386-apkg.zip"
+ },
+ "e240c0fbf58ce1c409eb1e720d4d9e378d6e31897b410eed5541c133d31af164": {
+  "build": "f62d18969a2b47e0aad5f7b7ec242a9cb56750cf00ec7abc36e3af2b44a6a92c",
+  "manifest": "arrakis.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "5cce58a8fe60b56c7cb1209717faa3893efd48bc7daf4e950cb9489a069581d7",
+  "size": 3566920,
+  "url": "https://archives.arosworld.org/share/demo/scene/arrakis.i386-aros.zip"
+ },
+ "e5acbdf3cc38a520591040f0da6d0f4b3a7b29b02af642059ccee5d8ac9e49fc": {
+  "build": "87cb94af4c7d1c4c765047a62e90e9b7dc57d5c9b6e615be83595dc3be6daf60",
+  "manifest": "pkg-7mezzoplus.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "f4e51bb889fa4af57962efeb53164cadb12855c70c5cb3be3f5239de7632cd94",
+  "size": 483773,
+  "url": "https://archives.arosworld.org/share/game/card/7mezzoplus.i386-aros.zip"
+ },
+ "e9408b3f0d0e3d39ef69dd2df9f600770bc44045af5996f9065f7b4e0615ad96": {
+  "build": "bad265dc562295fffb3be43491cb56260147e89c49c5a477eb48f3bf018c4e2c",
+  "manifest": "edgesnap.i386.v0.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
+  "size": 167035,
+  "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-i386-apkg.zip"
+ },
+ "ecd67657783fe055309e3b110cec79d49490ea8f00680106b16c42f64ea3e81f": {
+  "build": "aaf532c624725f295c2ee52e75fca3aaa27b8c587e999d4d1a3b3635464a91db",
+  "manifest": "badapple.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "e0bf3deab44e8013ef3e80abe9aadce1a0e3a3f69e0cc3cba644b046609cc909",
+  "size": 2914646,
+  "url": "https://archives.arosworld.org/share/demo/misc/badapple.i386-aros.zip"
+ },
+ "ee6ba1224fd2d07d2acd6c2e9b4bdaadc93fb87fdd2c5426860bf40f03793b74": {
+  "build": "d43fe0d9515fabd0a48bc32ca00fe03abb1d8604e7d425f2a7b6730fa81a1b77",
+  "manifest": "finder.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "052fb31278b3c08aa2650614db7ca517fc43aa810a5ddc5b0c5863377275566d",
+  "size": 27114,
+  "url": "https://archives.arosworld.org/share/utility/filetool/finder.i386-aros.zip"
+ },
+ "f4cf426e1493dbaba43805017a6874f12aae1d36a348151c739f88373f837c1d": {
+  "build": "047babc99a4f6c7099c3eaa38b4106bfc521d2059626207c00e096b855292ea6",
+  "manifest": "giocodel15.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "fc7ae6c4615b774250218bee6246191d7b296d2f57f1e882323b38a5e37a3eed",
+  "size": 351429,
+  "url": "https://archives.arosworld.org/share/game/card/giocodel15.i386-aros.zip"
+ },
+ "f773c640f66f97b9b78bdcbed17c7f0bfaae7b0792871a03c35c6188d54d143a": {
+  "build": "4be225266f33b2dc7100b19511b2b42d5ab8877410289709f97c93217052a5b1",
+  "manifest": "wildmidi.i386.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "6989ea529cdcf4abb85f8c645fe1c0d97c7fb6c2ddcf25120da2b9c1e24bfc2e",
+  "size": 432951,
+  "url": "https://archives.arosworld.org/share/audio/play/wildmidi.i386-aros.zip"
+ }
+}

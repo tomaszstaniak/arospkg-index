@@ -1,0 +1,19 @@
+id = "pekkakana2"
+version = "1.5.2"
+summary = "platformer game where you control a rooster"
+category = "game/platform"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Pekka Kana 2"
+icon = "Pekka Kana 2.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,80 @@
+id = "libresprite"
+version = "1.3.99.20261114"
+revision = 5
+summary = "Pixel art editor and animated sprite tool"
+category = "graphics/edit"
+license = "GPL-2.0-only"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "LibreSprite"
+icon = "LibreSprite.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "LibreSprite"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "commodities.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[[requires_system]]
+type = "library"
+id = "gadtools.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "icon.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "jfif.library"
+
+[[requires_system]]
+type = "library"
+id = "keymap.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "png.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[[requires_system]]
+type = "library"
+id = "workbench.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-libresprite"
