@@ -1,0 +1,32 @@
+id = "amigram"
+version = "0.9"
+revision = 1
+summary = "Telegram client with a native Intuition interface"
+category = "network/chat"
+license = "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "Amigram"
+icon = "Amigram.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "Amigram"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[source]
+repository = "https://github.com/kaffeine1/telegram-amiga"

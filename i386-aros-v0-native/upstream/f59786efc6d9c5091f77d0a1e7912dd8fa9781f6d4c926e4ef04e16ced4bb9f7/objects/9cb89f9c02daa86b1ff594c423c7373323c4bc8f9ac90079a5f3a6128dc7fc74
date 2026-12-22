@@ -1,0 +1,14 @@
+id = "giocodel15"
+version = "1.0"
+summary = "a classic puzzle game"
+category = "game/board"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "GiocoDel15_1.0"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

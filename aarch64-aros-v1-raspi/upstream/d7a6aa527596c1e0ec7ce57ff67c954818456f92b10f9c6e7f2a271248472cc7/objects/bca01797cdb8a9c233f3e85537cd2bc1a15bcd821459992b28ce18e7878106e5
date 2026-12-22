@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "aroscapture",
+  "version": "0.1.2",
+  "revision": 2,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "aarch64",
+      "abi": "v1"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "stdc.library"
+    },
+    {
+      "type": "library",
+      "id": "posixc.library"
+    },
+    {
+      "type": "library",
+      "id": "stdcio.library"
+    },
+    {
+      "type": "library",
+      "id": "muimaster.library"
+    },
+    {
+      "type": "library",
+      "id": "cybergraphics.library"
+    },
+    {
+      "type": "library",
+      "id": "datatypes.library"
+    },
+    {
+      "type": "library",
+      "id": "iffparse.library"
+    }
+  ],
+  "launch": {
+    "executable": "AROSCapture",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

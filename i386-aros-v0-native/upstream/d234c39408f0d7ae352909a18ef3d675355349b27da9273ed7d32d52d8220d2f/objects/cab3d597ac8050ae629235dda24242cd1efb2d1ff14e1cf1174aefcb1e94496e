@@ -1,0 +1,19 @@
+id = "daysleeper"
+version = "0.9-r2"
+summary = "Shutdown/Reboot at a selected time"
+category = "utility/text/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "DaySleeper"
+icon = "DaySleeper.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"

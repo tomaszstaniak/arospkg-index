@@ -1,0 +1,23 @@
+id = "blips"
+version = "1.0"
+summary = "a sokoban style puzzle"
+category = "game/puzzle"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Blips"
+icon = "Blips.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

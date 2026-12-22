@@ -1,0 +1,48 @@
+id = "cadcraft"
+version = "0.20.1"
+revision = 3
+summary = "2D CAD drafting for DWG and DXF drawings with PDF and SVG export"
+category = "graphics/cad"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "CADCraft"
+icon = "CADCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "CADCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-cadcraft"

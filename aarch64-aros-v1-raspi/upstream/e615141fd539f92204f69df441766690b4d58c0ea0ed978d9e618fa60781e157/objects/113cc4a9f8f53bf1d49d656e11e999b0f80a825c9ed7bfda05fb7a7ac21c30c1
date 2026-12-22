@@ -1,0 +1,36 @@
+id = "limpet"
+version = "0.16.2"
+revision = 1
+summary = "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow"
+category = "utility/shell"
+license = "MIT"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Limpet"
+icon = "Limpet.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "Limpet"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "freetype2.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/limpet"

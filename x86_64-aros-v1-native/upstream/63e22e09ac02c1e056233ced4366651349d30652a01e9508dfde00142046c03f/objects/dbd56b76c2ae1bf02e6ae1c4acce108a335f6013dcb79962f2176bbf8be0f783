@@ -1,0 +1,48 @@
+id = "photocraft"
+version = "0.23.1"
+revision = 2
+summary = "Image editor: layers, masks, painting, adjustments, PSD and other image files"
+category = "graphics/edit"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "PhotoCraft"
+icon = "PhotoCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "PhotoCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-photocraft"

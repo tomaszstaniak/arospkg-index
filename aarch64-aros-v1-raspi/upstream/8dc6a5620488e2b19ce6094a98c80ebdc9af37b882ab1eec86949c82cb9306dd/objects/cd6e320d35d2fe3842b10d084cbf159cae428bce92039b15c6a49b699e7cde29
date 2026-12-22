@@ -1,0 +1,31 @@
+id = "openloco"
+version = "0.1.0-rc1"
+revision = 2
+summary = "Open-source re-implementation of Chris Sawyer's Locomotion (experimental Raspberry Pi build)"
+category = "game/strategy"
+license = "MIT"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "OpenLoco"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-openloco"

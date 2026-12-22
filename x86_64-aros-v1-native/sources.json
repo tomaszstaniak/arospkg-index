@@ -1,0 +1,326 @@
+{
+ "0c3179254fa7ba49319a640050922a0fbd62122520ba5edb0ef56b48521f98d7": {
+  "build": "cfb83f12fc534561b74f0936e4189f592d2e82f8e804aaf5364b12768db46a2f",
+  "manifest": "limpet.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5a4933897ce2014f80ea52c3268852e8192e1ba4d4006d0afa61d646ca4a9b03",
+  "size": 7458453,
+  "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-x86_64-abiv1-pc.zip"
+ },
+ "141f745f9dc6f9efd1fd17bfdc077b8bf63f1f36158f3905a3f46a9e28f3c4bd": {
+  "build": "b7b518464204875de802f7bb9240552a92feb8bda49163eee5555ab2ee541cdf",
+  "manifest": "wget.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "3e63fff7cb8a789e38e875e0fe5cdefb3f70d211cf6ea26ce3e99083eba5da46",
+  "size": 2458945,
+  "url": "https://github.com/tomaszstaniak/aros-wget/releases/download/v1.25.0-r4/Wget-1.25.0-r4-aros-x86_64-abiv1-pc.zip"
+ },
+ "1d6749b99def2c32823e629a1362a6ca93c508159567e9a6e208bedace466e11": {
+  "build": "2ccee4dce74a87c2a7187c9d06b1b2d094d3d38bc65dc1d97c89e718457d4ee2",
+  "manifest": "arospkg.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "1076b383a434429eaebdc949bc4d7dc1f9f534cd994c257e15fc3dfb510d62ad",
+  "size": 928665,
+  "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v0.8.8/arospkg-0.8.8.x86_64-aros-v1.zip"
+ },
+ "207d1ef9d613bc9501a4cc4eef0b1410980d88687a10e265ca67e1b4f307b6fa": {
+  "build": "516fb5a42fc4ca10e71691d503a9868379d2e1e29524a51529f6c26c10ab4653",
+  "manifest": "deckcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "7f1e501ac66e124a671e43b891ff5c6acf88db1e8fd608ed70ae3e88010d7cd4",
+  "size": 52559017,
+  "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "2471d4267f533c34095aad42739f2e91d292f18c0631f030472af1fab74a2d32": {
+  "build": "e4b8a52118accf1f3aca0474ef0f7bf2c115bd7305c72004c0c348d2d94c8b3f",
+  "manifest": "gridcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "792ad9aa34f55b8ae5300e126c101fbcba9850c288efb908db95ba91ba8c0e02",
+  "size": 24099026,
+  "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-x86_64-abiv1-pc.zip"
+ },
+ "2ba4800f081842a538b47c6f34e2c64e223a5a7021e5cfba5331c00060f8ba02": {
+  "build": "c9177ada28849a2d53bf895a8ac1730355379bd45dc187f7f3d45fbb4a1f64da",
+  "manifest": "vectorcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "2d6ce10659943aa8f5984adfaae22ffb2b62c71d3c08fc3659cf826d247e2b21",
+  "size": 60239276,
+  "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-x86_64-abiv1-pc.zip"
+ },
+ "2c25b77a4c05cb967de3d781ab0040f29529826ade59ef901131623390e13525": {
+  "build": "1c2b2ace130178269538804aa6e1661a4a7b9e6fd183f889989c8c403c3cfefd",
+  "manifest": "fastfetch.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "79ba1fed9e266d7ba8836109f22235ace920c63860f49f25d2d68f0995a073ca",
+  "size": 951635,
+  "url": "https://github.com/tomaszstaniak/aros-fastfetch/releases/download/v2.70.0-r7/Fastfetch-2.70.0-r7-aros-x86_64-abiv1-pc.zip"
+ },
+ "2e77ec03b18ca542cbbe2654abf2d3da16e1fbc003e709f6e225fdd653b8dd30": {
+  "build": "80855ed8e137cdbe98e2d2bb012ee051c44c4ed69014482e3bdba2741b26bb6d",
+  "manifest": "eza.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "a193183e6d9f94bf4462fa6d12a391c2c9730694b909440cff101236f784ca50",
+  "size": 8094680,
+  "url": "https://github.com/tomaszstaniak/aros-eza/releases/download/v0.23.5-r4/Eza-0.23.5-r4-aros-x86_64-abiv1-pc.zip"
+ },
+ "36e30518ab3290698d7d8ee5dbf3349838b84c82bcb37dc0fd226328d1eaf76d": {
+  "build": "c71e3ec9c4f28db57ef2a2ec365cd39fea751f40f36593899ee0d8bc4b872ded",
+  "manifest": "aos-linphone.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "5a76a227868f1f9769442d4dd17e332ce261534e91de42f84ec2f1b98c753fde",
+  "size": 14676862,
+  "url": "https://github.com/jaszczurtd/aos-linphone/releases/download/v0.11/aos-linphone-0.11-aros-x86_64.zip"
+ },
+ "4bc2cc37495dbf46cab3a67f6991e2190f03db974912f7f08e153cc4f3fbc899": {
+  "build": "6610a0d5ecd168b836dc65e2d1c345b78d733b4c5079f206ad8e6f793038220c",
+  "manifest": "imageoptim.x86_64.v1.toml",
+  "sha256": "73be3f759005da062340f5a4d9447bb9df58b1d80487bc8c2fb45bb181f533a2",
+  "size": 6870480,
+  "url": "https://github.com/tomaszstaniak/aros-imageoptim/releases/download/v1.9.3-r6/ImageOptim-1.9.3-r6-aros-x86_64-abiv1-pc.zip"
+ },
+ "4d4d2a516d23e7b84fb358f612782a74da34828709cc43f83ece77471fb4055a": {
+  "build": "ef59bcf1cca1e02ee7fb04bdfb0ad2970255b2f26476ad9e4bf7572ea9fff153",
+  "manifest": "burntime.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "does_not_run_on"
+  ],
+  "sha256": "23809f35049780cb2b4807f42bcf52490a31dcbca570e6e69088dc512a929695",
+  "size": 3724692,
+  "url": "https://github.com/tomaszstaniak/aros-burntime/releases/download/v1.3-aros3/Burntime-1.3-aros3-aros-x86_64-abiv1-pc.apkg.zip"
+ },
+ "52af4a7dadd76aade89e628b5aad41be3876b74b24e7d46efa314d78a78b6b93": {
+  "build": "877e8396eda26906d151ec1827e87dba39d40d85dc33fc341f0bc29a581c5314",
+  "manifest": "photocraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "a57cb386455f7cff50afa1f3fa8a04ebb2d71ee0facde838a1048310334023bb",
+  "size": 65054049,
+  "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "5fe0a9a9b9c70bf988ad0ee985c7c025e7bdfa9ae8cebb8ff75438757ffbfdbc": {
+  "build": "da2957702ee420142a06b1fd0e0f264d92b3108fc17e7d4a6429c09a8a8f6bab",
+  "manifest": "libresprite.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "ca570e1a54eaf7f0cb08da5b9e46cce0898bb505648643261a4913bdd7e19a34",
+  "size": 20052535,
+  "url": "https://github.com/tomaszstaniak/aros-libresprite/releases/download/v1.3.99.20261114-aros6/libresprite-1.3.99.20261114-aros6-aros-x86_64-abiv1-pc.zip"
+ },
+ "6d1af9cacabead160ccc49aef86aaac472c34c642e0f7a28cea79690ffa1968f": {
+  "build": "808e26c2e182ea774f9e389985a314d975a0d9725704d75117fb6279c2badfb5",
+  "manifest": "dockbar.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "8550681d7a8c1f3d4229e3b515a84ec56711d7c394c92dac2af4ebab2e7a1087",
+  "size": 13398733,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.1/Dockbar-0.7.1-aros-x86_64-abiv1-pc.zip"
+ },
+ "77dd44a0ba4af9f36238a08ebe440d14e3675c0ebc227f8f9b61621c7dd238a8": {
+  "build": "d33d3ff947b73d969e624f0e6071fea3af60e8c921e15f88a89b4ecbbe8f01bb",
+  "manifest": "dockbar.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "c6be85259f4cc7dbf682e34741863982aa0a5d2ec5a91b7e1962014a1c6a6971",
+  "size": 13399454,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv1-pc.zip"
+ },
+ "8278aa18d27b677cec27347cdb86f1e07163b4ade0895c7c3ba3254c816d30a7": {
+  "build": "0ad21be6d2cc1a7e9b8ab71d4fe4a45784ce1788a39e0e8ecee6a4a8fd96e315",
+  "manifest": "cadcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "bf3cd9f65002547401cd50cd314100a3e2968309625459aa7bf7136c3f30330f",
+  "size": 38220576,
+  "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-x86_64-abiv1-pc.zip"
+ },
+ "852d4e2f8e0c8580096c8dd58387311d3c3006418fc763840ec717a2cac9f836": {
+  "build": "2e062936bf470b38f934fc4002965aedb72ad17b98b4eec6abf9552b73cc87da",
+  "manifest": "pdfcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "75d7434c08d43092c0bb4a999235dee86212c848f820973afb321577c7adf295",
+  "size": 57601948,
+  "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "87cbf20d029745840c9f0aa8b636e43b48d0ce9a4fce67e36d14dec0a9523743": {
+  "build": "0ab01a96e8cc7c5ca416341f3560d655c8bf3eed2b78fd596a069061587ad9da",
+  "manifest": "wordcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "e9f767b818f0c1c460b4c9e4bf709a44ff2d302bf244eef739e75278ec2e29c4",
+  "size": 52471031,
+  "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "897cc7e54b1dda97dc5f4f95e7ab2f7d79e2beac100c8c33e197561b90b420b9": {
+  "build": "2a734f7d6e964eb13352a5fa7f8ab2bf94d267df1c874c55508ba1382f4aa32b",
+  "manifest": "synchr.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "02510d82d79cc21593ef94ceb2c37f55b5da9564adc64720ee07c08a94ccb8e3",
+  "size": 2439702,
+  "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-x86_64-abiv1-pc.zip"
+ },
+ "926f1f3e937a23a1cadb2ce555f3ae13cbd78544f3d18b032e7faba61b84a2c0": {
+  "build": "0ba0cb14d9c8f8b53485a9d7b1915cc36f546142b94bee703c85db8e1badc24b",
+  "manifest": "love.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "bc09302b96f6023c787ad344bebfdf4edf3333b46a51182353b773e3d1e1606d",
+  "size": 8054778,
+  "url": "https://github.com/tomaszstaniak/aros-loeve/releases/download/v12.0-aros4/love-12.0-aros4-aros-x86_64-abiv1-pc.zip"
+ },
+ "a45507619e218a9da0e6c17561a85617e0a1f78e5fe206ec09f9b42dde8f063f": {
+  "build": "d92b6d6d9e435800244991834ad1f14d13ea60c4a734bc8ed15d9c1d3064f336",
+  "manifest": "lightcraft.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "90c79df170ab60496f058156bb8ad1a58cc316dc65db4bb48b0534d04d1bcf8e",
+  "size": 45126076,
+  "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "a87dbfb78380aa79b5a5c5b9baeebaefde3e43d3f7ed188e59e58f134af723bb": {
+  "build": "4991fb14373e0d96c96b14ecc6341c712b59a7c56d68560ad409cf8eba60b64d",
+  "manifest": "edgesnap.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "1d86b918b4466ce4b473274ab0f75252423202c7aa8bb82b139337030c25f673",
+  "size": 189471,
+  "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-v1-apkg.zip"
+ },
+ "adf121614388e8d87c7ba7ce9b8a1e090cde2fb981f42c41a17dc88d2736f1f8": {
+  "build": "f0fbaf54f2d602b1e48add6e722306343812c1117b74427d2088990fffbb01c6",
+  "manifest": "arca.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "c34554545bbf04cca8ac4b6f4b62acd574f65c33eb9dc57579fc54e63a734253",
+  "size": 2264140,
+  "url": "https://github.com/tomaszstaniak/arca/releases/download/v0.1.2/Arca-0.1.2-aros-x86_64-abiv1-pc.zip"
+ },
+ "b5d1983651ec27f9026b42a590a139e084c1123a9bdddf716e31d6937875b62f": {
+  "build": "1ce1efb602520c67f06d992e37670472cf8ce35899ceecceeba6235e50c38346",
+  "manifest": "igame.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "35e955cb873f5e6e32f8d6bdc5f2f6864a1936e80741caceeca598e6a82e24d1",
+  "size": 130995,
+  "url": "https://github.com/tomaszstaniak/aros-igame/releases/download/v2.6.1-r4/iGame-2.6.1-r4-aros-x86_64-abiv1-pc.zip"
+ },
+ "d7977494b096d2aed8461876c92738d443bf9aea3533502f5d2521c0d711ba98": {
+  "build": "c3936a324a501dd4b5a196f216350d4053611327d8bd9902d2b5c359d9a9bdd0",
+  "manifest": "folio.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "8631f02345f4714c766fb80528d2da5ce0893c8bb20f333e098828a51feb7f4d",
+  "size": 28566592,
+  "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r2/Folio-0.7.x86_64-aros-v1.zip"
+ },
+ "e1d4019606fbfe0b6aff751608e8c0b7a6abd961cc313031a053d5d2ed89e733": {
+  "build": "399ff879a97e821f719e807c21eae51897a640a9792a7a218cc44524552b0027",
+  "manifest": "dockbar.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "32d8366b60f816d692b7b2cbd5e209dff2fff3f259d0a4835df9eddab3e21463",
+  "size": 13368370,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-x86_64-abiv1-pc.zip"
+ },
+ "e677ac8ac0cd152a1655f176edab5dbfafcd437b6f0380f3a309ac8e28bc536b": {
+  "build": "68696c4c9189a8ebdb68a34165afd65ea6ac18b442e6ea981ae93e2ecfa8a3ca",
+  "manifest": "wget2.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "3b08b078064451fc3cd8bc65fbc9fca80245143242fd1f392ba4fe7d2090e00b",
+  "size": 2701556,
+  "url": "https://github.com/tomaszstaniak/aros-wget2/releases/download/v2.3.0-r3/Wget2-2.3.0-r3-aros-x86_64-abiv1-pc.zip"
+ },
+ "ea500da61f67127861df304497ebbc3b4a7376e03b61cb8891a6f2422666f392": {
+  "build": "21d15fba2ead9a9db42ecd416400511acf11a49570587db114f07826e6394c58",
+  "manifest": "amigram.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
+  "size": 1408743,
+  "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-v1-beta-0.9/Amigram-0.9-aros-x86_64-v1-apkg.zip"
+ },
+ "f3e7c21cd3edefeef4af5c2bf2d2431c1a7dd5f4c63b43671610605502ac1405": {
+  "build": "279dab79009eb48660abcf7bda5877d767c5435c8dca9c093daa0fedd91c2f3a",
+  "manifest": "pragtical.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "b6d07d23be046ecbef7fb9654bf14fd69ac853c1435530c61a121ccf120b6a8f",
+  "size": 3906609,
+  "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.16.0-r1/Pragtical-3.16.0-r1-aros-x86_64-abiv1-pc.zip"
+ },
+ "fee95bb218cb5d8771e7bcdedf9c64170872eb4d73bc80826e9208d5bb79c461": {
+  "build": "c6c1f87002a93d2026b2a3112115bb867deef2be444ff66f931e724067c0f8d0",
+  "manifest": "jumpstart.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "3426d042a6292e9e01517e27da586a0f20cdf5ba16600d7c303300934fcc8f1e",
+  "size": 4362867,
+  "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv1-pc.zip"
+ },
+ "ff63d1fbdd89422492ca4b5c2f5eabb9c96343221e18cde6748d6399f865a516": {
+  "build": "633e0c2d1f6d3bb00e2a153463fd68321a8460a503ec79000cb95641193a49e7",
+  "manifest": "boxer.x86_64.v1.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "70aa42bc477406621aa5fb9f538285ba7455acfb7bdb7b9b7c42dd4b3af42a87",
+  "size": 19645728,
+  "url": "https://github.com/tomaszstaniak/aros-boxerapp/releases/download/v0.2.0-preview2/Boxer-0.2.0-preview2-aros-x86_64-abiv1-pc.zip"
+ }
+}
