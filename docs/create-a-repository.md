@@ -50,8 +50,10 @@ Packages") and `--publisher` says who publishes it; both go into
 
 **Publish** from `mychannels/` the drawer `x86_64-aros-v1-native/`,
 `policy-apps.json` and `channels.json`, for example at
-`https://example.org/myrepo/`. Upload the files first and the file
-`current` last. With `channels.json` published, users add your repository
+`https://example.org/myrepo/`. Upload the other files first and
+`current` and `current-1.1` last. `current-1.1` names the list with your
+Testing and Experimental releases for apkg 1.1; apkg 1.0 reads `current`,
+which has the stable ones. With `channels.json` published, users add your repository
 by the address `https://example.org/myrepo` alone.
 
 **Check** that `https://example.org/myrepo/x86_64-aros-v1-native/current`
