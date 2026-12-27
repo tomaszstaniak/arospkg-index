@@ -61,6 +61,25 @@ reason = "Crashes at start on current nightlies; the stable release stays"
 
 `[[unsupported]]` applies to one archive: a new archive for the same manifest is tried again, and fails the run until it is listed again or the problem is gone. `[[withdrawn]]` removes the package from one target's channel and keeps its manifest from being built there while the line stays. To remove a package from the catalogue, delete or exclude its manifest and add the `[[withdrawn]]` lines in the same pull request. The check on pull requests verifies the file's format.
 
+## Changing the tools
+
+`publish.yml` and `check.yml` name the arospkg commit whose tools they use; the repository variable `TOOLS_REF`, when set, wins over both. Change the two files in one pull request, to a commit on arospkg's `main`.
+
+1. Run the workflow "Catalogue regression between two tool commits" in arospkg with the present commit and the new one. The catalogue files for arospkg 0.8 must be identical, and so must the entries of `current` for every target. An intended difference is named in the pull request.
+2. Merge with no other change, so that the first publication with the new tools has the same packages as the one before. Note the snapshots `current` names before the merge.
+3. Read the summary of the run: the number of packages per target is unchanged. `current-1.1` appears on the branch `channel` with the first such run; while there is no Testing or Experimental release it names the same snapshot as `current`.
+4. Check each kind of client: `apkg update` and `apkg outdated` with arospkg 0.8.8, apkg 1.0 and apkg 1.1.
+
+If the first publication is wrong, nothing has to be withdrawn from the clients: they keep the last list they read. Restore the noted snapshots with `restore_channel` (below) and go on with the new tools. The commit pinned before may be used again only as long as no Testing or Experimental release was published and no user has apkg 1.1: older tools leave `current-1.1` as it is, and apkg 1.1 would not see later changes.
+
+Which list a client reads:
+
+| Client | Reads | A Testing or Experimental release |
+|---|---|---|
+| arospkg 0.8.x | `index-v3.json` | has no such entry |
+| apkg 1.0 | `current` | has no such entry |
+| apkg 1.1 | `current-1.1`, or `current` when a repository has only that | is offered to users who ask for it |
+
 ## Going back
 
 The branch `channel` holds one commit, replaced at every publication. Each target keeps the last eight snapshots of each list in `<target>/snapshots/<sha256>/`, with the `upstream/` parts their entries need. apkg 1.0 never accepts a lower sequence than one it has seen, and neither does apkg 1.1, so pointing `current` or `current-1.1` at an older snapshot does not help: going back means signing the earlier entries again under a new sequence.
