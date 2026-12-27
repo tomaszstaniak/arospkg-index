@@ -1,0 +1,53 @@
+id = "aroscapture"
+version = "0.1.2"
+revision = 1
+summary = "Screenshot tool: area capture, markup editor, PNG, clipboard, drag to drawers, Shell commands"
+category = "graphics/edit"
+license = "MIT; bundled parts keep their own licences, see NOTICES"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "AROSCapture"
+icon = "AROSCapture.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "AROSCapture"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[recommends]]
+id = "dockbar"
+min_version = "0.6.0"
+reason = "Add to Dockbar puts an AROS Capture button on a dock: capture an area, the screen, the screen in 5 seconds, open the folder"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-capture"

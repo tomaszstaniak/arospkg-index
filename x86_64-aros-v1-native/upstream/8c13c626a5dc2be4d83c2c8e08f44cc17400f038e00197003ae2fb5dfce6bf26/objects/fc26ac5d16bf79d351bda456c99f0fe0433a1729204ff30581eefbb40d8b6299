@@ -1,0 +1,40 @@
+id = "aos-linphone"
+version = "0.11"
+summary = "SIP phone with voice and video calls and text chat"
+category = "network/chat"
+license = "AGPL-3.0-or-later"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "aos-linphone"
+icon = "aos-linphone.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "aos-phone"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "bsdsocket.library"
+min_version = 4
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[source]
+repository = "https://github.com/jaszczurtd/aos-linphone"

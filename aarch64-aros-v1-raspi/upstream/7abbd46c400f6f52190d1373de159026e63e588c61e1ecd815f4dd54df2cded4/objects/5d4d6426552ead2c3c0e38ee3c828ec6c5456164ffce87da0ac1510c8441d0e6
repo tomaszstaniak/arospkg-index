@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "id": "arospkg",
+  "version": "0.8.8",
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "aarch64",
+      "abi": "v1"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "posixc.library"
+    },
+    {
+      "type": "library",
+      "id": "stdc.library"
+    },
+    {
+      "type": "library",
+      "id": "stdcio.library"
+    },
+    {
+      "type": "library",
+      "id": "muimaster.library"
+    },
+    {
+      "type": "library",
+      "id": "cybergraphics.library"
+    },
+    {
+      "type": "library",
+      "id": "diskfont.library"
+    }
+  ],
+  "launch": {
+    "executable": "PkgManager",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

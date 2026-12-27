@@ -1,0 +1,14 @@
+id = "gmore"
+version = "1.2"
+summary = "Text viewer similar to MORE"
+category = "utility/text"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "GMore1.2"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

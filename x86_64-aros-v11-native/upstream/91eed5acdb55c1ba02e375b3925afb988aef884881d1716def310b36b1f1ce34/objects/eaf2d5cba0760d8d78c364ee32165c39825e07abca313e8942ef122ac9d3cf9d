@@ -1,0 +1,19 @@
+id = "demac"
+version = "0.1"
+summary = "Decoder for .ape files"
+category = "audio/misc"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Demac"
+icon = "Demac.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,19 @@
+id = "pkg-54321"
+version = "1.0"
+summary = "Five common 2d puzzles in multiple dimensions"
+category = "game/board"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "54321"
+icon = "54321.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

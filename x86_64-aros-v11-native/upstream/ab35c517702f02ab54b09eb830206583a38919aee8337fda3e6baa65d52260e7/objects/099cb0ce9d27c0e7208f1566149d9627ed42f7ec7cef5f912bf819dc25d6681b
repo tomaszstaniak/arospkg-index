@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "boxer",
+  "version": "0.2.0-preview1",
+  "revision": 1,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    },
+    {
+      "type": "library",
+      "id": "m.library"
+    },
+    {
+      "type": "library",
+      "id": "muimaster.library"
+    },
+    {
+      "type": "library",
+      "id": "cybergraphics.library"
+    },
+    {
+      "type": "library",
+      "id": "diskfont.library"
+    }
+  ],
+  "launch": {
+    "executable": "BoxerUI",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

@@ -1,0 +1,1655 @@
+{
+ "02e2ce960237b70f8e8a1a1439ff30d6ebf916a523437c60130584b41f218e30": {
+  "build": "330c476faff7840291d32d6aa8e45a20493de5e2d3330d2207fc85a516bacfbd",
+  "manifest": "xrick.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "b257180ca022dc64b9cef491569dfa9088b219fecceb37c62492a597097c0a0c",
+  "size": 2050668,
+  "url": "https://archives.arosworld.org/share/game/platform/xrick.x86_64-aros-v11.zip"
+ },
+ "03420857bcb6f0e31e3791e8a9b303a7d599f00ace6a9dab136c37ae7c7f04c9": {
+  "build": "958e0096534e02c2f1a6d0fee9bf38f4e3042d96df65df6f1a5c9bb73ae4bb8f",
+  "manifest": "edgesnap.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "7ceaa569d5084f7f6fe0db1bb40f5aeb7af5a2636a006a9426e60e20f50fec5d",
+  "size": 324630,
+  "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-apkg.zip"
+ },
+ "0b1d7a24d58750ce4ecac1674b081cb3f0ce545189e6638a6f5669336b185947": {
+  "build": "ee72641dd5dabeb772af51846758a07898b6972e9f14f0c79fc829ba6b4d87e2",
+  "manifest": "gridcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "5bcc3856d2e7552ea5ed87336d321324688ecd6496a5b580a2e6a8cfa26330fd",
+  "size": 27431876,
+  "url": "https://github.com/tomaszstaniak/aros-gridcraft/releases/download/v0.19.1-r4/GridCraft-0.19.1-r4-aros-x86_64-abiv11-pc.zip"
+ },
+ "0f82c0326d2064e06579503f11a7b366a61a21608c16586592761b2c483b7b0a": {
+  "build": "e1b75951013a45ac078cab9e9460c422809130c3abe6abbbe445eb87d152856b",
+  "manifest": "amigram.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "bb7d819188f8e52acbde803b79e1346d4ee030c8179d9677076b574247f2eea5",
+  "size": 1492890,
+  "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-beta-0.9/Amigram-0.9-aros-x86_64-apkg.zip"
+ },
+ "10d4b50b8bf7b422bb64a776ea7a0df62eb8d5042d18dcc4bf83b1b12248770a": {
+  "build": "af48730e0a134eba8050dabc317f5cfe67fdc04a454220a4ef91ca3b6bc1578c",
+  "manifest": "screentest.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "7c2bdf49788dccd2eab9e0f7ad8ac77b56a9520557dccd742bc718fc255840ef",
+  "size": 34054,
+  "url": "https://archives.arosworld.org/share/demo/misc/screentest-v1.x86_64-aros-v11.zip"
+ },
+ "1105af54718bfe029dd458dd4debbc3809c75a775e81cc35c297250ac6ee7d0c": {
+  "build": "20ada5bb653c4b46256e8083af0cfbdc45737749976274c9d15dba9e2f320b98",
+  "manifest": "dose2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "78791100a0f4376e108357ea98fd8b4db8da192b626f040c4023a2ed2ebe6f7f",
+  "size": 5712711,
+  "url": "https://archives.arosworld.org/share/demo/scene/dose2.x86_64-aros-v11.zip"
+ },
+ "1136f0381ced44df4c21bc69ac38425f7647c542ae199705d3d42aac76b2910b": {
+  "build": "d214315124b4161114e0a9b1e5f79c4ace89874211455bb80fdbea36d383d3bf",
+  "manifest": "hexen2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "a442e90f8edcf3eff5c37e52dc7ffd3eb35f4b32b075b418df79921ca6caa6f8",
+  "size": 3249500,
+  "url": "https://archives.arosworld.org/share/game/fps/hexen2.x86_64-aros-v11.zip"
+ },
+ "13bbcbdd1fbd42898d5353a06b4fc169dec7ca99dec892a4d0d77613825f3000": {
+  "build": "36b29527056960ced4920abbf02d1994ee6dfced5a664e6e05bce92884528412",
+  "manifest": "hydracastle.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "176dc699bcd347a5984860a70b670a395283e962c747841babecbd20c9a9b215",
+  "size": 58262762,
+  "url": "https://archives.arosworld.org/share/game/platform/hydracastle.x86_64-aros-v11.zip"
+ },
+ "14338728fe978164793e8e6fe3e6ca50d31d275296ed989d5c310d33efe0aec4": {
+  "build": "1de22b97f0c751479421e973d428c378a877bf7efdf70cbd52cb619a0376e332",
+  "manifest": "openloco.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "59fb5f11a8fe848f249d2a3399b67d6d28f617d52c167307c3d2a596d320efe0",
+  "size": 16998333,
+  "url": "https://github.com/tomaszstaniak/aros-openloco/releases/download/v0.1.0-rc1/openloco.x86_64-aros-v11.lha"
+ },
+ "14f7a5b44ec510649b238af3468ae0c681bcd1c5ca614bc09e3e35fe9bad4f18": {
+  "build": "aa3632f2b86740ea443fb28c98b34b72e63de655557053038d8413b64740ef60",
+  "manifest": "grep.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "bd3a6561c93d3adff82c8d9cceb08c636e55b6efbb556892dde2582e7379fd3d",
+  "size": 58437,
+  "url": "https://archives.arosworld.org/share/utility/misc/grep.x86_64-aros-v11.zip"
+ },
+ "155ff7fd9881d35088fc9ded6f18a985a2a955298c8c3a66fbc62560438ef1d6": {
+  "build": "42201367d2fa7879a3b4fa34a77281a0ebf728eb6bfa0cba357a7c7a66557bdf",
+  "manifest": "fireoftheapes.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "e4cbdc470d805719a41db17e40744b1475f7e0ce2f0412939a824e75aed3eaa2",
+  "size": 5216749,
+  "url": "https://archives.arosworld.org/share/game/fps/fireoftheapes.x86_64-aros-v11.zip"
+ },
+ "17c2986e6f0795a9b649a1ad8a65211894931a743b71f302f35246adfbf3a5ec": {
+  "build": "0cb62c96d7c5219c3205f2949d64b5b3163d9b371b3efc7a2f912132ceb852bb",
+  "manifest": "blips.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "bbd9576dfdedc2f3d508894f81c38ee22870804ae56cb9f0b37b91bcd1011362",
+  "size": 1408356,
+  "url": "https://archives.arosworld.org/share/game/puzzle/blips.x86_64-aros-v11.zip"
+ },
+ "19e3a9c3523c4990dd96bf39261772cf1856e83800fd138072753828df344665": {
+  "build": "c835b3491f8f59fa2d9bafedfdbb308111e19bac71cd78382413c8ef9aea8848",
+  "manifest": "vectorcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "7badbee1ba3f7000d9e7b004acad6d6cf0a9f4afb23d906782a67d66108ffdd0",
+  "size": 59256967,
+  "url": "https://github.com/tomaszstaniak/aros-vectorcraft/releases/download/v0.24.1-r3/VectorCraft-0.24.1-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "1cd30b70b4d88415036d3a9d5d2a5ba6f3463edfca049190c277dc6718f262b2": {
+  "build": "e413b34f7cdf50f75cdd9405029ff3d4a9ae8ba255afb46038c1120a6d326c12",
+  "manifest": "isotool.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "ab747f8eb6296957b4461d36561c1b3d5e9e17be805d26cf99a55d35579f5fad",
+  "size": 38403,
+  "url": "https://archives.arosworld.org/share/utility/isotool.x86_64-aros-v11.zip"
+ },
+ "1faef412eb7ef9793abdaf795a8f462512535630aebab32292f357f479860c0a": {
+  "build": "61f4d98482161a4ded2c55832e239baef4d4502e8df9a2e9d64a58f54f1d3257",
+  "manifest": "siddump.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "262f6c332d09195de470c846a5fdedd1a5c428f772b649f0cc6343400528b90d",
+  "size": 92473,
+  "url": "https://archives.arosworld.org/share/audio/misc/siddump.x86_64-aros-v11.zip"
+ },
+ "221a68bcbbbb714a106670e89d095825dd79c7af6bfc5843c54496762c022697": {
+  "build": "cff16c8ac32444118228c0dd6d707826a9184f9b0da6dd872a7c7787ec59c994",
+  "manifest": "wildmidi.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "227d32f3929dc932a98d3c66bc570d8547c191bf80844b52b3ca00bacd58dec9",
+  "size": 456882,
+  "url": "https://archives.arosworld.org/share/audio/play/wildmidi.x86_64-aros-v11.zip"
+ },
+ "24cb0f887aad44bb1ee45253cb5efd5620a5e96f5ed4835ed425dac8f868e8b3": {
+  "build": "dd4bf5279f8decd86fc9cea381ff177f4d458c64e6da7216f34ae86c8717fae5",
+  "manifest": "diskusage.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "d0ead9d61f0ede8fc958010ae6e7ee25c38abf32c5273f75b0f8963663237c73",
+  "size": 50048,
+  "url": "https://archives.arosworld.org/share/utility/shell/diskusage.x86_64-aros-v11.zip"
+ },
+ "2579388a53d7379b17f244b9613de7fefbbb123e81b3f268e99011cad992d8f1": {
+  "build": "5c97134cd2a35e41a5913bd978e828b32dd6a9704f751b86fd59eebb0c5524a0",
+  "manifest": "opentyrian.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "115d621c63f51c1c81069877b47fc7ab91fd74587e9e22d7828be8d76adf46b7",
+  "size": 4591126,
+  "url": "https://archives.arosworld.org/share/game/action/opentyrian.x86_64-aros-v11.zip"
+ },
+ "27480a6cfe0eaa7e071b30f5434f011b556c2da22b3e0cab6871066f98dd8aa1": {
+  "build": "57649177a8b32b1153b1534ee11ff0fc398d76db01201c9d5e7be24013fa881a",
+  "manifest": "giocodel15.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "f8f5d991ad3cbcc8da10e1068a4f668d81f59186570971d7dfbebdbacd0a5d38",
+  "size": 531331,
+  "url": "https://archives.arosworld.org/share/game/board/giocodel15.x86_64-aros-v11.zip"
+ },
+ "27f51f467fb7ed1dece6c689047858cb835b1d68da6d6a597d812d09f6e3323a": {
+  "build": "672347fa57ca2979456ef0bb68f0b4377665e7cd6bc03e807f28e103ac6a3fbb",
+  "manifest": "dockbar.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "0e036c1306ecffc9e31b3db70b51be634e65078f4236c1f0db1000d58a7ad7f4",
+  "size": 10337030,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r2/Dockbar-0.7.2-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "28d3edff2d7ea58bc126c7e04c6023ad388b150c7842e6545bd1f9c8f8204197": {
+  "build": "723d673017dd1148ad85e14ea1ab1ec0d1c83721e6acc087bca2a45d345935bf",
+  "manifest": "apotris.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "f60006ee29ab8ad240768adb57f3a3b1b9d6097a6440d71d3dff24fd2f45efcf",
+  "size": 9330924,
+  "url": "https://archives.arosworld.org/share/game/puzzle/apotris.x86_64-aros-v11.zip"
+ },
+ "297b6e396843bac3b703f3843f9e5b5df42c248133100c15eb3936f8c32c05a6": {
+  "build": "4299019af141ecb836adde1772baef20bfc3ba3251463e3efc752e1a19436047",
+  "manifest": "folio.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "cf11debb2fe3e426d63a4b3aa6cf89e9ff46bcb1c75751b67539c5190785f032",
+  "size": 28597700,
+  "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7-r3/Folio-0.7-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "2a78d44449f1312e0acf4de6b24f7980837026598768c7da4b945e5f66cb6ced": {
+  "build": "95393f2aefceae469b753626af2a09a08e0afd0f835c49e2cfe1f4d8f8d5c8c8",
+  "manifest": "openxcom.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "6683f06367971c9de19c6e5b953c535eb2f62f0746daa733581eff385be90bb4",
+  "size": 4557960,
+  "url": "https://archives.arosworld.org/share/game/strategy/openxcom.x86_64-aros-v11.zip"
+ },
+ "2d49494b18096cb2e2a0e6bdbd9d32260c3e0ebeb01e41e77f04c1e824688b98": {
+  "build": "6160bf9cafcc27a4a5d6f4aff54ad313089e2dd1ce78fef19d0cbd006a4006c4",
+  "manifest": "wget.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "e6d5c2427d9853e3c7ac6c5de3ae55a4033b5c0afbcf95ca8fb57079a56e64bd",
+  "size": 2019988,
+  "url": "https://github.com/tomaszstaniak/aros-wget/releases/download/v1.25.0-r4/Wget-1.25.0-r4-aros-x86_64-abiv11-pc.zip"
+ },
+ "2ece2fccbad944e1aa475668c353c5b213c712067e8f8e9504d632dea4a21dab": {
+  "build": "ea20d173169945d774628c998715bf2f3515f9eb53e1de5510b02209942de5cf",
+  "manifest": "planethively.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "fc24cc45d5dc052da00d5d94cb49d8ce879b98b8b4c6bad79563d6087b1155f2",
+  "size": 281533,
+  "url": "https://archives.arosworld.org/share/demo/music/planethively.x86_64-aros-v11.zip"
+ },
+ "2fb33de1ddb5d818281d0621666ad5382aac677b18e1530af8da49cf587ecd35": {
+  "build": "e9f56a0c272045f0e06a737ffa8f60c3614571374f0cbb8a8cfc0e0af38e0038",
+  "manifest": "synchr.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "d71bac07bc390a7b3ae3f9588d6dae992ddf796dfb79f4497c91f9f0bc175ba9",
+  "size": 2447033,
+  "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r2/Synchr-0.4-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "2fdd511674caab7adc937c962796722bbaca63123666854acb10b7185982eeb6": {
+  "build": "cfd842c2c1243f95570b2f7844fa91253362f72ea32f5dc27901d4223dc84915",
+  "manifest": "antiword.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5e4830f2f95af12bb93cd82f50074af68d7d871bbe7994d6fd776d1afff64477",
+  "size": 291711,
+  "url": "https://archives.arosworld.org/share/utility/text/convert/antiword-v0.37.x86_64-aros-v11.zip"
+ },
+ "3023a5cbb3ede1663282f1ff78a14972b178e1f1aabcb0852504a879aad37101": {
+  "build": "99fdb6900cb0ed3a2c9181c34cf4c6d0aaa808db233768488ce06ef437383b50",
+  "manifest": "scopagame.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "87c67e188346e4c1a78e88bd50b42e8f0448e2359a7eeebfd99d8af62ea402d6",
+  "size": 672056,
+  "url": "https://archives.arosworld.org/share/game/card/scopagame.x86_64-aros-v11.zip"
+ },
+ "321b11718d3ffa06d92596c72a28eaf44513119a9aa96e5a4dc1ffbcb33701ac": {
+  "build": "7776bc6f0d59db17335b0f3305f59dc534b3edf7c0c77cca883ac1db029b9152",
+  "manifest": "gisplita.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0ae2c8cd26b758cdcad446c3779f34d7ba0ca5bb50db09d47550a4ade7720bba",
+  "size": 36387,
+  "url": "https://archives.arosworld.org/share/utility/shell/gisplita.x86_64-aros-v11.zip"
+ },
+ "3441b26f2e9431be7bc611b9956f1322060c0e109d0add928e5ea93398e9fc17": {
+  "build": "01a42c9e703b7b0c9d5f652d519148495abfb67a6e8bce57fdd989c4483c287b",
+  "manifest": "mcamiga.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "435ee5e1316fb6c86a79bc8908b175d83d53f04f67a4d0d8fa8c46b8b45ff61e",
+  "size": 302308,
+  "url": "https://archives.arosworld.org/share/utility/filetool/mcamiga.x86_64-aros-v11.lha"
+ },
+ "3893aae8858fe7c4486059402288adc22365eee71eaade7e00c519610fc5e910": {
+  "build": "1ba5fb8f378e90757367411a61804bfc4c52500a5b7fdfe1ae85bf9d0b89b597",
+  "manifest": "super_trevor_land.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "bde1149d5036911fcfa7c269fc4cdb65f252c1db6c7223b83c9289f2d6302e4c",
+  "size": 64822169,
+  "url": "https://archives.arosworld.org/share/game/platform/super_trevor_land.x86_64-aros-v11.zip"
+ },
+ "39026e22384a7e6db5333fbf5947dc88d5796bb7384af9042c7e4be5297f0c59": {
+  "build": "0a7f47fc688a17c1bcbb6dffb87765578db161a3bfe05d5f91c7160c44e94bf1",
+  "manifest": "nomarch.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "05fd654700ac323375ea89a352521430b17ff66c4a0ab7590fe3b439a6351864",
+  "size": 81413,
+  "url": "https://archives.arosworld.org/share/utility/archive/nomarch.x86_64-aros-v11.zip"
+ },
+ "3970ef9639300ffc471a7fcf52b5813c31eb7331ea55ac1c17e594445ee6da9e": {
+  "build": "f83553398ac0d20f38cbb958a44594531a35fac76d17b9b7143ff855e0d55207",
+  "manifest": "isomaker.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "c9b16161ed6ccc737deac09004be2112dd635cfe2bdf841fd3cf80cda6aed47d",
+  "size": 44202,
+  "url": "https://archives.arosworld.org/share/utility/isomaker.x86_64-aros-v11.zip"
+ },
+ "3d3cc96c2d1b2967940dda5e261690f1fe6fb217fff7bf6b28b39bbc5bd7d7b8": {
+  "build": "8b0e135e3b86a609c50437b33c6984613ccda995e3d68d70bb73d28107774b3a",
+  "manifest": "bin2iso.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "aa15708fbc7ad763ac363dfc38a23675e2c39119111e68a31fc2a9e1f7dba54c",
+  "size": 45900,
+  "url": "https://archives.arosworld.org/share/utility/filetool/bin2iso.x86_64-aros-v11.zip"
+ },
+ "3ebacfd34b4a7691397c9c35c4251eb5de6708bcee76190f308cab9c6ed4700f": {
+  "build": "8550e302a1d9f38c6d4f42442ca053cd5305fc98bd1c486a42082d17662c9da2",
+  "manifest": "folio.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0f6ebcd01a367f63691f888c2c539a1da1e6140f9f672f9b63056aa9990cfaf9",
+  "size": 28570985,
+  "url": "https://github.com/tomaszstaniak/aros-foliopdf/releases/download/v0.7/Folio-0.7.x86_64-aros-v11.zip"
+ },
+ "3f1e2563988e53f64d3f699973bfe0e9d307ed2ba4577c2735cab3c99cadf33d": {
+  "build": "9455150a744350290a14a0dee1282e34eba034a0a6071df4f897db5d0e147f9d",
+  "manifest": "davegnukem.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "01bad7aec8027c08d8b9b4a1e61ce7819baef267c3f248eab72cb6448fcc8a60",
+  "size": 21815509,
+  "url": "https://archives.arosworld.org/share/game/platform/davegnukem.x86_64-aros-v11.zip"
+ },
+ "40af1e513dc2e1a44aafc4c05efddf87e9872dd7eaab9100c1270f01c9b7862f": {
+  "build": "9d0853fc44d9ea41a35bfb473d286cdf7eb1718477adae31221808ef941bde4f",
+  "manifest": "shooterspace.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "a770110edbe45c465fdf77676aabebd585f94343ffa1d0a4b8ba51f257db5647",
+  "size": 1180044,
+  "url": "https://archives.arosworld.org/share/game/misc/shooterspace.x86_64-aros-v11.zip"
+ },
+ "41db4ebdeb087330b21a935d00a71bb9bf0af8ebb87c0d29f3e32db2c7e412a2": {
+  "build": "88b879dc66651e443aaf56bfcbf6b1ada3ce28476dd8ba39d9e7394056da078b",
+  "manifest": "gicriptofilex.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "c92f72cb5040f49fd508cab4af8f126b12bf28b1bd7b31e37204223e78d21234",
+  "size": 562100,
+  "url": "https://archives.arosworld.org/share/utility/misc/gicriptofilex.x86_64-aros-v11.zip"
+ },
+ "4269f2273dafd486eded575279bff3ab5ca63856cf9fb1816dfb001545b90a35": {
+  "build": "9c9a9b0ad8b487ad5eef620fabccb54640c29fa6a04d057d6e2d8804fdcbfd1c",
+  "manifest": "timeless.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "4540790fe3a0d3d6657364111e2ef8c59cf25409240fecaa49ac6aab82bf327e",
+  "size": 340524,
+  "url": "https://archives.arosworld.org/share/demo/scene/timeless.x86_64-aros-v11.zip"
+ },
+ "431aca461c9613af724fb1f489b91d6964a7544aae30d216d65a3520f2ae7673": {
+  "build": "ccae7cc8b4cecba00ba7aa17ba0230a38a3e9944fe929788734c69bb2fed0057",
+  "manifest": "synchr.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "5e8f8d4fb0ef41a090606c4e8bfe414cbe143deecbfa50b524ddd0da2b693c0b",
+  "size": 2451983,
+  "url": "https://github.com/tomaszstaniak/aros-synchr/releases/download/v0.4-r1/Synchr-0.4-r1-aros-x86_64-abiv11-pc.zip"
+ },
+ "4360519c8db8dfc5b3ab4b7b4bf9d9f746f02313c98ef79f144d698b3c1ba059": {
+  "build": "2c6862b3aefaa3deb90c02b813349e8177223bc305099df0184f7c9eb9491d2c",
+  "manifest": "tressette.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "d37ee69f5e118d93a481c40b04c983a83057893f9052392513e5ada018409cef",
+  "size": 695625,
+  "url": "https://archives.arosworld.org/share/game/card/tressette.x86_64-aros-v11.zip"
+ },
+ "43778e1849ee7c68ae5b3c313779e78e3b50a3f25c697098dd841a87a04dfdb4": {
+  "build": "1414d8b3fe24f745ff1e7b73f3e1f84d85985256eb2894c8fccdda7c003bf7a3",
+  "manifest": "aroscapture.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "runs_on"
+  ],
+  "sha256": "00866afc906dc8251f872c13639fa4db72cd7ba0c1e5cd35bc691fada4426b67",
+  "size": 749531,
+  "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r3/AROSCapture-0.1.2-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "4398e1f29d8cd1d113a1935d753745a66e91b4c17fe6da3255b6486e52e7b52d": {
+  "build": "572dda2e63f98c738ceaca2cae8876815842b6e1553912e94441771afd6df067",
+  "manifest": "minislug.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "099be2178c946f769a1346d4f02e3f90a65a33e79165c1828d94978d613aec70",
+  "size": 8357508,
+  "url": "https://archives.arosworld.org/share/game/action/minislug.x86_64-aros-v11.zip"
+ },
+ "4540eb84300bda3efb3a00e7b24d365a260cdee129760df01560ae66a0e1c1e0": {
+  "build": "53c05b6fd663f8219ee50306ba09de8dfed2c85b425675319bcbfef43062e433",
+  "manifest": "keen4.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0dbb9c66e597c0451fca762421ba42a1352a509df996da17571f7bda16ff1f18",
+  "size": 2064705,
+  "url": "https://archives.arosworld.org/share/game/platform/keen4.x86_64-aros-v11.lha"
+ },
+ "459a8448a2d01d8a80e62e307ca6f64f00945c0d45077bf2d772cf2b0da258b8": {
+  "build": "99e83f9c16210ebb70bf5a96b310b05923475b25719af7df270a9b08de733e43",
+  "manifest": "dockbar.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "15a8ba8ca8d3f538946760abd00649dad37e06a22c02220da8f804c73a4894f7",
+  "size": 10345937,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r1/Dockbar-0.7.2-r1-aros-x86_64-abiv11-pc.zip"
+ },
+ "47483ab5822d0277ee8d07d1bbcf4f9b373797910886d23c7c6b8b4014deb8ec": {
+  "build": "148cb56046e693b9213f534bfd20b187491104fa475026822a3c6d2ace0829d8",
+  "manifest": "unshield.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "d8c755fec92b27ab675a8dab83e2eb1bb8749d529955d0d3410b94279a6b7225",
+  "size": 2287208,
+  "url": "https://archives.arosworld.org/share/utility/archive/unshield1.6.2.x86_64-aros-v11.zip"
+ },
+ "47498e5081b2f364b3e5f52e64c5b929f7b63551e97d90854ff144ca5fc6069f": {
+  "build": "976854f3101fde238c763b8a31157871220897ce47977a8ff6e6a75faf3c4d73",
+  "manifest": "breakhack.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "8f038366a39184a61443c2f1f0e6da70272b3c390b7f704294064f6fbf96cbad",
+  "size": 16058465,
+  "url": "https://archives.arosworld.org/share/game/roleplaying/breakhack.x86_64-aros-v11.zip"
+ },
+ "4841383f17d805751abcbc32ca93f9228f153d5493891ce8e0378d240a4eb344": {
+  "build": "41c393fe4b882e576f14cf03e2c206da27190ce3498fcdf09425235eeddaee6c",
+  "manifest": "micropolis.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "c46bbc14274af53fb4452f59081fbcf28f1ce5fffb534c06d169b0b1911cd124",
+  "size": 2593505,
+  "url": "https://github.com/tomaszstaniak/aros-micropolis/releases/download/v0.1.0-rc3/micropolis.x86_64-aros-v11.lha"
+ },
+ "4b67e44b60fc5993731fa14d453d1c534c90494308c3a964e4f4eb8998ccc07f": {
+  "build": "b58c9ca3b4a8ae5b86b301cbb707f2ec5294832238b0cdf654b6474cac8247a9",
+  "manifest": "sploiner.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "fcff93abca38c7277d81bcb4e108fa0f1789d3fe707905f081312da0a3dcd671",
+  "size": 63086,
+  "url": "https://archives.arosworld.org/share/utility/misc/sploiner.x86_64-aros-v11.zip"
+ },
+ "4c04b2dea03d290404472fc4ac26e5e46671ad6e636743e4953d598026ed7a45": {
+  "build": "eda2d3d5d2a2f979b2e04585486f013338f01067bb1202dc6082ec6933409253",
+  "manifest": "boy.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "79f7235a667d402a7393e559a841dc0735a68e41856cdf7808a236f1c82e670e",
+  "size": 6909377,
+  "url": "https://archives.arosworld.org/share/demo/scene/fit/boy.x86_64-aros-v11.zip"
+ },
+ "4d5832fc2e3e47356b3adfe9c03c25491f34ea0c343243431a0af47b3c0434f5": {
+  "build": "a8b0c583899fc82cf23cc1ce9b6712812bb6620cd7efb3fa7f57cd68fc2a0fde",
+  "manifest": "sokobangp2x.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "7357b8ad4e95ff4d9dafa86386588a85da617035429d350984e2b2a9840c8760",
+  "size": 7691108,
+  "url": "https://archives.arosworld.org/share/game/puzzle/sokobangp2x.x86_64-aros-v11.zip"
+ },
+ "4dc1590bc9739aef2a95169018bb9af32e21546838932b35aca536967c38448e": {
+  "build": "263fc83a4c5bc51d51e00feb61e010dd519557b07e53308be07b8f0575a6427c",
+  "manifest": "qlview.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "41501c28085f5faf710a132a5c926abe767dca16c65dc94b124b3bf38ab54e65",
+  "size": 267148,
+  "url": "https://archives.arosworld.org/share/graphics/viewer/qlview.x86_64-aros-v11.zip"
+ },
+ "5219b8d6c903d1c7141acbb86b87b3c120110a5d8c90fea582cb8ffc09a82d40": {
+  "build": "3439e8d1ba77b597d5cca668e7947eada7fcfb466d576c1723aca56038b57a27",
+  "manifest": "ccd2cue.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "c63e88c0a2aba462301a5e7ad2dcf2ff548ab199641216ec6ec00808f3e32c8a",
+  "size": 61095,
+  "url": "https://archives.arosworld.org/share/utility/filetool/ccd2cue-v01.x86_64-aros-v11.zip"
+ },
+ "530fd45b88b0efaaef766c8d974b2b8e2192b9ae592a47eff7137a54e1bfc2d3": {
+  "build": "d0eed99308948eed65a28ffc115ec8f58c8721fa68eab604cb7626cbd8e6bc5c",
+  "left_out": [
+   "ResCode/Source/rescode_68k"
+  ],
+  "manifest": "rescode.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "20390af4424f167727fc0765db0bf0cd96f581942272694e5e047fd8df799407",
+  "size": 89500,
+  "url": "https://archives.arosworld.org/share/utility/misc/rescode.x86_64-aros-v11.zip"
+ },
+ "531a90236bbe192436b821c4a465107900e5ef921828932fe4797ee931a7a368": {
+  "build": "09bb90e8ffac4ba0af9707335d1bc5e7ef2960c23c338f54eaa0db797f8881a3",
+  "manifest": "hocoslamfy.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "438173ee2ea27d765bef1e266cbe92aaf4261d54d40513fd8ce7034fda04e734",
+  "size": 1640158,
+  "url": "https://archives.arosworld.org/share/game/misc/hocoslamfy.x86_64-aros-v11.zip"
+ },
+ "53fb96937b8664f9899105452ca769b66a26956b01b5f885adf9a1df4ed8aff1": {
+  "build": "27c881f6d19c8ef7a6fd049e2ae7316edc6bed0210f33537f2fbd0eeb474bf8f",
+  "manifest": "dockbar.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "02f9b35be8f27f798108a95a34f1e3b7e384cafebdfbc2b32b9394e4ae81a27f",
+  "size": 10344922,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.0/Dockbar-0.7.0-aros-x86_64-abiv11-pc.zip"
+ },
+ "542259ca2766614feabf226c66367afe95ff83fc9531ae2e0b51f90d329f4ff9": {
+  "build": "44544360595431d73f4bcf57063c9a1d6d11a15004b4f62920317268d6a8a528",
+  "manifest": "openswos.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "685361609c74ca01032daeb8edbbd4e8c434741d567b346dbced6955a8ec4115",
+  "size": 18336681,
+  "url": "https://github.com/tomaszstaniak/aros-swos/releases/download/v0.1.0-rc3/openswos-0.1.0-rc3-x86_64-aros-v11.zip"
+ },
+ "546c0ed1ba838df36da2ebd9903b4dd69727643863583d3c426d1bd5e5606b6e": {
+  "build": "05c8eca43bf54ca54acf650d1f1b7393e215db38219c4343f415344f1bd8b8cf",
+  "manifest": "sdlpop.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "e841a0936330d7d4944bc10169fe4f9b7c2713cb4fe2757cc4d4c277a51ffe51",
+  "size": 1413476,
+  "url": "https://archives.arosworld.org/share/game/platform/sdlpop.x86_64-aros-v11.zip"
+ },
+ "568c19d2e2313e24d2c10e2899fa5abd4f8953872ca110c975a5178e39543b37": {
+  "build": "6a8cad89ca06b07775dfd002a5b8e209288480078a38bd6e0666678825a6f471",
+  "left_out": [
+   "ZGloom/gloom3/sfxs/Play16",
+   "ZGloom/massacre/stuf/GloomHack",
+   "ZGloom/massacre/stuf/g4.bak"
+  ],
+  "manifest": "zgloom.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "c6354316795d1ab981de937db5f8fa0bc156920cb5144f89acf9833407f1e942",
+  "size": 20849204,
+  "url": "https://archives.arosworld.org/share/game/fps/zgloom.x86_64-aros-v11.zip"
+ },
+ "570f8491aac870867eaf1e3156b1c1cb17d50e47e53b98efc81237d8c7ca4e31": {
+  "build": "dd30016a3960dac064333a98f51c271000fa8133a2406e8092c5768d856bdf31",
+  "manifest": "pkg-54321.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "9bc09cf868ca1f576a2d4ce6efef34ed58cd2c106cdea5fe4ad1dab24dc8acd2",
+  "size": 767258,
+  "url": "https://archives.arosworld.org/share/game/board/54321.x86_64-aros-v11.zip"
+ },
+ "58f155e43f637e5256d701ad5177c667dee5b5277fe5caced6e10b751211effb": {
+  "build": "c98565a5f09c7d9d11a7792713f573eda3e6eb5b874cbe5e890ec4e698b82d29",
+  "manifest": "super-haxagon.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "72eebefd0a02c1c28916b09a4c472de7334bdaa6707e52bb9951751f4e6bd576",
+  "size": 36448897,
+  "url": "https://archives.arosworld.org/share/game/action/super-haxagon.x86_64-aros-v11.zip"
+ },
+ "5a667a83a32a6a50bb59f2d1eaf71f6bf7610b5ab0ed2d287d640c3913ae3675": {
+  "build": "1f8be2c63ef3ec92064c5195f403002b80ea876a10c2df9d414890d84801bcea",
+  "manifest": "ft2clone.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "cbd330bb3b9a084f9ff068b1e0b2e8384873ce8cec61c9b71a244751ee160c70",
+  "size": 4090439,
+  "url": "https://archives.arosworld.org/share/audio/tracker/ft2clone.x86_64-aros-v11.zip"
+ },
+ "5abcbc0ade3a41bc088c9f0621552ffda1a79bec34f6a3337184f06cfbcc77e8": {
+  "build": "0549f028ab4fb6045723634d585a5c75debaba8dce12a69e69b03bbc0f8b28e6",
+  "manifest": "cabextract.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "64b46474e626ad51f77328921b5bff908f217166d95a07086c4e80b9f43988b1",
+  "size": 1244096,
+  "url": "https://archives.arosworld.org/share/utility/archive/cabextract1.11.x86_64-aros-v11.zip"
+ },
+ "5bcc772a2cc10d8e2ac8fb660cfc0acbf9ba498b7639060e87258c463bd1d9f9": {
+  "build": "df4347c1a3cc1ab7dcb575a5e7363c39d4d9e1b7acd58052cd38b24171d870ad",
+  "manifest": "tiltnroll.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5958ddfe6d0a9da13b2a6d3ce0d74c48bffacc65f7d12b47022f6808a688419e",
+  "size": 1609016,
+  "url": "https://archives.arosworld.org/share/game/action/tiltnroll.x86_64-aros-v11.zip"
+ },
+ "5c783c504ff2741a867b0d0f1b00ea70b55181068b8f02ccecf8209d852a9378": {
+  "build": "6adcef2c717f7f580f5d6dc8c69046649ee8046d822278f641a1c97ef18817cc",
+  "manifest": "metemp3.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "3db75f6b14f6090c4ac8617dd71b563e390733dc7d2c93b19f8c435e81169eb8",
+  "size": 682499,
+  "url": "https://archives.arosworld.org/share/audio/play/metemp3.x86_64-aros-v11.zip"
+ },
+ "5ce88365576ad5bdf33f4d67b3d823dc96061c806a338622b0d212cb0602af27": {
+  "build": "ba1e5dbacdff4327595146a96a24ef479f8bf30c6d7d4fdff4e3013279ec0785",
+  "manifest": "fastfetch.x86_64.v11.toml",
+  "sha256": "90c3b901ecd41009d6621e12a9c4919313b4d838e2bfc913365b015fb1676976",
+  "size": 953120,
+  "url": "https://github.com/tomaszstaniak/aros-fastfetch/releases/download/v2.70.0-r7/Fastfetch-2.70.0-r7-aros-x86_64-abiv11-pc.zip"
+ },
+ "5e3342dc9e8fef6dfafb09bf6e232d11e69b6b3ce6e9bba7ed28925dec9c9d5c": {
+  "build": "0e4c6a02ab79a73c98dd8eae11ead0402341b776175b2c466186d9ac0f66e592",
+  "manifest": "zunecalc.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "e730fdbb86aa4190f91d78bd9e26a3291ff42e42d0caab9bd2a8bf6ef18150d4",
+  "size": 44996,
+  "url": "https://archives.arosworld.org/share/office/misc/zunecalc.x86_64-aros-v11.zip"
+ },
+ "5eef48764bc5db3a014d17034e7877e922be52c53f95ff8d30e321968b4c590a": {
+  "build": "71b82838fd4f8446b0fdf3f3358905144c64f5357b11d215d5d1d9435373f6ca",
+  "manifest": "ledblur.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "31ee4e7f1ac8282b418a4ff2653fb1bea6d4723eec9242ab56a861e5daf1de16",
+  "size": 364186,
+  "url": "https://archives.arosworld.org/share/demo/scene/ledblur.x86_64-aros-v11.zip"
+ },
+ "5f2259981da2e64ac7e0208308d9070e3fb469f12b94e7ef7e2a9c8d6a05022b": {
+  "build": "e6aff7414b3f479dc53b30738980e1be5371d71c6141e809cd1e43003cb4fd9d",
+  "manifest": "pkg-7mezzoplus.x86_64.toml",
+  "not_carried": [
+   "does_not_run_on"
+  ],
+  "sha256": "5e16f2791feb497eb8e1065a7aef305bf827f493c126aa5fd1970ba4007d9d03",
+  "size": 664406,
+  "url": "https://archives.arosworld.org/share/game/card/7mezzoplus.x86_64-aros-v11.zip"
+ },
+ "629da7d196028b2c9d19d22e80017811e294438dd0b73201b251e01301e06567": {
+  "build": "c8530d4ea19848d707983da3cf1ed34be92d995a60a591260098cf33345f9f1e",
+  "manifest": "arca.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "555e6d06da00c403010861a163163a6eb215005c04283d083c0f5f6b6962caa0",
+  "size": 3648047,
+  "url": "https://github.com/tomaszstaniak/arca/releases/download/v0.1.1-r3/Arca-0.1.1-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "6aabee825ad218b8966335015770245b60ec01665632199de64d11abc15e29b5": {
+  "build": "6e6e4250712c277fb5c6442346c782f9a780dbcb74e32f150208c9c377a8598e",
+  "manifest": "hostile-takeover.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "4a6b575217972b4ea010f2b9a2f25cecbcd6143bddeaf90bad63e33df8478654",
+  "size": 9436754,
+  "url": "https://archives.arosworld.org/share/game/strategy/hostile-takeover.x86_64-aros-v11.zip"
+ },
+ "71a0d3453f73f604b2d5954dec19702fbc34844841b5cfe1a37400b215daeabf": {
+  "build": "6a08cee712e0f6633ac6ada3e79a5d3b767ddebbebeb9b6bb9b6e26acf75a725",
+  "manifest": "soliton.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "62c9b8a9713d80ffc303f1b1ca83625ae54faf452a45442d048a45ef87a9115e",
+  "size": 223945,
+  "url": "https://archives.arosworld.org/share/game/card/soliton.x86_64-aros-v11.zip"
+ },
+ "723ae17f726bd6474f01a9fc4e84541f026afb016609483e4a5a14a3fd50911d": {
+  "build": "f5eb80708a4687161cb4dbb8678f3b677b64e5be0f1e7d422bf8f50f53682026",
+  "manifest": "aroscapture.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "runs_on"
+  ],
+  "sha256": "ee82ec7dd729412d62b63128cbfc7bd9a1b5c153c13670a609e8defa834ba946",
+  "size": 726210,
+  "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r2/AROSCapture-0.1.2-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "7283cdce4422879a43906e0aac9c984dc0b94cf12df4869e215ee9221471ae94": {
+  "build": "6902be90a6c61eaba3d98ebd762b87f55c4ac82361fbcf933e8e4f050077c638",
+  "manifest": "unlzx.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "bc68cc880afd5f1044870a026cfb19dee98a2451a01812b7c0eef413df5b49b0",
+  "size": 61106,
+  "url": "https://archives.arosworld.org/share/utility/archive/unlzx.x86_64-aros-v11.zip"
+ },
+ "75fda2c1455421140777327ffbe66221cdfcfe76436a59d5905c9c1880caa6f8": {
+  "build": "7ff0c969f1770c0bf1c3321c404bd9eae5e1159c5c05ff3d360551fee777d9c1",
+  "manifest": "demac.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "304c4f49fb68c04592a9863c2c68d56cff605576fe80342a660c71343e907d01",
+  "size": 110298,
+  "url": "https://archives.arosworld.org/share/audio/misc/demac.x86_64-aros-v11.zip"
+ },
+ "764a61bd277f0d014052d1ee395837e6e12df55d6b710f6abb1ef0867403a7b5": {
+  "build": "74b497d423f37e29c11e2b126bf224366a87c0ce2e40f4c2ada7ebe59ddbc0a3",
+  "manifest": "alac.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "053dc81ec9f81719900db1ed943f3559c67594b6d9c923f3e9e51f145536ebb3",
+  "size": 73149,
+  "url": "https://archives.arosworld.org/share/audio/misc/alac.x86_64-aros-v11.zip"
+ },
+ "771f4a2ddf3c9df55ad455f9fa15ab3f8c2b80f2be129a4e84fbf861f5c353a2": {
+  "build": "2ed7771d07d382388b4655dd8b4d996b349fa8695b28503bc5a15a8befda1da9",
+  "manifest": "daysleeper.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "3706787f3e4c338f8cb96fa3e0f2cc49c709e7f905bb74cb26809fe8e245a27a",
+  "size": 125256,
+  "url": "https://archives.arosworld.org/share/utility/text/misc/daysleeper-v0.9r2.x86_64-aros-v11.zip"
+ },
+ "7a8c688ee598325c81a7c4d468f619307f50a7265201289261cec2ffc32fdc99": {
+  "build": "aad6fbd08d4a7b81a527f81df50da9619d24d1f2e5f32341b89e2c790cd5fd60",
+  "manifest": "lbreakouthd.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "9c65456190109728f1be08c73312222eb7355e2369ee35a2346e70cf36c2c58c",
+  "size": 7682130,
+  "url": "https://archives.arosworld.org/share/game/misc/lbreakouthd.x86_64-aros-v11.zip"
+ },
+ "7b7d2c4b27d2e2bb54e2b1bc26af01c0303b4edba7dfa885564c6261c5bb7647": {
+  "build": "72335e13b0315dd969306202933e86c66e2127cf4e0b3fe917fccb90f091d84e",
+  "manifest": "iconmake.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "a0c5581412225f711fd8c2164867a4e49ec16a65c049592ee9537a3cf8441bb3",
+  "size": 59623,
+  "url": "https://archives.arosworld.org/share/utility/misc/iconmake.x86_64-aros-v11.zip"
+ },
+ "7be2c014c8eab6b8107f123655b55732056c8c3e5cdc718c0a69322cb1f78aee": {
+  "build": "0f56354344938eb8717216f048db9848624f4d1876387a85377f9d8a93abf964",
+  "manifest": "stercus.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "b0885dc09a7c3a0658afde9c12b6a79cbc4599af3b1aaa7d49555a3a680e479d",
+  "size": 2364819,
+  "url": "https://archives.arosworld.org/share/demo/scene/fit/stercus.x86_64-aros-v11.zip"
+ },
+ "7dc972a4fb29ff665bbbf804d6fb81693676f2d7fd28f2f606f51eec0068b5e2": {
+  "build": "d395d11afc39726604801afabd9a8d3f2c686a68b65d975ea557d50160589082",
+  "manifest": "giddy3.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "796bcf1a1d84dc30433ace1b81d81dcf7b02a810ed4f3013b6394e98cb879bbf",
+  "size": 3693964,
+  "url": "https://archives.arosworld.org/share/game/platform/giddy3.x86_64-aros-v11.zip"
+ },
+ "7dea046b151789900878ead1ddf9b6bd426ddb6cb6f65b65760513aed6439204": {
+  "build": "bd7a5289c2ea5dc0d0c63b4b26239c192689e80c13dbcb3d8eb859a3d8a20b82",
+  "manifest": "gnurobbo.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "27dae2c7cad34ee6c2d11aca81f8d647b1810b2fa9b5246fb98a09e567a7dfd2",
+  "size": 3389410,
+  "url": "https://archives.arosworld.org/share/game/puzzle/gnurobbo.x86_64-aros-v11.zip"
+ },
+ "7deef7bb38733efef9385770dd591a286d7bda70e2725bd7e5675dd6f8b216ea": {
+  "build": "259241404347c6e0de5ccd145eee0849b8eb9ec826f382be78e3a0644c0b5cb4",
+  "manifest": "unrar.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0c6e0eca2aca95cfb76e8008429d73ff476c667bc89a34f9c693c5918cfb5896",
+  "size": 3291979,
+  "url": "https://archives.arosworld.org/share/utility/archive/unrar-v6.11.x86_64-aros-v11.zip"
+ },
+ "7f32c3117272e05079d922fc5d9c2d7bfd6dbc8f9819e6a83a9c925b47f55486": {
+  "build": "37ff03a1453ce177dc1b59de97df2665a0e978489975d9339ca464202a1cb250",
+  "manifest": "flx_play.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "d0797367f580d1b66f627e2217285485de764c8962a36227e3b35ada32e90fb2",
+  "size": 75602,
+  "url": "https://archives.arosworld.org/share/video/play/flx_play.x86_64-aros-v11.zip.zip"
+ },
+ "8215045463403c794f340bd12a1ce52b35e55d2f6f91421295a88c9dc4d08295": {
+  "build": "ff7b7830cdde356e2de74f6829c6e9786e460ee685834a2fd39138145682a135",
+  "manifest": "badapple.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "ce74a0ebeebf40309cd2ada821dd4a746dcf671e081cd37a0fd2a6ffdbb2d26f",
+  "size": 2653398,
+  "url": "https://archives.arosworld.org/share/demo/misc/badapple.x86_64-aros-v11.zip"
+ },
+ "83b151501339588cd02e6903f158b32c4be29155d0ce422e32870d31753425d1": {
+  "build": "9246c87ae8409d7dee7ae2370ed9cc876fea1483bd4148597bb5392d81f439f6",
+  "manifest": "boxer.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "319586598fc9b48d631084cbd27009493b015ac05290ce6eb3d2ea4240985bca",
+  "size": 14267998,
+  "url": "https://github.com/tomaszstaniak/aros-boxerapp/releases/download/v0.2.0-preview1/Boxer-0.2.0-preview1-aros-x86_64-abiv11-pc.zip"
+ },
+ "84fc6aaaf8593823f1e2e8d964f03600c6c66ebed4ad14ded37f7996f7bafe1e": {
+  "build": "4b8edc254bdd1181c4cc327ae8b0be881894c47a11f6301dd301d51c5bd4359e",
+  "manifest": "fallout.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "6b403b59367c96ae8197134b89ebe90a8de48b84d042c181dc469669a3b8c261",
+  "size": 1230066,
+  "url": "https://archives.arosworld.org/share/game/roleplaying/fallout.x86_64-aros-v11.zip"
+ },
+ "887778633a9fffce3f7572c0ea6be1a4596999a3216516478877f8721873f076": {
+  "build": "e3534fe704c5bea2fb543067218969f203ce034c33c4974f956677a9fb81c0dc",
+  "manifest": "rtf-riddle.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "ad9f2cf132615957e82064e9dd4f9062c6e3f3e7feab836cca70a5882b43816f",
+  "size": 166679,
+  "url": "https://archives.arosworld.org/share/utility/text/convert/rtf-riddle-v3.97b.x86_64-aros-v11.zip"
+ },
+ "891c7fecff99bf9ba3536a3dd129d354d9301470ccb78642ed2c51e6e27ec26b": {
+  "build": "95ed9a61ec820427dae194ccb84cfbbb8a2c37b7d238f9239e9a719ffe25d5e9",
+  "manifest": "finder.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "f5b4630a33b799c31976b9305d67cd30c5b8d53a66869359724aa0893cdf9146",
+  "size": 63513,
+  "url": "https://archives.arosworld.org/share/utility/filetool/finder-v3.1.x86_64-aros-v11.zip"
+ },
+ "8a638a7e2d06713e7cf5fef1729535d81016eeedb708baadfe7c43e4c80acdcb": {
+  "build": "012bfa1daa0e4ff67f33c861fdef0c2fe0ac74307f4071394f43197a89f4cf4f",
+  "manifest": "cadcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "220ec1b1efe5950c6ae6a4b244c3f01a7d259be129e87e4da8c21a49592523ca",
+  "size": 43241345,
+  "url": "https://github.com/tomaszstaniak/aros-cadcraft/releases/download/v0.20.1-r3/CADCraft-0.20.1-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "8a957434d870709a7dade6397de826f1e2197c65f5bf1d8ba9f80e90bdb00daf": {
+  "build": "8954f0586f40dca813bf61971db08541b53e622e4b5dcef0e6f9602592b4dc8f",
+  "manifest": "isotools-gui.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "ac95316427a414631248892d5adcc65461f4a9eb7ce706e8d4426a0a430de891",
+  "size": 210116,
+  "url": "https://archives.arosworld.org/share/utility/isotools-gui.x86_64-aros-v11.zip"
+ },
+ "8b671936b8cb573cc1ccab9fdcca4c4be036f6c2299a3af0fce8807ed8912223": {
+  "build": "d1adbf93255acac764a2b61cd49dff2b0dd20722c8ea5a8202f780689fe0758e",
+  "manifest": "pekkakana2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "e88a34720d2367f2a42ccb8b7925ea5c517abc93f7b77a103b8dfa6231bfe648",
+  "size": 14093424,
+  "url": "https://archives.arosworld.org/share/game/platform/pekkakana2.x86_64-aros-v11.zip"
+ },
+ "8ddb3a40a7488e3f2b41e26922030ece578b5194c490d72534dd429d31441745": {
+  "build": "9490d7da23a9805ef973bfab23182379ec0f8842470bc37e1e084f15f6e97555",
+  "manifest": "devilutionx.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "42857cc17063b5f0b8b96b8ec4eb894f3b5d5eab1f59cd9bddd4dd8d058198ee",
+  "size": 8409190,
+  "url": "https://archives.arosworld.org/share/game/roleplaying/devilutionx.x86_64-aros-v11.zip"
+ },
+ "8ef62b1ebcd56f306e130f5b8190f4a5166f53788d4404b3420dc905b44c4e7b": {
+  "build": "b4d8e41012567ec796f77c429e92615c37b6793d4d6d626266782f0d68d5b397",
+  "manifest": "untarka.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "e0f549940adcce5e1fda06ae8f679c0d62f9253a6ed2d199f9703927aff3cfa8",
+  "size": 64136,
+  "url": "https://archives.arosworld.org/share/utility/archive/untarka.x86_64-aros-v11.zip"
+ },
+ "8fbdd497b30345a848b3aae7b9e731e178df2ca26ff870cb59dce0af8f78f777": {
+  "build": "48c982e034065ba2312360828f329f4ee1f6558f47d08b667d38f13975600ccb",
+  "manifest": "ominostage.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "2178545481da5c30adca694ff6aef57e9eb391be1e674455cd6d723e8ddc01de",
+  "size": 1647803,
+  "url": "https://archives.arosworld.org/share/game/platform/ominostage.x86_64-aros-v11.zip"
+ },
+ "908579f2ff5b309d31a9af90434638a88fae9667541ce81596427d99b6e816ca": {
+  "build": "567de4d6843c1a6324d42ccdce2713bba429cd6f865ab461b8b65819b49b53c3",
+  "manifest": "wordcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "b0d3c9a7b646eae56e666c794a3616f8144cc864f6470ff0368369245898ed06",
+  "size": 58649970,
+  "url": "https://github.com/tomaszstaniak/aros-wordcraft/releases/download/v0.18.1-r2/WordCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "9164a3670c9fd6c83c37773e0f0323e182e039b11906c0abc542dbf928577a55": {
+  "build": "8a707a2b2270862b20c518d2c5728c30e139c9cfba7041941a66f5e0b772e637",
+  "manifest": "burntime.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "does_not_run_on"
+  ],
+  "sha256": "19f38044a940ee78b878419b2214975550f91cdde37c03a439d62c72b07f16be",
+  "size": 3493415,
+  "url": "https://github.com/tomaszstaniak/aros-burntime/releases/download/v1.3-aros1/Burntime-1.3-aros1-aros-x86_64-abiv11-pc.apkg.zip"
+ },
+ "922e7e689d9e0d1c8aa8a60b4cf8d5b9d7510229d159719c69de8f50c31113c8": {
+  "build": "989986c41f302c224ded658db12a728d17424c563f374018a1ba4ff9ca5b5c6a",
+  "manifest": "untangle.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0c97bbf1b4aceb4eea66a91a6e94f00e2cffbc7318c652f334a367eefcc053dc",
+  "size": 60526,
+  "url": "https://archives.arosworld.org/share/game/puzzle/untangle.x86_64-aros-v11.zip"
+ },
+ "9316260b9c9f03b0f7edab0e0290e95e12f8be792843479443bff6e6f7c8515f": {
+  "build": "09eb1a8bab9dc15913516aadb5f31794e1a645a1a3cbfa511918049bb0c8d452",
+  "manifest": "sdllopan.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5291f44af0f38d43c8bc357d1e23a3ab68da6f14ab1a9ee1974b6324a968fd39",
+  "size": 490689,
+  "url": "https://archives.arosworld.org/share/game/board/sdllopan.x86_64-aros-v11.zip"
+ },
+ "93da03a8c1409d38dcffebafe5c36c340e177d557de1c3a95c9a71a81e5fb57b": {
+  "build": "de1d850d4ab828e7813a73902e92c23d61b912ecd16e99527a5088bc3bd68ca4",
+  "manifest": "eza.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "f2bdaed3cfbdf0b8625836f8660fbee65b2c24884445b8f74a7d0185daae26da",
+  "size": 8367137,
+  "url": "https://github.com/tomaszstaniak/aros-eza/releases/download/v0.23.5-r4/Eza-0.23.5-r4-aros-x86_64-abiv11-pc.zip"
+ },
+ "95299f15cc266e3aa339dc9a649c177a055289d133a0794be48134061e2c799d": {
+  "build": "e062934560ab636196168645a8558180eb163a6f4839809f98c0f49b0732d78d",
+  "manifest": "ominoarcade.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "db7168e08678059438af8a757d9320e76865659d2ca480e52fa9c873a5dbc24e",
+  "size": 2507512,
+  "url": "https://archives.arosworld.org/share/game/platform/ominoarcade.x86_64-aros-v11.zip"
+ },
+ "a02bc03a92fe01de26862b446b3227fb267ff040017a2da2906f39c5fc35c62d": {
+  "build": "0e0f7e0bd014ea8bf1dfe833edebd2639a3abab63fdda3ff050972b1fa22e234",
+  "manifest": "jumpstart.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "986a57c26800199e01f28fd2aad90f53a2b3611ad652ab89e9f85b5b13b074a4",
+  "size": 2933892,
+  "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0-r2/Jumpstart-0.10.0-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "a584d5380c4e514067a9daf6b5374b7d8dd6015478011097798dcc150e69cb81": {
+  "build": "00231b27d7df95c9d4d1328042618a469516aac08a045a4b7c67b17349433a12",
+  "manifest": "photocraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "5bf32a4b7c8dd89e5a78c975b78dbed464e9b6d1577e5920b2db559c5c3730f6",
+  "size": 73166726,
+  "url": "https://github.com/tomaszstaniak/aros-photocraft/releases/download/v0.23.1-r2/PhotoCraft-0.23.1-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "a8b258e31a7d3b572a90a4abced980ec040c562da89de9718f14055a16b89a76": {
+  "build": "14e486975d1dcf1fa4344429acb42bd9839a757b74667cd078a127ed9672bb15",
+  "manifest": "dosbox.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5c48877a4722bee53dabd6e727c5bb8e7ebc2c394e9461034528328394c36a1c",
+  "size": 4512101,
+  "url": "https://archives.arosworld.org/share/emulation/computer/dosbox.x86_64-aros-v11.zip"
+ },
+ "aa3d7cf77fb70d6d4e5d10d0f8cdbebc74ac6d7d3a75472124ce932c05d934f8": {
+  "build": "af29815ee0f008240b0234b80f85315cb52b381b762aa16183528f473b1edd7a",
+  "manifest": "hivelyreplay.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "b7f06bcaf1db17665fcb125b1de0f2d13f57e40858f28f2583da1c6d718d117a",
+  "size": 90714,
+  "url": "https://archives.arosworld.org/share/audio/play/hivelyreplay.x86_64-aros-v11.zip"
+ },
+ "aaeccbd6a93e3eab4b8fe8eee1e12359fd9b7946a06cdd3811f3a7486c510d59": {
+  "build": "b7ce8abc591738a5d71e478ef00cc63cb7efbe3fb3c3a20b463c3afccebd539c",
+  "manifest": "prboom-plus.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "97c135f98a8fbc82b02101a629ae6eb75212bf25e02d8bc01da90219a81ea49d",
+  "size": 4110698,
+  "url": "https://archives.arosworld.org/share/game/fps/prboom-plus.x86_64-aros-v11.zip"
+ },
+ "ac286a16cbae002e801601a56246191b1f7e381d447e3dcd370bad26f11c5cf1": {
+  "build": "8ff7d84f948bcf97c1716dbae0ff2f3640cf27f2bc169915037bd212fab38ca3",
+  "manifest": "pdfcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "ac02d0742115a7d0c1aa98e2c2b975d8174658f731cbc4624a0dfabf8cc13363",
+  "size": 64590819,
+  "url": "https://github.com/tomaszstaniak/aros-pdfcraft/releases/download/v0.22.0-r2/PdfCraft-0.22.0-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "ac2fc260f882a72187e49fb83cf17370e221ddca018a867f8aeae9dfd95bcb32": {
+  "build": "79ac5060d2b2efd9ca53f5147f79adbc867d30ce433fa41906563f415496b500",
+  "left_out": [
+   "Potrace/mkbitmap"
+  ],
+  "manifest": "potrace.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "2c6bac0fe4b8d84ab64e6558b6d8abe758b6911e3ebda5278df18f349f7923bb",
+  "size": 1173531,
+  "url": "https://archives.arosworld.org/share/graphics/convert/potrace.x86_64-aros-v11.zip"
+ },
+ "adc86ec3c3833d3a5f916aff83b2e629f67ee9e3b4019caf7ed987258245d6a4": {
+  "build": "5fe4643a76fa9914d7ce4a86f4e9c6b8765eddf28564721e9e992374101e1bd3",
+  "manifest": "mplayer.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "ddc7ebd07d7b5ca3f31a0d0d52df1683f06f7fb985369fec328cc219b1bf7dfc",
+  "size": 9182048,
+  "url": "https://archives.arosworld.org/share/video/play/mplayer-1.0-v6.x86_64-aros-v11.zip"
+ },
+ "ae14b2d960e11f3bc1b1ba39bbba26d0157d61b9533f66b0c82ac33e12c83697": {
+  "build": "6f8c16c9d729116b9d5b8caeda91628f16c358bea18eab926536e61b2c9331d5",
+  "manifest": "protrekkr.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0afb82a286d2104510be6e1856ce68e4d0bdb5b264eed7f6188561c9d4ae719e",
+  "size": 13261598,
+  "url": "https://archives.arosworld.org/share/audio/edit/protrekkr.x86_64-aros-v11.zip"
+ },
+ "aed0cbaf8fc5bf637291e55e9c74f55361eef23d08f005ce7a1ef82063f2e694": {
+  "build": "cc7783a5e01d4e063cf5737fdd02aef06425f8594c82b7a8b9d0c69e4826cd61",
+  "manifest": "limpet.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "55adb7c21c312aff83384e559f97118822aa9852a3f21b0ec4e3aeee79c50622",
+  "size": 7582125,
+  "url": "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-x86_64-abiv11-pc.zip"
+ },
+ "b24b5c175f457552234c2fe043563428de541de488b225f9199a6d87806bd197": {
+  "build": "f9b4688a41167efdd158fdb5dc8217a0551512690a69b5e6841fb81433179be5",
+  "manifest": "isomaker-gui.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "195690d728f9fc2658a514087be5a8272912fce058732a4ef33441ef1f0e713e",
+  "size": 276822,
+  "url": "https://archives.arosworld.org/share/utility/isomaker-gui.x86_64-aros-v11.zip"
+ },
+ "b434c91e9a2a17b3b36834279736b6e72a32841c739020993c28510ffff46162": {
+  "build": "9143fb508b045ee081c3123b12f31957c727b9bf0b6d4f4a426114b1a335e311",
+  "manifest": "grafx2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "2587bc80ca648963c2fbe4826cbd9f7c9119cb3845adf4cc8491cb8f365c3d00",
+  "size": 4213786,
+  "url": "https://github.com/tomaszstaniak/aros-grafx2/releases/download/v2.9-r5/GrafX2-2.9-r5.x86_64-aros-v11.lha"
+ },
+ "b4b60b0445c8d38ddcbc477081b235755330c84e699a557f7821c23692144063": {
+  "build": "075645de65a5f80bdfeb9cf263f6a3bc2d309942498a37b78577ec8439456110",
+  "manifest": "arrakis.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "c444c127bfbeb98868a594eafa412355ce1b699c3c4728539a0514a2fa54b8fb",
+  "size": 3475491,
+  "url": "https://archives.arosworld.org/share/demo/scene/arrakis.x86_64-aros-v11.zip"
+ },
+ "b89d57fa25e7e27b7f36c27657ed8a0121b21a92df770b924a9c8eee2bc700f6": {
+  "build": "7d3bba16e0ecc44c71f9c8c25992eaa229e6fcc95c170760509b7676364ed97b",
+  "manifest": "pkg-7zdec.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "627118333924e9b350acc5e73f93dfaa4bf0d8d04eca4aac5cc3628575d8608f",
+  "size": 253465,
+  "url": "https://archives.arosworld.org/share/utility/archive/7zdec.x86_64-aros-v11.zip"
+ },
+ "bb49823bbe901d06299c0b596d63c5c2bb458477370740cf6b7254334670b860": {
+  "build": "040df71e1902bfa7f8cb11949ef0f07fc9960c8f5e91f806b9a368c4a2a1967a",
+  "manifest": "tbftss.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "68cbeb3901094f2a3cf21a33de20064cc546b9e74d1283004a5091fe8bc24464",
+  "size": 47940255,
+  "url": "https://archives.arosworld.org/share/game/action/tbftss.x86_64-aros-v11.zip"
+ },
+ "bfb99f821a6aea1cc0f50caaad69c5ec0b2704274b3b73d1204afdfa2957267d": {
+  "build": "e955f117aaadb1aae9a0a618fcd0b90e1eaf3f0cab1733e3bffd7f8b40018305",
+  "manifest": "libresprite.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "556d5574d56bfb9e31b5dd92dcd3a9cc6791848ae0f389c40e127fb5afdae159",
+  "size": 19787705,
+  "url": "https://github.com/tomaszstaniak/aros-libresprite/releases/download/v1.3.99.20261114-aros5/libresprite-1.3.99.20261114-aros5-aros-x86_64-abiv11-pc.zip"
+ },
+ "c084fee61974684eb129ee9f5a352e3f0168bb1b133c4a1ea942a918c07c0db8": {
+  "build": "6b9264180a87bd28ac657f618aebe1789466b418ef30d0cb77ee94115c5b00e0",
+  "manifest": "deckcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "9daebc7fe34c12b5a340ec78e957e4b4172a2625358281c459d9aeb2750c93a6",
+  "size": 56598388,
+  "url": "https://github.com/tomaszstaniak/aros-deckcraft/releases/download/v0.18.1-r2/DeckCraft-0.18.1-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "c1426e6ff2ea899c287f0fce915e30cd2a7fae77c41ab5fe98e2848b8607c79d": {
+  "build": "85868eaedec615c16aa639ad0bff93a63f0a56ef457925c29a9c70e7ca44d4b2",
+  "manifest": "stratagus.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "52a7f98fc9e8de2d3c54e6dfb113f9da972617c9362bf8aa960be71fa29ed201",
+  "size": 5849826,
+  "url": "https://archives.arosworld.org/share/game/strategy/stratagus.x86_64-aros-v11.zip"
+ },
+ "c90f3c40dbd2826392f0af032ebd6db7b38bce8de7e62ae4b98d7b96e773fc25": {
+  "build": "7bb5f415d099515b07963fcb9efe244e94dc7c8601948895abd488ae76296a24",
+  "left_out": [
+   "SkandalfoClock/Catalogs/catal\u00e1\u00abskandalfoclock.catalog"
+  ],
+  "manifest": "skandalfoclock.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "d687ccb1d86163e866d1338b404c836dfc6544a01e1f7d3e33bb17ca2f35559b",
+  "size": 177395,
+  "url": "https://archives.arosworld.org/share/utility/workbench/skandalfoclock.x86_64-aros-v11.zip"
+ },
+ "cdb9559e2994875f556c691cd0f8e4c708f668c0d5264e536a1cbb97d3a18768": {
+  "build": "ae63de94176ea64f8b8d852550094a2236a263a5da88fe665f0f82ef99aa41e4",
+  "manifest": "fallout2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "271389bf92a5e8902bbf464810e00a02521b7ebe648f969ea8dc4049694c76e0",
+  "size": 2003597,
+  "url": "https://archives.arosworld.org/share/game/roleplaying/fallout2.x86_64-aros-v11.zip"
+ },
+ "ce72140eb0e9993fa84b0ef406db0d5b75182d7762214f1ac834f4040b8a012a": {
+  "build": "fb1c7378188efce8c5b6d0d0a7894664a08f8d49f095dca8acb283c589da8fd5",
+  "manifest": "nano.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "a152ccaae2fb6d53bb5fd04fa0f7bef56eb3e683f732775d12ecfd188e440ee7",
+  "size": 3900507,
+  "url": "https://archives.arosworld.org/share/demo/scene/nano.x86_64-aros-v11.zip"
+ },
+ "cffe563dd93338855082946b849a5bd2efb3244e119e622fa611d474b34a3885": {
+  "build": "068cf0d33af5158caa6bc19e233eacbbd4fb8107cae035494f1402eca459c403",
+  "manifest": "jumpstart.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "c3d42ddf6cb6f8306512a4bdac40b6960b4d1563c682169bb45fdd15df26b04f",
+  "size": 2926958,
+  "url": "https://github.com/tomaszstaniak/aros-launcher/releases/download/v0.10.0/Jumpstart-0.10.0-aros-x86_64-abiv11-pc.zip"
+ },
+ "d2fca8bc00e011b7831eb254af4b2b5ba7d653c3979b6fa749f83fb54ebb3452": {
+  "build": "7fa869dda6f639e1f978e0131e0824807601b6852368d7b297a8327f83aadc0e",
+  "manifest": "tinytris.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "55a2f9de5486a8db4f445b2901d44775baa3d193cdd694262377861f5e5f62c8",
+  "size": 2533852,
+  "url": "https://archives.arosworld.org/share/game/puzzle/tinytris.x86_64-aros-v11.zip"
+ },
+ "d5cdc57b3819a9c3a673aeac1c760ea2417c18c8f4fb97dcfd0ea6d6c6d77578": {
+  "build": "776f83134240c1b792c6199c0434a2b36db1c775a1f58c45bfbad5bab17459ba",
+  "left_out": [
+   "Alien Breed HD/data/pal/ShadePal.aminc"
+  ],
+  "manifest": "ab3dhd.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "067e3bbc32de0407cd5c9dfe96ae688c526a7fc54ec80e54373704baa3a40bc5",
+  "size": 2298925,
+  "url": "https://archives.arosworld.org/share/game/fps/ab3dhd.x86_64-aros-v11.zip"
+ },
+ "d78331824ad5c9e496c3b669e8db65f17aaaeab8b70fc6e1463b882338d14483": {
+  "build": "c1db55c4fbcec82bea9e7da6dcbc40373265a2f8717890bd2230f5b5b6bd09c8",
+  "manifest": "residualvm.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "bffb6ddc9a784509ad0fb3f89aca745bf81ab60a9e9dbcc532d7d9413c921e9b",
+  "size": 4588171,
+  "url": "https://archives.arosworld.org/share/emulation/misc/residualvm-0.3.1-1.x86_64-aros-v11.zip"
+ },
+ "daeb4bdf9ab6c1bbdc9de379e2b1c3ba22d24f0d20f95a3e9ade2e380f144de2": {
+  "build": "b2a5f2da12b39abda9fbf07f7f151d03e42d7caf106f481732c8bd5759331cd0",
+  "manifest": "dirtree.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "0776eb0ad5dd0e05757da2860aca3131d5fd06ca22b27c0b0506e7e2d3b4be3b",
+  "size": 50125,
+  "url": "https://archives.arosworld.org/share/utility/misc/dirtree.x86_64-aros-v11.zip"
+ },
+ "db094a140b9ff8fc5e82205ffc0e2b3d0fd2d45eb11c40ab86f191e46ba2b1fb": {
+  "build": "ca7cdbc9a955e029b61e7f4986eba4190c1fb76dbb530d8e88d72fe62559a824",
+  "manifest": "tinysid.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "d9279a7b540f5c43d45c1fa540bd0455755a3bfbb3214d11e040770bc1e9d996",
+  "size": 67846,
+  "url": "https://archives.arosworld.org/share/audio/play/tinysid.x86_64-aros-v11.zip"
+ },
+ "dc2f095c343d87351ba88c100103a54573f6ec224c02ff9a154c37c8e942f82a": {
+  "build": "f35530355f28568f93a9c4374e6a88bbed545bd99e195054d68708fc6255bd11",
+  "manifest": "aroscapture.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "runs_on"
+  ],
+  "sha256": "7d18b2900bd6624fca057486567f952e94058e4796a04a7d49566f80ca65c02c",
+  "size": 709071,
+  "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.1/AROSCapture-0.1.1-aros-x86_64-abiv11-pc.zip"
+ },
+ "e035355750eb5a44ef8f186a73ca88c29b3ad059ebf31b5e40452da87cb58a92": {
+  "build": "5a87d05f351c2d654337c3a946bac57ecddefc737753403aaf1e99bb39f02771",
+  "manifest": "sfsobject.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "c1b19e5dc89c35dbc7ab9f7552f2586c63390366b180a015f5142a385baeb2bb",
+  "size": 79038,
+  "url": "https://archives.arosworld.org/share/utility/misc/sfsobject.x86_64-aros-v11.zip"
+ },
+ "e1003c0901c91d4b7a4d13a2aaceddd5553ac78ebd4fb5f8feb808384c5c489c": {
+  "build": "f7b3f40064cb77a17f46d4ee274404bf804cf6a141ecd909c6f4939751cade19",
+  "manifest": "arca.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "4e6c26675694235063d0fdc327b3b9b3700d021b5a0829b88347f25e3dc74fa0",
+  "size": 3626626,
+  "url": "https://github.com/tomaszstaniak/arca/releases/download/v0.1.1-r2/Arca-0.1.1-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "e10c8fe531f20288a8f81fe00ac9b6f071aeefdefbdf955bfabb1529d8889844": {
+  "build": "1b89d19bd13a5420111462b40d955d6600e22d81460e34717c7d6b6f327191a4",
+  "manifest": "pragtical.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "e03d56ea8a1db1b5a6a9ecd8faf200ac3988859642cdc0adb2ceef842d272833",
+  "size": 4567555,
+  "url": "https://github.com/tomaszstaniak/aros-pragtical/releases/download/v3.16.0-r1/Pragtical-3.16.0-r1-aros-x86_64-abiv11-pc.zip"
+ },
+ "e589fa4bebd391d7de2d813598b494e7fc2e2079b3178f9064047cb4c04827fc": {
+  "build": "f5d48004f9ced14f3a0e544a8e7cfb59ab4b41eba0f25ef4476aca652afab29c",
+  "manifest": "demoeffects.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "dab8b219c28a5ae0aab336a130d34059b002bf5f59fc40b1463adc24db966549",
+  "size": 4469454,
+  "url": "https://archives.arosworld.org/share/demo/misc/demoeffects.x86_64-aros-v11.zip"
+ },
+ "e8351c990c44ce404aedaea62da248bf1d33cdf9bb8ff2f127922d7df3fdb7e0": {
+  "build": "3bb6e8232dd3f54e9e9e2fd3640dbe2b7a1e96f693f0be92d36d09cd616cec60",
+  "manifest": "fheroes2.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "b647a6be58c11c271ea70dc508dcdcd0c6ccde4991fbabcf0bc7eee2c732b972",
+  "size": 16660558,
+  "url": "https://archives.arosworld.org/share/game/strategy/fheroes2.x86_64-aros-v11.zip"
+ },
+ "ec819a673e2e48fb74e54a736d35635f08dccdd42bfb1afa8d8644b28cb56f9a": {
+  "build": "da01f06490f75e259232493b028963a6d1977f04357380e12610a6eef2ea9f10",
+  "manifest": "gmore.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "65ecebd838705d29ffdb05dbd4727aa8e9c8f49342923a73e30d60acb6427131",
+  "size": 35787,
+  "url": "https://archives.arosworld.org/share/utility/text/gmore.x86_64-aros-v11.zip"
+ },
+ "ef810125939502961448a7ec69e58cb00b8e797705547ac261001cdde754a13e": {
+  "build": "64999bb4332e75802b7ee649a2cc7c7a37e4498551899bf60876074d71d5ff30",
+  "manifest": "zaphod.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "603e292457c3439f32709380bdd1d9c72b06536d013eebc01541a0bf0fa75448",
+  "size": 218782,
+  "url": "https://archives.arosworld.org/share/development/edit/zaphod-v1.3-.x86_64-aros-v11.zip"
+ },
+ "f17548f8ae11cfb66d1212feca6d3d926ad55923547f841e34c7e8fc3556159b": {
+  "build": "2cbcd8e2e1517147e0606d86d5e02d0a7042d0fd72ac669cf67694c413448022",
+  "manifest": "dockbar.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes",
+   "installs_on",
+   "runs_on"
+  ],
+  "sha256": "4eea485658335a38941990749848662d30eec462fcfbaa7fdccdc22d4a8c4968",
+  "size": 10383586,
+  "url": "https://github.com/tomaszstaniak/aros-dockbar/releases/download/v0.7.2-r3/Dockbar-0.7.2-r3-aros-x86_64-abiv11-pc.zip"
+ },
+ "f4cef9483787a848c6bcc0bf92503cbbe75d0a0a23861170038bb88c5e840e0f": {
+  "build": "8725d7a8594e0b085b625116bb74ef0f72bc415aa8322f77f22d85b137ff3f23",
+  "manifest": "lightcraft.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "fb28806d366169a50c34944dde836206ca20b7564b78693257420dc4f838bc51",
+  "size": 51258339,
+  "url": "https://github.com/tomaszstaniak/aros-lightcraft/releases/download/v0.21.1-r2/LightCraft-0.21.1-r2-aros-x86_64-abiv11-pc.zip"
+ },
+ "fa826cdfb0eff29d80e37260e889e824ada75fec685fae64442f63f65a6d7c46": {
+  "build": "3009896c475f2a59a855d5f439254e0f68d4b9bfb7cc7411cc7e146d1439955f",
+  "manifest": "ccd2iso.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "5826015e739fdc261da0001f4a3af3ced1e239b6be9709a0231f2e2035db32dd",
+  "size": 58798,
+  "url": "https://archives.arosworld.org/share/utility/archive/ccd2iso.x86_64-aros-v11.zip"
+ },
+ "fa91c45e0282de0dc6d1023527411f7a58482d5f6a02bbc5a58c1fa99a75575b": {
+  "build": "66715bba6400ad27c3c989829536ac3569715b0e303d7e9bbc1402982b126fee",
+  "manifest": "delugem.x86_64.toml",
+  "not_carried": [
+   "installs_on",
+   "runs_on",
+   "does_not_run_on"
+  ],
+  "sha256": "a956ad8543902cf41c51d28fdba04387e62c51b6c8ddb7ac848fde96b400bb78",
+  "size": 10309121,
+  "url": "https://archives.arosworld.org/share/game/puzzle/delugem.x86_64-aros-v11.zip"
+ },
+ "fdff9245e5a4204756943db9f82aad49b4d440a70e6ffc1061ac6dea306c61a4": {
+  "build": "36cd2fbf350b5aa5885a143350da7ffe7d8ab99e3a92f06801c6a469eb5cc42c",
+  "manifest": "igame.x86_64.v11.toml",
+  "not_carried": [
+   "post_install_notes"
+  ],
+  "sha256": "99c3ce930591655900ce68c16b79a8c7af351fcffc1991f5204387aa5c1d4cfe",
+  "size": 124448,
+  "url": "https://github.com/tomaszstaniak/aros-igame/releases/download/v2.6.1-r4/iGame-2.6.1-r4-aros-x86_64-abiv11-pc.zip"
+ }
+}

@@ -1,0 +1,18 @@
+id = "finder"
+version = "3.1"
+summary = "MUI File Search Tool"
+category = "utility/filetool"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Finder"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"

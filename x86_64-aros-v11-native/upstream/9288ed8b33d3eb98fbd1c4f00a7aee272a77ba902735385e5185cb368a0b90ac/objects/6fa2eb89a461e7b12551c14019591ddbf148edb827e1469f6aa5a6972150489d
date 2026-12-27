@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "id": "limpet",
+  "version": "0.16.2",
+  "revision": 1,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "freetype2.library"
+    },
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "m.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    }
+  ],
+  "launch": {
+    "executable": "Limpet",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

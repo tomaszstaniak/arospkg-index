@@ -1,0 +1,44 @@
+id = "jumpstart"
+version = "0.10.0"
+revision = 2
+summary = "Keyboard launcher: programs, files, windows, calculator, currencies, packages, clipboard history"
+category = "utility/workbench"
+license = "MIT; bundled parts keep their own licences, see ReadMe"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Jumpstart"
+icon = "Jumpstart.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "Jumpstart"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "commodities.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "freetype2.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-launcher"
