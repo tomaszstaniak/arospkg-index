@@ -17,8 +17,8 @@
 # Icons are read from the archives a run downloads: the changed ones, or all
 # of them when it is started by hand with review_all.
 #
-# Then "AROS Packages", the signed channels apkg 1.0 reads, are made from
-# the same manifests (tools/publish_channel.py, tools/mkchannel.py): every
+# Then "AROS Packages", the signed channels apkg 1.0 and later read, are
+# made from the same manifests (tools/publish_channel.py, tools/mkchannel.py): every
 # changed upstream archive is built into a PKG/1 archive with the apkg
 # engine of the pinned arospkg commit and signed. The archives themselves
 # are not published: the branch channel gets the signed metadata and, per
@@ -27,6 +27,12 @@
 # downloads from the address in the manifest. The keys come from the secret
 # APKG_PACKAGES_KEYS (tools/make-channel-keys.sh); without it that step says
 # so and does nothing, and the catalogue for apkg 0.8 is published as before.
+#
+# Every channel has two lists from the same run: `current` with the stable
+# releases for apkg 1.0, and `current-1.1` with the testing and experimental
+# ones as well for apkg 1.1 (manifests/<id>.<arch>.<abi>.<maturity>.toml).
+# The pinned arospkg commit must know the field `maturity` before such a
+# manifest is merged: older tools publish it as a stable release.
 #
 # A package leaves a channel only when a newer build replaces it or
 # aros-packages.toml withdraws it. Whatever else fails (a download, other
@@ -88,7 +94,7 @@ jobs:
           # A test copy of this repository sets TOOLS_REPO/TOOLS_REF to test tools;
           # here they are unset and the pinned arospkg commit is used.
           repository: ${{ vars.TOOLS_REPO || 'tomaszstaniak/arospkg' }}
-          ref: ${{ vars.TOOLS_REF || '82e9ed584423e442528f05b928d0f5faeecb1c1a' }}
+          ref: ${{ vars.TOOLS_REF || 'd441db7abcac8a3911ec31f8955f754d4a5f9395' }}
           path: .tools
           persist-credentials: false
       - uses: actions/setup-python@v5

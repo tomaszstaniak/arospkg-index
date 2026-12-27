@@ -17,7 +17,8 @@
 # a new archive needs its own line.
 #
 # [[withdrawn]]: a package removed from one target's channel on purpose
-# (id, target, reason). Its approved manifest, if any, is not built while
+# (id, target, reason; with maturity = "testing" or "experimental" only the
+# release of that level). Its approved manifest, if any, is not built while
 # it is listed. A package that leaves the catalogue without a line here
 # stays in the channel, and the publication fails until one is added.
 

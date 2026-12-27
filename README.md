@@ -19,17 +19,18 @@ This page is for application authors who want their program in AROS Packages, an
 
 After every merge, the publish workflow makes two catalogues from the manifests in `manifests/`:
 
-- **For apkg 1.0** (AROS x86_64 ABIv1: mainline AROS and the AROS Snapshots): the signed AROS Packages channels on the branch [`channel`](https://github.com/tomaszstaniak/arospkg-index/tree/channel), one channel per AROS target, served at `https://apkg.cc/packages/<target>`.
+- **For apkg 1.0 and later** (AROS x86_64 ABIv1: mainline AROS and the AROS Snapshots): the signed AROS Packages channels on the branch [`channel`](https://github.com/tomaszstaniak/arospkg-index/tree/channel), one channel per AROS target, served at `https://apkg.cc/packages/<target>`. A channel names two lists: `current` has the stable releases and is what apkg 1.0 reads; `current-1.1` also has the Testing and Experimental ones, for apkg 1.1 and later. Both come from the same publication, so there is nothing to choose or to keep in step.
 - **For arospkg 0.8.x** (0.8.8, for ABIv11 distributions and the other targets it supports): `index-v3.json` on this branch, `main`. `index-v2.json` and `index.json` are reduced copies for older clients. They keep being published.
 
 A package author submits one manifest and does not have to choose between them. The differences:
 
-| | arospkg 0.8.x | apkg 1.0 |
-|---|---|---|
-| Reads | `index-v3.json` on `main` | the channel for its target on the branch `channel` |
-| Integrity | size and SHA-256 of every archive | the same, plus a signed channel and signed packages |
-| Applications | yes | yes |
-| System packages (`kind = "system"`) | not listed | yes, after a separate review |
+| | arospkg 0.8.x | apkg 1.0 | apkg 1.1 |
+|---|---|---|---|
+| Reads | `index-v3.json` on `main` | `current` of its target on the branch `channel` | `current-1.1` there |
+| Integrity | size and SHA-256 of every archive | the same, plus a signed channel and signed packages | as 1.0 |
+| Applications | yes | yes | yes |
+| System packages (`kind = "system"`) | not listed | yes, after a separate review | as 1.0 |
+| Testing and Experimental releases (`maturity`) | not installed | not listed | yes, when the user asks for them |
 
 ## Where the archives come from
 
@@ -60,6 +61,10 @@ An archive made with `apkg-pack build` carries its manifest inside, and `submit`
 Before you submit, you can try the whole way on your own machines, with your own copy of the catalogue, your own keys and a test machine: [Test your package before you submit it](docs/test-your-package.md).
 
 [Publish an existing archive in AROS Packages](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md) explains these steps and system packages in more detail. The [authoring guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/authoring.md) covers building a new package from a drawer.
+
+### Testing and Experimental releases
+
+Add `maturity = "testing"` or `maturity = "experimental"` to the manifest of a release people should not get by accident. Its manifest is a file of its own, `<id>.<arch>.<abi>.testing.toml` or `<id>.<arch>.<abi>.experimental.toml`, so a stable release of the same program stays where it is. When the program is ready, submit a newer version or revision without that line and delete the file. This needs the apkg-pack that comes with apkg 1.1. [The guide](https://github.com/tomaszstaniak/arospkg/blob/main/docs/guide/aros-packages.md#testing-and-experimental-releases) has an example and says who gets which release.
 
 ### What happens to a pull request
 
@@ -135,7 +140,7 @@ arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the ca
 
 ## Repository layout
 
-- `manifests/`: reviewed package manifests, one per package build.
+- `manifests/`: reviewed package manifests, one per package build and level (stable, testing, experimental).
 - `overrides/`: maintainer corrections to package metadata, where needed.
 - `runtime-tests/`: records of who installed and started which archive, on which system and when.
 - `gallery/`: screenshots, in one drawer per application id.
@@ -146,7 +151,7 @@ arospkg 0.7.8 is the last client built for i386. The i386 entries stay in the ca
 - `index-v2.json` and `index.json`: catalogues for older clients.
 - `docs/`: how entries are verified, and how maintainers publish and roll back the channels.
 - `tests/`: a check that the commands and links in this README still match apkg-pack and this repository.
-- The branch `channel`: the signed AROS Packages channels for apkg 1.0.
+- The branch `channel`: the signed AROS Packages channels for apkg 1.0 and later. Its README lists the Testing and Experimental releases on offer.
 - The branch `media`: scaled icons and screenshots.
 
 The catalogue files, `review/` and `history.json` are generated. Don't edit them by hand.
