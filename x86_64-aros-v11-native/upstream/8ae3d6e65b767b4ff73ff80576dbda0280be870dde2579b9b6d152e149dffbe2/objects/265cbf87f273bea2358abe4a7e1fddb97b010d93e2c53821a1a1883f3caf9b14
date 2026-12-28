@@ -1,0 +1,23 @@
+id = "pkg-54321"
+version = "1.0"
+summary = "Five common 2d puzzles in multiple dimensions"
+category = "game/board"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "54321"
+icon = "54321.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

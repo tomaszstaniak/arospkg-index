@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "micropolis",
+  "version": "0.1.0-rc3",
+  "revision": 2,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "m.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    }
+  ],
+  "launch": {
+    "executable": "Micropolis",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

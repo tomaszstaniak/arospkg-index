@@ -1,0 +1,18 @@
+id = "unshield"
+version = "1.6.2"
+summary = "Utility to extract files from InstallShield CAB"
+category = "utility/archive"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "unshield-1.6.2"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
