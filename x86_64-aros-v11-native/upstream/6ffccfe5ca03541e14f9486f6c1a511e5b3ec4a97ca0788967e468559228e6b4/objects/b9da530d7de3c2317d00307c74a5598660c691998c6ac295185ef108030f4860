@@ -1,0 +1,10 @@
+id = "zaphod"
+version = "1.3"
+summary = "A simple binary file editor"
+category = "development/edit"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "ZapHod"
+depends = []
+depends_checked = true

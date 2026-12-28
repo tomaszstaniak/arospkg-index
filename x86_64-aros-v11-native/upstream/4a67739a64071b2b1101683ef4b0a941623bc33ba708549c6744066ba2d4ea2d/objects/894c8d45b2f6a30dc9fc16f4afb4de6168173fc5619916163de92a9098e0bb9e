@@ -1,0 +1,31 @@
+id = "grafx2"
+version = "2.9"
+revision = 5
+summary = "256-colour indexed paint program for AROS"
+category = "graphics/edit"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "GrafX2"
+icon = "GrafX2.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "GrafX2"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-grafx2"

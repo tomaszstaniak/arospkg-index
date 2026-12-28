@@ -1,0 +1,23 @@
+id = "minislug"
+version = "2.0.0.04"
+summary = "a metal slug game"
+category = "game/action"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "MiniSlug"
+icon = "MiniSlug.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

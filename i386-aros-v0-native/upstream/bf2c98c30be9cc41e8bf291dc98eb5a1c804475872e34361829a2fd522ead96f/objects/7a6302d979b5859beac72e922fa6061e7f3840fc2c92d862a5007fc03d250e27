@@ -1,0 +1,26 @@
+id = "dosbox"
+version = "0.74"
+summary = "Dosbox x86_64"
+category = "emulation/computer"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "dosbox.i386-aros"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "png.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

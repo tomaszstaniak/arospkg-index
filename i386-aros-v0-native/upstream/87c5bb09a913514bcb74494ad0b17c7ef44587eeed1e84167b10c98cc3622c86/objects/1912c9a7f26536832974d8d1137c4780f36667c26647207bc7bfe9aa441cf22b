@@ -1,0 +1,15 @@
+id = "rtf-riddle"
+version = "3.97.2"
+summary = "Rich Text Format to HTML5 converter"
+category = "utility/text/convert"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "RTF-Riddle"
+icon = "RTF-Riddle.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

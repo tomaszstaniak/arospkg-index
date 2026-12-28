@@ -1,0 +1,19 @@
+id = "super_trevor_land"
+version = "1.0"
+summary = "Super Trevor Land (x64, ABIv11)"
+category = "game/platform"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Super Trevor Land"
+icon = "Super Trevor Land.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

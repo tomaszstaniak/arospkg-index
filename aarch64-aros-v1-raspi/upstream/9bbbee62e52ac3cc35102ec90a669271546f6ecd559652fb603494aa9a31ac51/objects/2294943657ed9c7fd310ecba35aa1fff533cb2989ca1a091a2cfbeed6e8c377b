@@ -1,0 +1,32 @@
+id = "wget2"
+version = "2.3.0"
+revision = 3
+summary = "GNU Wget2: several downloads at a time over HTTP and HTTPS from the Shell"
+category = "network/misc"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "Wget2"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "wget2"
+mode = "shell"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"
