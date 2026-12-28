@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "apkg",
+ "arch": "aarch64",
+ "abi": "v1",
+ "date": "2026-12-28",
+ "sha256": "3b8c91a58e9cd89564cf505296f6c590d1e0f1e74120a2c91d19056e16fdd3b9",
+ "size": 2631358,
+ "manifest_digest": "81ef70ef2d459bee8cf2d4892503cfac464680c27e096029ebbb573fde404e63",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 4275688,
+  "unpacked": 8252641,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "33 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 4275688 bytes (apkg-1.1.0/PkgManager), 8252641 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "2 ELF file(s) for aarch64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

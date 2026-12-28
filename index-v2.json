@@ -788,6 +788,226 @@
       "updated": "2026-12-18"
     },
     {
+      "id": "apkg",
+      "version": "1.1.0",
+      "summary": "Package manager for AROS: find, install, start, update and remove programs",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "utility/system",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v1.1.0-r1/apkg-1.1.0-r1-aros-aarch64-abiv1-raspi.zip",
+      "size": 2631358,
+      "sha256": "3b8c91a58e9cd89564cf505296f6c590d1e0f1e74120a2c91d19056e16fdd3b9",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "diskfont.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "apkg-1.1.0",
+      "icon": "",
+      "install": {},
+      "source": "https://github.com/tomaszstaniak/arospkg",
+      "license": "MIT",
+      "launch": {
+        "executable": "PkgManager",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-28",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-28",
+      "app_first_added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "apkg",
+      "version": "1.1.0",
+      "summary": "Package manager for AROS: find, install, start, update and remove programs",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "utility/system",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v1.1.0-r1/apkg-1.1.0-r1-aros-x86_64-abiv1-pc.zip",
+      "size": 2268582,
+      "sha256": "93016cf7fcff991509c0acd9115f165f431c31b8cbce37439692b36ceeb95ada",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "diskfont.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "apkg-1.1.0",
+      "icon": "",
+      "install": {},
+      "source": "https://github.com/tomaszstaniak/arospkg",
+      "license": "MIT",
+      "post_install_notes": [
+        "Needs an AROS nightly of 2026-11-24 or later."
+      ],
+      "launch": {
+        "executable": "PkgManager",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-28",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-28",
+      "app_first_added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "apkg",
+      "version": "1.1.0",
+      "summary": "Package manager for AROS: find, install, start, update and remove programs",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "utility/system",
+      "url": "https://github.com/tomaszstaniak/arospkg/releases/download/v1.1.0-r1/apkg-1.1.0-r1-aros-x86_64-abiv11-pc.zip",
+      "size": 2300384,
+      "sha256": "6fc56f8c20c156b774163bdfdebe5caac303e7f588c6c60b08d12b9a2f97f42e",
+      "depends": [],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "crt.library"
+        },
+        {
+          "type": "library",
+          "id": "stdlib.library"
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "diskfont.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [
+        "mainline-x86_64"
+      ],
+      "kind": "app",
+      "subdir": "apkg-1.1.0",
+      "icon": "",
+      "install": {},
+      "source": "https://github.com/tomaszstaniak/arospkg",
+      "license": "MIT",
+      "launch": {
+        "executable": "PkgManager",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-28",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-28",
+      "app_first_added": "2026-12-28",
+      "updated": "2026-12-28"
+    },
+    {
       "id": "apotris",
       "version": "4.2.0a",
       "summary": "Tetris-style block-stacking game",

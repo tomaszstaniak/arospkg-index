@@ -78,6 +78,27 @@
    "updated": "2026-12-18",
    "updated_commit": "0aae23de1548"
   },
+  "apkg/aarch64/v1": {
+   "first_added": "2026-12-28",
+   "commit": "34e202257d4d",
+   "archive": "3b8c91a58e9cd89564cf505296f6c590d1e0f1e74120a2c91d19056e16fdd3b9",
+   "updated": "2026-12-28",
+   "updated_commit": "34e202257d4d"
+  },
+  "apkg/x86_64/v1": {
+   "first_added": "2026-12-28",
+   "commit": "34e202257d4d",
+   "archive": "93016cf7fcff991509c0acd9115f165f431c31b8cbce37439692b36ceeb95ada",
+   "updated": "2026-12-28",
+   "updated_commit": "34e202257d4d"
+  },
+  "apkg/x86_64/v11": {
+   "first_added": "2026-12-28",
+   "commit": "34e202257d4d",
+   "archive": "6fc56f8c20c156b774163bdfdebe5caac303e7f588c6c60b08d12b9a2f97f42e",
+   "updated": "2026-12-28",
+   "updated_commit": "34e202257d4d"
+  },
   "apotris/x86_64/v11": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774",
@@ -1699,6 +1720,10 @@
   "aos-linphone": {
    "first_added": "2026-12-18",
    "commit": "0aae23de1548"
+  },
+  "apkg": {
+   "first_added": "2026-12-28",
+   "commit": "34e202257d4d"
   },
   "apotris": {
    "first_added": "2026-09-29",
