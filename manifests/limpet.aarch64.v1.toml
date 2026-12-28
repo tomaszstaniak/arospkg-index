@@ -1,17 +1,14 @@
-# Limpet 0.16.2: letters from programs that write the system's 8-bit character set (List, Echo, C programs)
-# are read through ENV:CHARSET or Latin-1; a Shell in Limpet gets LANG=C.UTF-8.
-# Release assets downloaded and SHA-256 checked. Runtime scope: limpet/doc/verification-0.16.2.md.
 status          = "approved"
 id              = "limpet"
-version         = "0.16.2"
+version         = "0.16.3"
 revision        = 1
 summary         = "Terminal for the AROS Shell: Unicode, colour, scrollback, reflow"
 arch            = "aarch64"
 abi             = "v1"
 category        = "utility/shell"
-url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.2/Limpet-0.16.2-aros-aarch64-abiv1-raspi.zip"
-size            = 7524998
-sha256          = "c18a7d7d640360c3cf2c0f44b45ab590b7698c70b2d1dd91cd7c5b52213158e2"
+url             = "https://github.com/tomaszstaniak/limpet/releases/download/v0.16.3/Limpet-0.16.3-aros-aarch64-abiv1-raspi.zip"
+size            = 7526273
+sha256          = "94c8cd3628006bd7f700a837d48a54c0191deb9dece9d732e791f0453d9c4e5c"
 kind            = "app"
 license         = "MIT"
 
@@ -19,8 +16,8 @@ depends         = []
 depends_checked = true
 subdir          = "Limpet"
 icon            = "Limpet.info"   # the drawer icon, beside Limpet/ at the archive root
-installs_on     = ["mainline-aarch64"]   # apkg install and verify of 0.13.1 on nightly 2026-11-24, 2026-11-25 (runtime-tests/)
-runs_on         = ["mainline-aarch64"]   # 0.16.2 run from the unpacked archive on nightly 2026-11-24, 2026-12-02 (runtime-tests/)
+installs_on     = ["mainline-aarch64"]
+runs_on         = ["mainline-aarch64"]
 does_not_run_on = []
 
 post_install_notes = [
@@ -54,5 +51,5 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/limpet"
-revision   = "v0.16.2"
+revision   = "v0.16.3"
 built_with = "AROS raspi-aarch64 SDK of 2026-08-22 (mainline ABIv1), Clang 20.1"
