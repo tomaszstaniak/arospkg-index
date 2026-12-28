@@ -977,23 +977,23 @@
   "limpet/aarch64/v1": {
    "first_added": "2026-11-13",
    "commit": "72255f64cbe0",
-   "archive": "c18a7d7d640360c3cf2c0f44b45ab590b7698c70b2d1dd91cd7c5b52213158e2",
-   "updated": "2026-12-02",
-   "updated_commit": "1dbea47e7342"
+   "archive": "94c8cd3628006bd7f700a837d48a54c0191deb9dece9d732e791f0453d9c4e5c",
+   "updated": "2026-12-28",
+   "updated_commit": "0b3226b0aba9"
   },
   "limpet/x86_64/v1": {
    "first_added": "2026-10-24",
    "commit": "4b6e9883cf0b",
-   "archive": "5a4933897ce2014f80ea52c3268852e8192e1ba4d4006d0afa61d646ca4a9b03",
-   "updated": "2026-12-02",
-   "updated_commit": "1dbea47e7342"
+   "archive": "90906e92fa2d7603b0df1a8387e89ca2f70f170431c81dd4d156e2e9d94629cb",
+   "updated": "2026-12-28",
+   "updated_commit": "0b3226b0aba9"
   },
   "limpet/x86_64/v11": {
    "first_added": "2026-10-03",
    "commit": "28b7ca438a0a",
-   "archive": "55adb7c21c312aff83384e559f97118822aa9852a3f21b0ec4e3aeee79c50622",
-   "updated": "2026-12-02",
-   "updated_commit": "1dbea47e7342"
+   "archive": "660a8f8deddd9302f19c3f6f0c9ca3433c6f511aa552dc6ea81d21d2c9e38b7b",
+   "updated": "2026-12-28",
+   "updated_commit": "0b3226b0aba9"
   },
   "love/aarch64/v1": {
    "first_added": "2026-11-25",
