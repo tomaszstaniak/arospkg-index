@@ -264,14 +264,14 @@
     },
     {
       "id": "amigram",
-      "version": "0.9",
+      "version": "1.0",
       "summary": "Telegram client with a native Intuition interface",
       "arch": "aarch64",
       "abi": "v1",
       "category": "network/chat",
-      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-arm64-new-beta-0.9/Amigram-0.9-aros-arm64-new-apkg.zip",
-      "size": 1372393,
-      "sha256": "f429e833e71ba995b841a21dc6de9b0c0e2127285cef431401e970688a92be28",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-arm64-new-1.0/Amigram-1.0-aros-arm64-new-apkg.zip",
+      "size": 1515732,
+      "sha256": "fba923f85a9bc7462a97f901d6b5e2a1b78e74c6e31cf1077f7361d160a09935",
       "depends": [],
       "requires_system": [
         {
@@ -296,11 +296,11 @@
       "install": {},
       "revision": 1,
       "source": "https://github.com/kaffeine1/telegram-amiga",
-      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "license": "GPL-3.0-or-later; Noto Emoji images Apache-2.0",
       "post_install_notes": [
         "Needs an AROS built on 2026-11-24 or later (current nightlies, AROS.games).",
         "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
-        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+        "Update Amigram with PkgManager. The manuals are in its drawer, as text and as AmigaGuide (Help in the Amigram menu opens them)."
       ],
       "launch": {
         "executable": "Amigram",
@@ -310,7 +310,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -327,18 +327,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "amigram",
-      "version": "0.9",
+      "version": "1.0",
       "summary": "Telegram client with a native Intuition interface",
       "arch": "i386",
       "abi": "v0",
       "category": "network/chat",
-      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-i386-beta-0.9/Amigram-0.9-aros-i386-apkg.zip",
-      "size": 1267536,
-      "sha256": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-i386-1.0/Amigram-1.0-aros-i386-apkg.zip",
+      "size": 1396057,
+      "sha256": "522ea43858e8e03dedb9c2f5e2fb2b4cc93bd2f7625e2c85f54116fb439fce77",
       "depends": [],
       "requires_system": [
         {
@@ -359,10 +359,10 @@
       "install": {},
       "revision": 1,
       "source": "https://github.com/kaffeine1/telegram-amiga",
-      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "license": "GPL-3.0-or-later; Noto Emoji images Apache-2.0",
       "post_install_notes": [
         "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
-        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+        "Update Amigram with PkgManager. The manuals are in its drawer, as text and as AmigaGuide (Help in the Amigram menu opens them)."
       ],
       "launch": {
         "executable": "Amigram",
@@ -372,7 +372,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -389,18 +389,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "amigram",
-      "version": "0.9",
+      "version": "1.0",
       "summary": "Telegram client with a native Intuition interface",
       "arch": "x86_64",
       "abi": "v1",
       "category": "network/chat",
-      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-v1-beta-0.9/Amigram-0.9-aros-x86_64-v1-apkg.zip",
-      "size": 1408743,
-      "sha256": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-v1-1.0/Amigram-1.0-aros-x86_64-v1-apkg.zip",
+      "size": 1549377,
+      "sha256": "0b28b62aae0b1f556cb16480e39a9ac7450a275be8e51f05ed5f22bd020d9120",
       "depends": [],
       "requires_system": [
         {
@@ -425,11 +425,11 @@
       "install": {},
       "revision": 1,
       "source": "https://github.com/kaffeine1/telegram-amiga",
-      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "license": "GPL-3.0-or-later; Noto Emoji images Apache-2.0",
       "post_install_notes": [
         "Needs an AROS built on 2026-11-24 or later (current nightlies, AROS.games).",
         "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
-        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+        "Update Amigram with PkgManager. The manuals are in its drawer, as text and as AmigaGuide (Help in the Amigram menu opens them)."
       ],
       "launch": {
         "executable": "Amigram",
@@ -439,7 +439,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -456,18 +456,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "amigram",
-      "version": "0.9",
+      "version": "1.0",
       "summary": "Telegram client with a native Intuition interface",
       "arch": "x86_64",
       "abi": "v11",
       "category": "network/chat",
-      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-beta-0.9/Amigram-0.9-aros-x86_64-apkg.zip",
-      "size": 1492890,
-      "sha256": "bb7d819188f8e52acbde803b79e1346d4ee030c8179d9677076b574247f2eea5",
+      "url": "https://github.com/kaffeine1/telegram-amiga/releases/download/aros-x86_64-1.0/Amigram-1.0-aros-x86_64-apkg.zip",
+      "size": 1636408,
+      "sha256": "24ca9c847a9187c86601aa065efda964ae91698dae546ba7327787d37c34d551",
       "depends": [],
       "requires_system": [
         {
@@ -488,11 +488,11 @@
       "install": {},
       "revision": 1,
       "source": "https://github.com/kaffeine1/telegram-amiga",
-      "license": "GPL-3.0-or-later; Noto Emoji glyphs Apache-2.0",
+      "license": "GPL-3.0-or-later; Noto Emoji images Apache-2.0",
       "post_install_notes": [
         "For AROS One x86_64 and other ABIv11 systems.",
         "Start the network (AROSTCP) before Amigram, then sign in with the QR code or your phone number.",
-        "Update Amigram with PkgManager. The manuals are Manual-EN.txt and Manuale-IT.txt in its drawer."
+        "Update Amigram with PkgManager. The manuals are in its drawer, as text and as AmigaGuide (Help in the Amigram menu opens them)."
       ],
       "launch": {
         "executable": "Amigram",
@@ -502,7 +502,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -519,7 +519,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "antiword",
@@ -4606,14 +4606,14 @@
     },
     {
       "id": "edgesnap",
-      "version": "0.61",
+      "version": "0.62",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-arm64-new-apkg.zip",
-      "size": 195963,
-      "sha256": "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-arm64-new-apkg.zip",
+      "size": 177255,
+      "sha256": "9d7c32fe7994c88fd2d9f3aa24e0df0dc62ce3c2a5de31243825a6a22028c6ba",
       "depends": [],
       "requires_system": [
         {
@@ -4654,7 +4654,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -4671,18 +4671,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "edgesnap",
-      "version": "0.61",
+      "version": "0.62",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "i386",
       "abi": "v0",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-i386-apkg.zip",
-      "size": 167035,
-      "sha256": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-i386-apkg.zip",
+      "size": 151670,
+      "sha256": "f18bedf22af46cdeae5d8257bfdd3411aa0dff2d7407696554d763c938b4760d",
       "depends": [],
       "requires_system": [],
       "installs_on": [],
@@ -4710,7 +4710,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -4727,18 +4727,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "edgesnap",
-      "version": "0.61",
+      "version": "0.62",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-v1-apkg.zip",
-      "size": 189471,
-      "sha256": "1d86b918b4466ce4b473274ab0f75252423202c7aa8bb82b139337030c25f673",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-x86_64-v1-apkg.zip",
+      "size": 171548,
+      "sha256": "2978625858209ad780c69f140c4ddd010ba770e23f2cd69dbd2a58bdb9c3a972",
       "depends": [],
       "requires_system": [
         {
@@ -4779,7 +4779,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -4796,18 +4796,18 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "edgesnap",
-      "version": "0.61",
+      "version": "0.62",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.61/EdgeSnap-0.61-aros-x86_64-apkg.zip",
-      "size": 324630,
-      "sha256": "7ceaa569d5084f7f6fe0db1bb40f5aeb7af5a2636a006a9426e60e20f50fec5d",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-x86_64-apkg.zip",
+      "size": 283606,
+      "sha256": "bbad94ebe30435d6e69dd73d5509d39a1be3f56224b78f06eeee8a5a993ba3ff",
       "depends": [],
       "requires_system": [
         {
@@ -4844,7 +4844,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-18",
+        "date": "2026-12-30",
         "checked": [
           "metadata",
           "download",
@@ -4861,7 +4861,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-18"
+      "updated": "2026-12-30"
     },
     {
       "id": "eza",
@@ -11327,6 +11327,226 @@
       "first_added": "2026-09-29",
       "app_first_added": "2026-09-29",
       "updated": "2026-09-29"
+    },
+    {
+      "id": "ng-nfs-handler",
+      "version": "1.2.5",
+      "summary": "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "driver/filesystem",
+      "url": "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-aarch64-new-apkg.zip",
+      "size": 402783,
+      "sha256": "37da906ee71d0e9f4bfc41bbc24479ebd6d8a53868adccc3ce961bc8e0080473",
+      "depends": [],
+      "requires_system": [],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "NG-nfs-handler",
+      "icon": "NG-nfs-handler.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/ng-nfs-handler",
+      "license": "LGPL-2.1",
+      "post_install_notes": [
+        "For the Raspberry Pi AROS built on 2026-11-24 or later.",
+        "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+        "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+        "Start your TCP/IP stack before mounting. The manual is in Docs."
+      ],
+      "launch": {
+        "executable": "NFSPrefs",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-30",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-30",
+      "app_first_added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "ng-nfs-handler",
+      "version": "1.2.5",
+      "summary": "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes",
+      "arch": "i386",
+      "abi": "v0",
+      "category": "driver/filesystem",
+      "url": "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-i386-apkg.zip",
+      "size": 351411,
+      "sha256": "e27fb6d644eed442c9b1f8df0b488651258ed9260b88692ea3a926c60c857eec",
+      "depends": [],
+      "requires_system": [],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "NG-nfs-handler",
+      "icon": "NG-nfs-handler.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/ng-nfs-handler",
+      "license": "LGPL-2.1",
+      "post_install_notes": [
+        "For the 32-bit AROS with ABI v0, as AROS One x86.",
+        "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+        "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+        "Start your TCP/IP stack before mounting. The manual is in Docs."
+      ],
+      "launch": {
+        "executable": "NFSPrefs",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-30",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-30",
+      "app_first_added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "ng-nfs-handler",
+      "version": "1.2.5",
+      "summary": "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "driver/filesystem",
+      "url": "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-x86_64-v1-apkg.zip",
+      "size": 425699,
+      "sha256": "acabd429ca5fe6664be0938a01f32c33bf8eda3c69f58ece23bb994488adc1f7",
+      "depends": [],
+      "requires_system": [],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "NG-nfs-handler",
+      "icon": "NG-nfs-handler.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/ng-nfs-handler",
+      "license": "LGPL-2.1",
+      "post_install_notes": [
+        "For AROS x86_64 with ABIv1: current nightlies, AROS.games.",
+        "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+        "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+        "Start your TCP/IP stack before mounting. The manual is in Docs."
+      ],
+      "launch": {
+        "executable": "NFSPrefs",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-30",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-30",
+      "app_first_added": "2026-12-30",
+      "updated": "2026-12-30"
+    },
+    {
+      "id": "ng-nfs-handler",
+      "version": "1.2.5",
+      "summary": "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes",
+      "arch": "x86_64",
+      "abi": "v11",
+      "category": "driver/filesystem",
+      "url": "https://github.com/kaffeine1/ng-nfs-handler/releases/download/v1.2.5-aros.2/NG-nfs-handler-1.2.5-x86_64-apkg.zip",
+      "size": 420425,
+      "sha256": "fc2a806413d5b232227f041e07dffd18718e26640ec0713d407a9af9e19f9414",
+      "depends": [],
+      "requires_system": [],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "NG-nfs-handler",
+      "icon": "NG-nfs-handler.info",
+      "install": {},
+      "revision": 1,
+      "source": "https://github.com/kaffeine1/ng-nfs-handler",
+      "license": "LGPL-2.1",
+      "post_install_notes": [
+        "For AROS One x86_64 and other ABIv11 systems.",
+        "Start NFSPrefs from the drawer: it finds the servers, lists their exports, mounts them",
+        "and saves mountlists. It uses the handler and NFSDismount of this drawer.",
+        "Start your TCP/IP stack before mounting. The manual is in Docs."
+      ],
+      "launch": {
+        "executable": "NFSPrefs",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2026-12-30",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2026-12-30",
+      "app_first_added": "2026-12-30",
+      "updated": "2026-12-30"
     },
     {
       "id": "nomarch",

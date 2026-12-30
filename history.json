@@ -32,30 +32,30 @@
   "amigram/aarch64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "f429e833e71ba995b841a21dc6de9b0c0e2127285cef431401e970688a92be28",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "fba923f85a9bc7462a97f901d6b5e2a1b78e74c6e31cf1077f7361d160a09935",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "amigram/i386/v0": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "522ea43858e8e03dedb9c2f5e2fb2b4cc93bd2f7625e2c85f54116fb439fce77",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "amigram/x86_64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "2feedab9d7f7cb7d7463a86b957801dde7d8e2b680946656a727ca6cbb6a7b8e",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "0b28b62aae0b1f556cb16480e39a9ac7450a275be8e51f05ed5f22bd020d9120",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "amigram/x86_64/v11": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "bb7d819188f8e52acbde803b79e1346d4ee030c8179d9677076b574247f2eea5",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "24ca9c847a9187c86601aa065efda964ae91698dae546ba7327787d37c34d551",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "antiword/i386/v0": {
    "first_added": "2026-10-03",
@@ -487,30 +487,30 @@
   "edgesnap/aarch64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "3534fe8a08b8df27911bac91aa22235a48f4a69c6d8bb02c8d72b58426d74cd6",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "9d7c32fe7994c88fd2d9f3aa24e0df0dc62ce3c2a5de31243825a6a22028c6ba",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "edgesnap/i386/v0": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "fb286aee32da62f5332ac19bd58506c4fa45e349cb5ec6ab742db5b61e834db4",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "f18bedf22af46cdeae5d8257bfdd3411aa0dff2d7407696554d763c938b4760d",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "edgesnap/x86_64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "1d86b918b4466ce4b473274ab0f75252423202c7aa8bb82b139337030c25f673",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "2978625858209ad780c69f140c4ddd010ba770e23f2cd69dbd2a58bdb9c3a972",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "edgesnap/x86_64/v11": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "7ceaa569d5084f7f6fe0db1bb40f5aeb7af5a2636a006a9426e60e20f50fec5d",
-   "updated": "2026-12-18",
-   "updated_commit": "7d7286c735a0"
+   "archive": "bbad94ebe30435d6e69dd73d5509d39a1be3f56224b78f06eeee8a5a993ba3ff",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "eza/aarch64/v1": {
    "first_added": "2026-11-14",
@@ -1064,6 +1064,34 @@
    "archive": "a152ccaae2fb6d53bb5fd04fa0f7bef56eb3e683f732775d12ecfd188e440ee7",
    "updated": "2026-09-29",
    "updated_commit": "baa0a498f774"
+  },
+  "ng-nfs-handler/aarch64/v1": {
+   "first_added": "2026-12-30",
+   "commit": "783c362b28d7",
+   "archive": "37da906ee71d0e9f4bfc41bbc24479ebd6d8a53868adccc3ce961bc8e0080473",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
+  },
+  "ng-nfs-handler/i386/v0": {
+   "first_added": "2026-12-30",
+   "commit": "783c362b28d7",
+   "archive": "e27fb6d644eed442c9b1f8df0b488651258ed9260b88692ea3a926c60c857eec",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
+  },
+  "ng-nfs-handler/x86_64/v1": {
+   "first_added": "2026-12-30",
+   "commit": "783c362b28d7",
+   "archive": "acabd429ca5fe6664be0938a01f32c33bf8eda3c69f58ece23bb994488adc1f7",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
+  },
+  "ng-nfs-handler/x86_64/v11": {
+   "first_added": "2026-12-30",
+   "commit": "783c362b28d7",
+   "archive": "fc2a806413d5b232227f041e07dffd18718e26640ec0713d407a9af9e19f9414",
+   "updated": "2026-12-30",
+   "updated_commit": "783c362b28d7"
   },
   "nomarch/x86_64/v11": {
    "first_added": "2026-09-29",
@@ -2024,6 +2052,10 @@
   "nano": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774"
+  },
+  "ng-nfs-handler": {
+   "first_added": "2026-12-30",
+   "commit": "783c362b28d7"
   },
   "nomarch": {
    "first_added": "2026-09-29",

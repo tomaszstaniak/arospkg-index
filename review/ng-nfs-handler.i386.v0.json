@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "ng-nfs-handler",
+ "arch": "i386",
+ "abi": "v0",
+ "date": "2026-12-30",
+ "sha256": "e27fb6d644eed442c9b1f8df0b488651258ed9260b88692ea3a926c60c857eec",
+ "size": 351411,
+ "manifest_digest": "44d17f98c5dcfcbc36a49fc8a182f31d8dd7cd7a30403e663435386a1b955657",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 435840,
+  "unpacked": 951828,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "26 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 435840 bytes (NG-nfs-handler/L/nfs-handler), 951828 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "3 ELF file(s) for i386"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

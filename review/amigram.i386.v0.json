@@ -4,14 +4,14 @@
  "id": "amigram",
  "arch": "i386",
  "abi": "v0",
- "date": "2026-12-18",
- "sha256": "cb30cb94f17e3d3462903efe5433ef7c151d7a231037eb48ce49661149784057",
- "size": 1267536,
- "manifest_digest": "e8bc571f925297efe03af06f71c27c43d88e00d5a7bb6480dfe79f6af0a949fe",
+ "date": "2026-12-30",
+ "sha256": "522ea43858e8e03dedb9c2f5e2fb2b4cc93bd2f7625e2c85f54116fb439fce77",
+ "size": 1396057,
+ "manifest_digest": "5c7edb9acd4b3a4250688e2136cb65986709a9cb5a14da7d9cd8a8b8835c9e5a",
  "result": "passed",
  "sizes": {
-  "largest_member": 1651136,
-  "unpacked": 3023517,
+  "largest_member": 1783432,
+  "unpacked": 3346285,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "48 members"
+   "detail": "51 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 1651136 bytes (Amigram/Amigram), 3023517 bytes unpacked"
+   "detail": "largest member 1783432 bytes (Amigram/Amigram), 3346285 bytes unpacked"
   },
   {
    "name": "paths",
