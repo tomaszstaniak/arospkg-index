@@ -1,0 +1,48 @@
+id = "gridcraft"
+version = "0.19.1"
+revision = 4
+summary = "Spreadsheet for XLSX, ODS and CSV with formulas and PDF export"
+category = "office/spreadsheet"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "GridCraft"
+icon = "GridCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "GridCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-gridcraft"

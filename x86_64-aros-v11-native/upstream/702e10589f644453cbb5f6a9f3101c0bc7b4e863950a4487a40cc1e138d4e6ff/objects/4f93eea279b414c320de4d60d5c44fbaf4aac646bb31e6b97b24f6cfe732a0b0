@@ -1,0 +1,23 @@
+id = "boy"
+version = "1.1"
+summary = "Port of OpenGL demo from Icons '08"
+category = "demo/scene/fit"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Boy"
+icon = "Boy.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

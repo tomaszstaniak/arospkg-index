@@ -1,0 +1,80 @@
+id = "love"
+version = "12.0"
+revision = 4
+summary = "LOVE (love2d): runs 2D games written in Lua for the LOVE framework"
+category = "game/misc"
+license = "Zlib"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "LOVE"
+icon = "LOVE.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "love"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "png.library"
+
+[[requires_system]]
+type = "library"
+id = "icon.library"
+
+[[requires_system]]
+type = "library"
+id = "workbench.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "keymap.library"
+
+[[requires_system]]
+type = "library"
+id = "lowlevel.library"
+
+[[requires_system]]
+type = "library"
+id = "gadtools.library"
+
+[[requires_system]]
+type = "library"
+id = "commodities.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "openurl.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-loeve"

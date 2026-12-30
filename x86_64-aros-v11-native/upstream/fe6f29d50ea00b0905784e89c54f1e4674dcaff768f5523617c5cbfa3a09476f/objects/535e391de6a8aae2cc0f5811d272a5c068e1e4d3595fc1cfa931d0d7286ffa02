@@ -1,0 +1,23 @@
+id = "stercus"
+version = "1.1"
+summary = "Port of Amiga Demo from MI '06."
+category = "demo/scene/fit"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Stercus"
+icon = "Stercus.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

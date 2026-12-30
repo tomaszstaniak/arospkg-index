@@ -1,0 +1,28 @@
+id = "wget"
+version = "1.25.0"
+revision = 4
+summary = "GNU Wget: downloads over HTTP, HTTPS and FTP from the Shell"
+category = "network/misc"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Wget"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "wget"
+mode = "shell"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[[requires_system]]
+type = "library"
+id = "z1.library"

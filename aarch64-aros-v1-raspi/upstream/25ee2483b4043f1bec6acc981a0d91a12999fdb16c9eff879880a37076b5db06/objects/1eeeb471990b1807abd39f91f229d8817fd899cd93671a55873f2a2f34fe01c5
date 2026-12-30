@@ -1,0 +1,48 @@
+id = "vectorcraft"
+version = "0.24.1"
+revision = 3
+summary = "Vector drawing program with SVG, PDF and EPS import and export"
+category = "graphics/edit"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "VectorCraft"
+icon = "VectorCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "VectorCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-vectorcraft"

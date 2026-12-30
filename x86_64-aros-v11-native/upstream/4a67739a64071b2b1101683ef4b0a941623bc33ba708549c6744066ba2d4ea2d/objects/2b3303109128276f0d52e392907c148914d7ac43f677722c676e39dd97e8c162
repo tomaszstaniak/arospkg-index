@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "grafx2",
+  "version": "2.9",
+  "revision": 5,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "m.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    }
+  ],
+  "launch": {
+    "executable": "GrafX2",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}
