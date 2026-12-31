@@ -1,0 +1,19 @@
+id = "hydracastle"
+version = "2019.1"
+summary = "metroidvania-style action platformer"
+category = "game/platform"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "HydraCastle"
+icon = "HydraCastle.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"

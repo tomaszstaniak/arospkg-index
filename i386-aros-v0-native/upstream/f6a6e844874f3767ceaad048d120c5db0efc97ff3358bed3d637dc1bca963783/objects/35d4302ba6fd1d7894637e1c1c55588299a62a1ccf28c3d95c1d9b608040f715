@@ -1,0 +1,15 @@
+id = "planethively"
+version = "2008"
+summary = "A musicdisk about HivelyTracker"
+category = "demo/music"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "PlanetHively"
+icon = "PlanetHively.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

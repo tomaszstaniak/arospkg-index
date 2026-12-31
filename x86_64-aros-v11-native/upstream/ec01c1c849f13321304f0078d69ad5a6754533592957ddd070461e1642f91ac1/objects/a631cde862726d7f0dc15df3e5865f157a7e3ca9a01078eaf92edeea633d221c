@@ -1,0 +1,19 @@
+id = "lbreakouthd"
+version = "1.2.2"
+summary = "Breakout/Arkanoid-style game"
+category = "game/misc"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "LBreakoutHD"
+icon = "LBreakoutHD.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

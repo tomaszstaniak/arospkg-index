@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "jumpstart",
+  "version": "0.10.0",
+  "revision": 1,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    },
+    {
+      "type": "library",
+      "id": "m.library"
+    },
+    {
+      "type": "library",
+      "id": "commodities.library"
+    },
+    {
+      "type": "library",
+      "id": "cybergraphics.library"
+    },
+    {
+      "type": "library",
+      "id": "freetype2.library"
+    }
+  ],
+  "launch": {
+    "executable": "Jumpstart",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}
