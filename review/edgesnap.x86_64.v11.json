@@ -4,14 +4,14 @@
  "id": "edgesnap",
  "arch": "x86_64",
  "abi": "v11",
- "date": "2026-12-30",
- "sha256": "bbad94ebe30435d6e69dd73d5509d39a1be3f56224b78f06eeee8a5a993ba3ff",
- "size": 283606,
- "manifest_digest": "efb641b986c12072e75b6e913ae8b641e77bf9083a12e36e82a746a4392ee47e",
+ "date": "2026-12-31",
+ "sha256": "bbf3b67913709f904eb642cb03360a7c9aa886eedad90239a046c7b04dc41d66",
+ "size": 208189,
+ "manifest_digest": "6b582d79d34bd5c6c634e03c8f9da99fc354385199c980a2d17b56506c801dee",
  "result": "passed",
  "sizes": {
-  "largest_member": 465136,
-  "unpacked": 911907,
+  "largest_member": 564376,
+  "unpacked": 645391,
   "kind": "zip"
  },
  "checks": [
@@ -28,12 +28,12 @@
   {
    "name": "archive",
    "result": "passed",
-   "detail": "21 members"
+   "detail": "19 members"
   },
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 465136 bytes (EdgeSnap/EdgeSnap), 911907 bytes unpacked"
+   "detail": "largest member 564376 bytes (EdgeSnap/EdgeSnap), 645391 bytes unpacked"
   },
   {
    "name": "paths",
@@ -48,7 +48,7 @@
   {
    "name": "cpu",
    "result": "passed",
-   "detail": "2 ELF file(s) for x86_64"
+   "detail": "1 ELF file(s) for x86_64"
   }
  ],
  "unchecked": [

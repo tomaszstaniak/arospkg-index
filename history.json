@@ -487,30 +487,30 @@
   "edgesnap/aarch64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "9d7c32fe7994c88fd2d9f3aa24e0df0dc62ce3c2a5de31243825a6a22028c6ba",
-   "updated": "2026-12-30",
-   "updated_commit": "783c362b28d7"
+   "archive": "6fd8eb0d8037431528d78a787edb574640fa2c6f02e30b32b38586b9dbb7786c",
+   "updated": "2026-12-31",
+   "updated_commit": "d1d41dab79bf"
   },
   "edgesnap/i386/v0": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "f18bedf22af46cdeae5d8257bfdd3411aa0dff2d7407696554d763c938b4760d",
-   "updated": "2026-12-30",
-   "updated_commit": "783c362b28d7"
+   "archive": "9f6cbc729f3dd6b8496c15bccea3da295de41356ff22c0607390c5ffd070b685",
+   "updated": "2026-12-31",
+   "updated_commit": "d1d41dab79bf"
   },
   "edgesnap/x86_64/v1": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "2978625858209ad780c69f140c4ddd010ba770e23f2cd69dbd2a58bdb9c3a972",
-   "updated": "2026-12-30",
-   "updated_commit": "783c362b28d7"
+   "archive": "62d36623317cba6eb93656f60f52273cc7033bd42b1af4e6751888318fb63b40",
+   "updated": "2026-12-31",
+   "updated_commit": "d1d41dab79bf"
   },
   "edgesnap/x86_64/v11": {
    "first_added": "2026-12-18",
    "commit": "7d7286c735a0",
-   "archive": "bbad94ebe30435d6e69dd73d5509d39a1be3f56224b78f06eeee8a5a993ba3ff",
-   "updated": "2026-12-30",
-   "updated_commit": "783c362b28d7"
+   "archive": "bbf3b67913709f904eb642cb03360a7c9aa886eedad90239a046c7b04dc41d66",
+   "updated": "2026-12-31",
+   "updated_commit": "d1d41dab79bf"
   },
   "eza/aarch64/v1": {
    "first_added": "2026-11-14",

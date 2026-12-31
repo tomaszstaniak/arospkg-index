@@ -6594,14 +6594,14 @@
     },
     {
       "id": "edgesnap",
-      "version": "0.62",
+      "version": "0.63",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "aarch64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-arm64-new-apkg.zip",
-      "size": 177255,
-      "sha256": "9d7c32fe7994c88fd2d9f3aa24e0df0dc62ce3c2a5de31243825a6a22028c6ba",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.63/EdgeSnap-0.63-aros-arm64-new-apkg.zip",
+      "size": 150111,
+      "sha256": "6fd8eb0d8037431528d78a787edb574640fa2c6f02e30b32b38586b9dbb7786c",
       "depends": [],
       "requires_system": [
         {
@@ -6642,7 +6642,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "checked": [
           "metadata",
           "download",
@@ -6659,7 +6659,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/edgesnap/e715a035-icon.png",
@@ -6679,14 +6679,14 @@
     },
     {
       "id": "edgesnap",
-      "version": "0.62",
+      "version": "0.63",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "i386",
       "abi": "v0",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-i386-apkg.zip",
-      "size": 151670,
-      "sha256": "f18bedf22af46cdeae5d8257bfdd3411aa0dff2d7407696554d763c938b4760d",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.63/EdgeSnap-0.63-aros-i386-apkg.zip",
+      "size": 131275,
+      "sha256": "9f6cbc729f3dd6b8496c15bccea3da295de41356ff22c0607390c5ffd070b685",
       "depends": [],
       "requires_system": [],
       "installs_on": [],
@@ -6714,7 +6714,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "checked": [
           "metadata",
           "download",
@@ -6731,7 +6731,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/edgesnap/e715a035-icon.png",
@@ -6751,14 +6751,14 @@
     },
     {
       "id": "edgesnap",
-      "version": "0.62",
+      "version": "0.63",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "x86_64",
       "abi": "v1",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-x86_64-v1-apkg.zip",
-      "size": 171548,
-      "sha256": "2978625858209ad780c69f140c4ddd010ba770e23f2cd69dbd2a58bdb9c3a972",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.63/EdgeSnap-0.63-aros-x86_64-v1-apkg.zip",
+      "size": 146124,
+      "sha256": "62d36623317cba6eb93656f60f52273cc7033bd42b1af4e6751888318fb63b40",
       "depends": [],
       "requires_system": [
         {
@@ -6799,7 +6799,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "checked": [
           "metadata",
           "download",
@@ -6816,7 +6816,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/edgesnap/e715a035-icon.png",
@@ -6836,14 +6836,14 @@
     },
     {
       "id": "edgesnap",
-      "version": "0.62",
+      "version": "0.63",
       "summary": "Tile windows by dragging them to an edge",
       "arch": "x86_64",
       "abi": "v11",
       "category": "utility/workbench",
-      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.62/EdgeSnap-0.62-aros-x86_64-apkg.zip",
-      "size": 283606,
-      "sha256": "bbad94ebe30435d6e69dd73d5509d39a1be3f56224b78f06eeee8a5a993ba3ff",
+      "url": "https://github.com/kaffeine1/edgesnap/releases/download/v0.63/EdgeSnap-0.63-aros-x86_64-apkg.zip",
+      "size": 208189,
+      "sha256": "bbf3b67913709f904eb642cb03360a7c9aa886eedad90239a046c7b04dc41d66",
       "depends": [],
       "requires_system": [
         {
@@ -6880,7 +6880,7 @@
       "review": {
         "status": "reviewed",
         "suite": 3,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "checked": [
           "metadata",
           "download",
@@ -6897,7 +6897,7 @@
       "runtime_tests": [],
       "first_added": "2026-12-18",
       "app_first_added": "2026-12-18",
-      "updated": "2026-12-30",
+      "updated": "2026-12-31",
       "media": {
         "icon": {
           "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/edgesnap/e715a035-icon.png",
