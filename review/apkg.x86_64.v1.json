@@ -4,14 +4,14 @@
  "id": "apkg",
  "arch": "x86_64",
  "abi": "v1",
- "date": "2026-12-28",
- "sha256": "93016cf7fcff991509c0acd9115f165f431c31b8cbce37439692b36ceeb95ada",
- "size": 2268582,
- "manifest_digest": "1c97968f7753f8276ac2299fa1e4ee44edff203e1ad79f9563272a8676ade06d",
+ "date": "2027-01-01",
+ "sha256": "774dac576e0d2bc18e6b927538d95d40f9766c6ba72b9dfb9a9075e4b3c38fa3",
+ "size": 2278648,
+ "manifest_digest": "1dbff3b3f4216afa0022eb30a1c14ef9900ec00ba6af69072798c9f7afb7d3b7",
  "result": "passed",
  "sizes": {
-  "largest_member": 3268416,
-  "unpacked": 6405214,
+  "largest_member": 3283656,
+  "unpacked": 6434744,
   "kind": "zip"
  },
  "checks": [
@@ -33,7 +33,7 @@
   {
    "name": "sizes",
    "result": "passed",
-   "detail": "largest member 3268416 bytes (apkg-1.1.0/PkgManager), 6405214 bytes unpacked"
+   "detail": "largest member 3283656 bytes (apkg-1.1.1/PkgManager), 6434744 bytes unpacked"
   },
   {
    "name": "paths",
