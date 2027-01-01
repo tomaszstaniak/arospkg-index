@@ -1,0 +1,19 @@
+id = "gmore"
+version = "1.2"
+summary = "Text viewer similar to MORE"
+category = "utility/text"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "GMore1.2"
+icon = "GMore1.2.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "id": "apkg",
+  "version": "1.1.0",
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    },
+    {
+      "type": "library",
+      "id": "muimaster.library"
+    },
+    {
+      "type": "library",
+      "id": "cybergraphics.library"
+    },
+    {
+      "type": "library",
+      "id": "diskfont.library"
+    }
+  ],
+  "launch": {
+    "executable": "PkgManager",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

@@ -1,0 +1,14 @@
+id = "sploiner"
+version = "1.01"
+summary = "split, join and recover files + AROS build"
+category = "utility/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "sploiner"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

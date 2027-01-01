@@ -1,0 +1,19 @@
+id = "fheroes2"
+version = "0.2860"
+summary = "Heroes of the Might and Magic II engine"
+category = "game/strategy"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "fheroes2"
+icon = "fheroes2.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "mesa.library"

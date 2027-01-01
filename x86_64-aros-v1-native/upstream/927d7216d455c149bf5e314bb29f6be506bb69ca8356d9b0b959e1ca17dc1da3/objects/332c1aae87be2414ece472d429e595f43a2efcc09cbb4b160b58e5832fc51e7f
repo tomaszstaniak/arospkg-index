@@ -1,0 +1,48 @@
+id = "deckcraft"
+version = "0.18.1"
+revision = 2
+summary = "Presentation program for PPTX with slide show and PDF export"
+category = "office/presentation"
+license = "MIT OR Apache-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "DeckCraft"
+icon = "DeckCraft.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "DeckCraft"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "iffparse.library"
+
+[[requires_system]]
+type = "library"
+id = "asl.library"
+
+[[requires_system]]
+type = "library"
+id = "datatypes.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-deckcraft"

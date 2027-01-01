@@ -1,0 +1,19 @@
+id = "unlzx"
+version = "2.16"
+summary = "Unpack lzx files"
+category = "utility/archive"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "UnLZX"
+icon = "UnLZX.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
