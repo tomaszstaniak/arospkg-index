@@ -1,23 +1,23 @@
-# apkg 1.1.0 as an application, for systems that include apkg (snapshots and
+# apkg 1.1.1 as an application, for systems that include apkg (snapshots and
 # distributions): the system's apkg and PkgManager start this newer version.
 # The installer's files stay out of the signed package (aros-packages.toml).
 
 status          = "approved"
 id              = "apkg"
-version         = "1.1.0"
+version         = "1.1.1"
 summary         = "Package manager for AROS: find, install, start, update and remove programs"
 arch            = "x86_64"
 abi             = "v11"
 category        = "utility/system"
-url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v1.1.0-r1/apkg-1.1.0-r1-aros-x86_64-abiv11-pc.zip"
-size            = 2300384
-sha256          = "6fc56f8c20c156b774163bdfdebe5caac303e7f588c6c60b08d12b9a2f97f42e"
+url             = "https://github.com/tomaszstaniak/arospkg/releases/download/v1.1.1-r1/apkg-1.1.1-r1-aros-x86_64-abiv11-pc.zip"
+size            = 2307085
+sha256          = "dab97e7373d897e4aec94bb2203335a19b5628cb4d9288ae23d5022fce9fdaa5"
 kind            = "app"
 license         = "MIT"
 
 depends         = []
 depends_checked = true
-subdir          = "apkg-1.1.0"
+subdir          = "apkg-1.1.1"
 installs_on     = []
 does_not_run_on = ["mainline-x86_64"]
 
@@ -47,4 +47,4 @@ mode       = "workbench"
 
 [source]
 repository = "https://github.com/tomaszstaniak/arospkg"
-revision   = "v1.1.0-r1"
+revision   = "v1.1.1-r1"
