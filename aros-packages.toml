@@ -103,18 +103,18 @@ reason = "arospkg 0.8 is the apkg 0.8 client, and these channels are read only b
 
 [[leave_out]]
 manifest = "apkg.x86_64.v1.toml"
-sha256 = "93016cf7fcff991509c0acd9115f165f431c31b8cbce37439692b36ceeb95ada"
-paths = ["apkg-1.1.0/Install", "apkg-1.1.0/Install.info", "apkg-1.1.0/Back-to-0.8", "apkg-1.1.0/Back-to-0.8.info", "apkg-1.1.0/Config", "apkg-1.1.0/Icons", "apkg-1.1.0/SHA256SUMS"]
+sha256 = "774dac576e0d2bc18e6b927538d95d40f9766c6ba72b9dfb9a9075e4b3c38fa3"
+paths = ["apkg-1.1.1/Install", "apkg-1.1.1/Install.info", "apkg-1.1.1/Back-to-0.8", "apkg-1.1.1/Back-to-0.8.info", "apkg-1.1.1/Config", "apkg-1.1.1/Icons", "apkg-1.1.1/SHA256SUMS"]
 reason = "the installer and its files, for a system without apkg; both programs, their documentation and licences stay"
 
 [[leave_out]]
 manifest = "apkg.x86_64.v11.toml"
-sha256 = "6fc56f8c20c156b774163bdfdebe5caac303e7f588c6c60b08d12b9a2f97f42e"
-paths = ["apkg-1.1.0/Install", "apkg-1.1.0/Install.info", "apkg-1.1.0/Back-to-0.8", "apkg-1.1.0/Back-to-0.8.info", "apkg-1.1.0/Config", "apkg-1.1.0/Icons", "apkg-1.1.0/SHA256SUMS"]
+sha256 = "dab97e7373d897e4aec94bb2203335a19b5628cb4d9288ae23d5022fce9fdaa5"
+paths = ["apkg-1.1.1/Install", "apkg-1.1.1/Install.info", "apkg-1.1.1/Back-to-0.8", "apkg-1.1.1/Back-to-0.8.info", "apkg-1.1.1/Config", "apkg-1.1.1/Icons", "apkg-1.1.1/SHA256SUMS"]
 reason = "the installer and its files, for a system without apkg; both programs, their documentation and licences stay"
 
 [[leave_out]]
 manifest = "apkg.aarch64.v1.toml"
-sha256 = "3b8c91a58e9cd89564cf505296f6c590d1e0f1e74120a2c91d19056e16fdd3b9"
-paths = ["apkg-1.1.0/Install", "apkg-1.1.0/Install.info", "apkg-1.1.0/Back-to-0.8", "apkg-1.1.0/Back-to-0.8.info", "apkg-1.1.0/Config", "apkg-1.1.0/Icons", "apkg-1.1.0/SHA256SUMS"]
+sha256 = "fc0a338f2eba74131a2e0fb3a2fd47ef1271f9f0ba9e37b190af65cca0805853"
+paths = ["apkg-1.1.1/Install", "apkg-1.1.1/Install.info", "apkg-1.1.1/Back-to-0.8", "apkg-1.1.1/Back-to-0.8.info", "apkg-1.1.1/Config", "apkg-1.1.1/Icons", "apkg-1.1.1/SHA256SUMS"]
 reason = "the installer and its files, for a system without apkg; both programs, their documentation and licences stay"
