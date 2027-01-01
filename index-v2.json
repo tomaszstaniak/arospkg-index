@@ -1387,6 +1387,100 @@
       "version": "0.1.2",
       "summary": "Screenshot tool: area capture, markup editor, PNG, clipboard, drag to drawers, Shell commands",
       "arch": "x86_64",
+      "abi": "v1",
+      "category": "graphics/edit",
+      "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r4/AROSCapture-0.1.2-r4-aros-x86_64-abiv1-pc.zip",
+      "size": 968214,
+      "sha256": "2eb375d2532e136b75af6e577e337cbe8e9d6b04a7e0cc65abac5b26d39fb33c",
+      "depends": [],
+      "recommends": [
+        {
+          "id": "dockbar",
+          "min_version": "0.6.0",
+          "reason": "Add to Dockbar puts an AROS Capture button on a dock: capture an area, the screen, the screen in 5 seconds, open the folder"
+        }
+      ],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        },
+        {
+          "type": "library",
+          "id": "muimaster.library"
+        },
+        {
+          "type": "library",
+          "id": "cybergraphics.library"
+        },
+        {
+          "type": "library",
+          "id": "datatypes.library"
+        },
+        {
+          "type": "library",
+          "id": "iffparse.library"
+        }
+      ],
+      "installs_on": [
+        "mainline-x86_64"
+      ],
+      "runs_on": [
+        "mainline-x86_64"
+      ],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "AROSCapture",
+      "icon": "AROSCapture.info",
+      "install": {},
+      "revision": 4,
+      "source": "https://github.com/tomaszstaniak/aros-capture",
+      "license": "MIT; bundled parts keep their own licences, see NOTICES",
+      "post_install_notes": [
+        "Needs an AROS nightly of 2026-11-24 or later.",
+        "Captures are saved to SYS:Pictures/Captures unless you choose another folder in Settings.",
+        "For a Dockbar button: start Dockbar 0.6.0 or newer, then double-click Add to Dockbar in this drawer."
+      ],
+      "launch": {
+        "executable": "AROSCapture",
+        "mode": "workbench",
+        "working_directory": "."
+      },
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2027-01-01",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2027-01-01",
+      "app_first_added": "2026-11-06",
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "aroscapture",
+      "version": "0.1.2",
+      "summary": "Screenshot tool: area capture, markup editor, PNG, clipboard, drag to drawers, Shell commands",
+      "arch": "x86_64",
       "abi": "v11",
       "category": "graphics/edit",
       "url": "https://github.com/tomaszstaniak/aros-capture/releases/download/v0.1.2-r3/AROSCapture-0.1.2-r3-aros-x86_64-abiv11-pc.zip",

@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "aroscapture",
+ "arch": "x86_64",
+ "abi": "v1",
+ "date": "2027-01-01",
+ "sha256": "2eb375d2532e136b75af6e577e337cbe8e9d6b04a7e0cc65abac5b26d39fb33c",
+ "size": 968214,
+ "manifest_digest": "9c66f72e90650bba33c65f75951058544de56afae5618572435492c41e9f533a",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 4492096,
+  "unpacked": 4850754,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "51 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 4492096 bytes (AROSCapture/libs/svgicon.library), 4850754 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "4 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}
