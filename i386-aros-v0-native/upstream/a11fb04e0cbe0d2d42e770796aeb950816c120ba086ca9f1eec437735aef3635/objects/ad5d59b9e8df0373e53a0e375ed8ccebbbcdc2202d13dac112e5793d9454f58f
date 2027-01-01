@@ -1,0 +1,19 @@
+id = "giddy3"
+version = "1.5"
+summary = "OpenGL puzzle-solving platform game."
+category = "game/platform"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "Giddy3"
+icon = "Giddy3.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
+
+[[requires_system]]
+type = "library"
+id = "gl.library"

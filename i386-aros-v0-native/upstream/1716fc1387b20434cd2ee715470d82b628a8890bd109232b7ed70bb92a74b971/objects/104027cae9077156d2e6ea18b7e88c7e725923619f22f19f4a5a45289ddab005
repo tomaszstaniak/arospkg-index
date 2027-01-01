@@ -1,0 +1,14 @@
+id = "gicriptofilex"
+version = "1.0"
+summary = "Encrypt files using 128 bit algorithm"
+category = "utility/misc"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "GICriptoFileX1.0"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

@@ -1,0 +1,30 @@
+id = "igame"
+version = "2.6.1"
+revision = 4
+summary = "Unofficial AROS port of iGame: lists WHDLoad game archives and starts them in Amiberry"
+category = "emulation/computer"
+license = "GPL-3.0-or-later"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "iGame"
+icon = "iGame.info"
+depends = []
+depends_checked = true
+config = ["genres", "igame.iff", "logo.iff", "iGame.info"]
+
+[launch]
+executable = "iGame"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[[recommends]]
+id = "amiberry"
+reason = "The emulator that starts the games"

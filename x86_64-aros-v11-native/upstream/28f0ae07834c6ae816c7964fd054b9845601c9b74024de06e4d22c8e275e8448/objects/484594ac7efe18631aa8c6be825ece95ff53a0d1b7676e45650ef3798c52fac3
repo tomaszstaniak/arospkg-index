@@ -1,0 +1,19 @@
+id = "tbftss"
+version = "1.5.1"
+summary = "The Battle for the Solar System: the Pandora War"
+category = "game/action"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "TBFTSS"
+icon = "TBFTSS.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

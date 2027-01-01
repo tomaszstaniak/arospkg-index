@@ -1,0 +1,14 @@
+id = "potrace"
+version = "1.16"
+summary = "Transforming bitmaps into vector graphics"
+category = "graphics/convert"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "potrace-1.16"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"

@@ -1,0 +1,15 @@
+id = "skandalfoclock"
+version = "1.1"
+summary = "Advanced Analog Clock"
+category = "utility/workbench"
+kind = "app"
+arch = "i386"
+abi = "v0"
+subdir = "skandalfoclock"
+icon = "skandalfoclock.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "arosc.library"
