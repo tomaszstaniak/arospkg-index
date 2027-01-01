@@ -1,0 +1,44 @@
+id = "boxer"
+version = "0.2.0-preview2"
+revision = 1
+summary = "DOS game front end with Boxer's DOSBox core: import, gameboxes, covers (experimental preview)"
+category = "emulation/computer"
+license = "GPL-2.0"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "Boxer"
+icon = "Boxer.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "BoxerUI"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "diskfont.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-boxerapp"

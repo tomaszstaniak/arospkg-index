@@ -1,0 +1,19 @@
+id = "stratagus"
+version = "3.3.2"
+summary = "Warcraft and Warcraft 2 game engine"
+category = "game/strategy"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Stratagus"
+icon = "Stratagus.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

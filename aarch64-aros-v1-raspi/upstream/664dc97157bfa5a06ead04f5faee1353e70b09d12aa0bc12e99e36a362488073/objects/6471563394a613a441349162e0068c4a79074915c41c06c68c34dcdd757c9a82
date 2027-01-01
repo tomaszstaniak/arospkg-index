@@ -1,0 +1,42 @@
+id = "apkg"
+version = "1.1.1"
+summary = "Package manager for AROS: find, install, start, update and remove programs"
+category = "utility/system"
+license = "MIT"
+kind = "app"
+arch = "aarch64"
+abi = "v1"
+subdir = "apkg-1.1.1"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "PkgManager"
+mode = "workbench"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"
+
+[[requires_system]]
+type = "library"
+id = "muimaster.library"
+
+[[requires_system]]
+type = "library"
+id = "cybergraphics.library"
+
+[[requires_system]]
+type = "library"
+id = "diskfont.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/arospkg"

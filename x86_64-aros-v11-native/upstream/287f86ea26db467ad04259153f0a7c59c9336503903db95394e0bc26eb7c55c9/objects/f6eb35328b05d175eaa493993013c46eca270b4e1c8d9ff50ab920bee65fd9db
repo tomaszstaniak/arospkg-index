@@ -1,0 +1,30 @@
+id = "openloco"
+version = "0.1.0-rc1"
+revision = 1
+summary = "Open-source re-implementation of Chris Sawyer's Locomotion"
+category = "game/strategy"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "OpenLoco"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "openal.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "m.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
+
+[source]
+repository = "https://github.com/tomaszstaniak/aros-openloco"

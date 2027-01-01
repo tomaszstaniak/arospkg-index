@@ -1,0 +1,22 @@
+id = "nano"
+version = "1.2"
+summary = "nano demo x86_64 by Kakiarts"
+category = "demo/scene"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "nano"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

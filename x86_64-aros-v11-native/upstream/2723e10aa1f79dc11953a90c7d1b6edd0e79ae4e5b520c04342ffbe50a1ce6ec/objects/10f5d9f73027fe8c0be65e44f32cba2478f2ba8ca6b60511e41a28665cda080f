@@ -1,0 +1,19 @@
+id = "potrace"
+version = "1.16"
+summary = "Transforming bitmaps into vector graphics"
+category = "graphics/convert"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "Potrace"
+icon = "Potrace.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

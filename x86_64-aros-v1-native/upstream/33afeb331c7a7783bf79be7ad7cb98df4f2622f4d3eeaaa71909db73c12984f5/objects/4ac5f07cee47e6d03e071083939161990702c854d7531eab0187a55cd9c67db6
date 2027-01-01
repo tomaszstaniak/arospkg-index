@@ -1,0 +1,28 @@
+id = "fastfetch"
+version = "2.70.0"
+revision = 7
+summary = "System information in the Shell, with the AROS logo"
+category = "utility/misc"
+license = "MIT"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "Fastfetch"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "fastfetch"
+mode = "shell"
+
+[[requires_system]]
+type = "library"
+id = "posixc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdc.library"
+
+[[requires_system]]
+type = "library"
+id = "stdcio.library"

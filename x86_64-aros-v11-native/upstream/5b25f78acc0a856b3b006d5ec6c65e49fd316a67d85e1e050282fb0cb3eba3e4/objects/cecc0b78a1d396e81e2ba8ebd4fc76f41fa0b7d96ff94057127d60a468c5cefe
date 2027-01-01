@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "igame",
+  "version": "2.6.1",
+  "revision": 4,
+  "targets": [
+    {
+      "os": "aros",
+      "arch": "x86_64",
+      "abi": "v11"
+    }
+  ],
+  "requires_system": [
+    {
+      "type": "library",
+      "id": "crt.library"
+    },
+    {
+      "type": "library",
+      "id": "stdlib.library"
+    }
+  ],
+  "launch": {
+    "executable": "iGame",
+    "mode": "workbench",
+    "working_directory": "."
+  }
+}

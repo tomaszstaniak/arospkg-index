@@ -1,0 +1,20 @@
+id = "ng-nfs-handler"
+version = "1.2.5"
+revision = 1
+summary = "NFSv3 client filesystem: mount NFS exports as AmigaDOS volumes"
+category = "driver/filesystem"
+license = "LGPL-2.1"
+kind = "app"
+arch = "x86_64"
+abi = "v1"
+subdir = "NG-nfs-handler"
+icon = "NG-nfs-handler.info"
+depends = []
+depends_checked = true
+
+[launch]
+executable = "NFSPrefs"
+mode = "workbench"
+
+[source]
+repository = "https://github.com/kaffeine1/ng-nfs-handler"

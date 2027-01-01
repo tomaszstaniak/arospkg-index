@@ -1,0 +1,23 @@
+id = "hydracastle"
+version = "2024.2"
+summary = "metroidvania-style action platformer"
+category = "game/platform"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "HydraCastleLabyrinth"
+icon = "HydraCastleLabyrinth.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "SDL.library"
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"

@@ -1,0 +1,19 @@
+id = "qlview"
+version = "25.09"
+summary = "Sinclair QL Screen viewer"
+category = "graphics/viewer"
+kind = "app"
+arch = "x86_64"
+abi = "v11"
+subdir = "QLView"
+icon = "QLView.info"
+depends = []
+depends_checked = true
+
+[[requires_system]]
+type = "library"
+id = "crt.library"
+
+[[requires_system]]
+type = "library"
+id = "stdlib.library"
