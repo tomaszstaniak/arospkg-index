@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "suite": 3,
+ "id": "helix",
+ "arch": "x86_64",
+ "abi": "v1",
+ "date": "2027-01-01",
+ "sha256": "dc893644e2c071a079131bf34a1bd8a7ab430b2d8a229955af458b460fe4af79",
+ "size": 10884824,
+ "manifest_digest": "c566912e175c86ff9bff9022e2e82016833bfa09d31329a0bb5ccfce886263f0",
+ "result": "passed",
+ "sizes": {
+  "largest_member": 43701128,
+  "unpacked": 44484960,
+  "kind": "zip"
+ },
+ "checks": [
+  {
+   "name": "metadata",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "download",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "archive",
+   "result": "passed",
+   "detail": "214 members"
+  },
+  {
+   "name": "sizes",
+   "result": "passed",
+   "detail": "largest member 43701128 bytes (Helix/hx-editor), 44484960 bytes unpacked"
+  },
+  {
+   "name": "paths",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "layout",
+   "result": "passed",
+   "detail": ""
+  },
+  {
+   "name": "cpu",
+   "result": "passed",
+   "detail": "2 ELF file(s) for x86_64"
+  }
+ ],
+ "unchecked": [
+  {
+   "name": "abi",
+   "why": "ELF headers do not record the AROS ABI"
+  }
+ ]
+}

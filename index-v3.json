@@ -10493,6 +10493,197 @@
       }
     },
     {
+      "id": "helix",
+      "version": "25.07.1",
+      "summary": "Modal text editor with multiple selections, for the Limpet terminal",
+      "arch": "aarch64",
+      "abi": "v1",
+      "category": "utility/text",
+      "url": "https://github.com/tomaszstaniak/aros-helix/releases/download/v25.07.1-r5/Helix-25.07.1-r5-aros-aarch64-abiv1-raspi.zip",
+      "size": 9071278,
+      "sha256": "86c16a8dc71449f57942e8012fcac53c8cd4f71959808300530d4c1de70ff613",
+      "depends": [
+        "limpet >= 0.16.3"
+      ],
+      "client_features": [
+        "relations"
+      ],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Helix",
+      "icon": "",
+      "install": {},
+      "revision": 5,
+      "license": "MPL-2.0",
+      "post_install_notes": [
+        "Start Helix from a Limpet window: SYS:Packages/helix/hx FILE. The standard Shell window cannot display it.",
+        "To type only hx FILE there, add to S:User-Startup: Path SYS:Packages/helix ADD",
+        "Needs an AROS nightly of 2026-11-24 or later.",
+        "Native Raspberry Pi build (mainline ABIv1); not for PomAROS. Tested under QEMU (raspi3b), not on a real Raspberry Pi."
+      ],
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2027-01-01",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2027-01-01",
+      "app_first_added": "2027-01-01",
+      "updated": "2027-01-01",
+      "media": {
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "Editing a Rust file in Limpet",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/0a8fb711-1-full.png",
+              "sha256": "0a8fb711eb9b5a8629129022a9a5165045ffe931c9aa777a104ad8da2384975c",
+              "size": 51900,
+              "width": 800,
+              "height": 600
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/9dfe2f1f-1-view.png",
+              "sha256": "9dfe2f1fc075be01a61402670965de0ab2e5324c1190b70db9f7970c66ab46ba",
+              "size": 48945,
+              "width": 533,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/61707ed9-1-thumb.png",
+              "sha256": "61707ed99d0cfdcd2ef646d90f4a34e41507ede6e41ce5d5dc765518d3a78ba1",
+              "size": 6419,
+              "width": 133,
+              "height": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "helix",
+      "version": "25.07.1",
+      "summary": "Modal text editor with multiple selections, for the Limpet terminal",
+      "arch": "x86_64",
+      "abi": "v1",
+      "category": "utility/text",
+      "url": "https://github.com/tomaszstaniak/aros-helix/releases/download/v25.07.1-r5/Helix-25.07.1-r5-aros-x86_64-abiv1-pc.zip",
+      "size": 10884824,
+      "sha256": "dc893644e2c071a079131bf34a1bd8a7ab430b2d8a229955af458b460fe4af79",
+      "depends": [
+        "limpet >= 0.16.3"
+      ],
+      "client_features": [
+        "relations"
+      ],
+      "requires_system": [
+        {
+          "type": "library",
+          "id": "posixc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdc.library"
+        },
+        {
+          "type": "library",
+          "id": "stdcio.library"
+        }
+      ],
+      "installs_on": [],
+      "runs_on": [],
+      "does_not_run_on": [],
+      "kind": "app",
+      "subdir": "Helix",
+      "icon": "",
+      "install": {},
+      "revision": 5,
+      "license": "MPL-2.0",
+      "post_install_notes": [
+        "Start Helix from a Limpet window: SYS:Packages/helix/hx FILE. The standard Shell window cannot display it.",
+        "To type only hx FILE there, add to S:User-Startup: Path SYS:Packages/helix ADD",
+        "Needs an AROS nightly of 2026-11-24 or later."
+      ],
+      "review": {
+        "status": "reviewed",
+        "suite": 3,
+        "date": "2027-01-01",
+        "checked": [
+          "metadata",
+          "download",
+          "archive",
+          "sizes",
+          "paths",
+          "layout",
+          "cpu"
+        ],
+        "unchecked": [
+          "abi"
+        ]
+      },
+      "runtime_tests": [],
+      "first_added": "2027-01-01",
+      "app_first_added": "2027-01-01",
+      "updated": "2027-01-01",
+      "media": {
+        "gallery": [
+          {
+            "type": "screenshot",
+            "caption": "Editing a Rust file in Limpet",
+            "full": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/0a8fb711-1-full.png",
+              "sha256": "0a8fb711eb9b5a8629129022a9a5165045ffe931c9aa777a104ad8da2384975c",
+              "size": 51900,
+              "width": 800,
+              "height": 600
+            },
+            "view": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/9dfe2f1f-1-view.png",
+              "sha256": "9dfe2f1fc075be01a61402670965de0ab2e5324c1190b70db9f7970c66ab46ba",
+              "size": 48945,
+              "width": 533,
+              "height": 400
+            },
+            "thumb": {
+              "url": "https://raw.githubusercontent.com/tomaszstaniak/arospkg-index/media/helix/61707ed9-1-thumb.png",
+              "sha256": "61707ed99d0cfdcd2ef646d90f4a34e41507ede6e41ce5d5dc765518d3a78ba1",
+              "size": 6419,
+              "width": 133,
+              "height": 100
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "hexen2",
       "version": "1.5.10",
       "summary": "Hexen II: Hammer of Thyrion (uHexen2)",

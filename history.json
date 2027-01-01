@@ -757,6 +757,20 @@
    "updated": "2026-12-11",
    "updated_commit": "c2bb21294a84"
   },
+  "helix/aarch64/v1": {
+   "first_added": "2027-01-01",
+   "commit": "c87df89a5f0d",
+   "archive": "86c16a8dc71449f57942e8012fcac53c8cd4f71959808300530d4c1de70ff613",
+   "updated": "2027-01-01",
+   "updated_commit": "c87df89a5f0d"
+  },
+  "helix/x86_64/v1": {
+   "first_added": "2027-01-01",
+   "commit": "c87df89a5f0d",
+   "archive": "dc893644e2c071a079131bf34a1bd8a7ab430b2d8a229955af458b460fe4af79",
+   "updated": "2027-01-01",
+   "updated_commit": "c87df89a5f0d"
+  },
   "hexen2/x86_64/v11": {
    "first_added": "2026-09-29",
    "commit": "baa0a498f774",
@@ -1955,6 +1969,10 @@
   "gridcraft": {
    "first_added": "2026-10-20",
    "commit": "93ac3ccf479d"
+  },
+  "helix": {
+   "first_added": "2027-01-01",
+   "commit": "c87df89a5f0d"
   },
   "hexen2": {
    "first_added": "2026-09-29",
